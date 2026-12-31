@@ -261,7 +261,7 @@ export function initScene(root: HTMLElement, { reducedMotion }: { reducedMotion:
     }
     const chest = spriteCanvas('chest');
     g.drawImage(chest, Math.round(W * 0.62), floor - 4);
-    // a faint glow around the chest (the Pirate Token is down here)
+    // a faint glow around the chest
     for (let y = -10; y < 12; y++) {
       for (let x = -14; x < 26; x++) {
         if ((x + y) % 2) continue;
