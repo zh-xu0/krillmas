@@ -1,0 +1,1353 @@
+# prompt: Name an Overwatch voice line or catchphrase
+# topic: Overwatch
+# color: #fea668
+# match: keywords
+tier,answer,also_accept,note,fun_fact,keywords
+Common,Nerf this!,,"D.Va, enemy version of Self-Destruct",,nerf
+Common,It's high noon.,,"Cassidy, Deadeye (enemy version)",,high noon|noon
+Common,Heroes never die!,,"Mercy, Valkyrie (self and allies)",,heroes never|hero never|never die
+Common,Justice rains from above!,,"Pharah, Barrage (enemy version)",,justice|above|rains from
+Common,"Die, die, die!",,"Reaper, Death Blossom (enemy version)",,die die|dies dies
+Common,Hammer down!,,"Reinhardt, Earthshatter (enemy version)",,hammer down|hammer
+Common,Ryū ga waga teki o kurau,Ryuu ga waga teki wo kurau|Ryu ga waga teki wo kurau|Ryuu ga waga teki o kurau,"Hanzo, Dragonstrike (enemy version)",,waga|kurau|teki o|teki wo|ryuu ga|ryu ga
+Common,Ryūjin no ken o kurae,Ryujin no ken wo kurae|Ryuujin no ken wo kurae|Ryuujin no ken o kurae,"Genji, Dragonblade (enemy version)",,ryujin|ryuujin|kurae|ken wo|ken o
+Common,Experience tranquility.,,"Zenyatta, Transcendence (self and allies)",,tranquility|tranquil|experience
+Common,Pass into the Iris.,,"Zenyatta, Transcendence (enemy version)",,iris|pass into
+Common,"Hello, world!",,"Zenyatta, voice line",,hello world
+Common,I need healing!,,"Every hero, communication wheel",,need healing|healing|need heal|heal me
+Common,"Cheers, love! The cavalry's here!",,"Tracer, voice line",,cavalry|cheers love|cheers
+Common,"Oh, let's break it down!",,"Lucio, Sound Barrier (self and allies)",,break it down|break down|break
+Common,Fire in the hole!,,"Junkrat, RIP-Tire (enemy version)",,fire hole|hole
+Common,Freeze! Don't move!,,"Mei, Blizzard (allies)",,freeze|dont move
+Common,I've got you in my sights!,,"Soldier: 76, Tactical Visor (enemy version)",,sights|in my sights|got you
+Common,Molten Core!,,"Torbjorn, Molten Core (enemy version)",,molten
+Common,Rally to me!,,"Brigitte, Rally (self and allies)",,rally
+Schooler,Step right up.,,"Cassidy, Deadeye (allies)",,step right|step up
+Common,Time to drop the bomb.,,"Tracer, Pulse Bomb throw line",,drop bomb|drop the bomb|drop
+Common,Precision German engineering.,,"Reinhardt, voice line",,precision|german engineering
+Common,Boop!,,"Sombra, voice line",,boop
+Common,Bob! Do somethin'!,Bob do something,"Ashe, B.O.B. (enemy version)",,do somethin|do something|somethin
+Common,Meteor strike!,,"Doomfist, Meteor Strike (enemy version)",,meteor
+Common,Apagando las luces!,Turning off the lights,"Sombra, EMP (enemy version)",,apagando|luces
+Schooler,Light them up!,,"Baptiste, Amplification Matrix (self and allies)",,light them|light up|light them up
+Schooler,Honor and glory!,Honour and glory,"Reinhardt, voice line",,honor glory|honour glory|glory|honor|honour
+Schooler,For the Crusaders!,,"Reinhardt, Earthshatter (allies)",,crusaders|crusader
+Schooler,"Love, D.Va.",,"D.Va, voice line",,love d va|love
+Common,GG!,,"D.Va, voice line",,gg
+Common,Is this easy mode?,,"D.Va, voice line",,easy mode|easy
+Schooler,Activating self-destruct sequence!,,"D.Va, Self-Destruct (allies)",,self destruct|sequence|activating
+Common,Ever get that feeling of deja vu?,,"Tracer, voice line",,deja vu|deja
+Schooler,You can't catch me!,,"Tracer, after capturing a flag",,catch me|can t catch
+Schooler,Bomb's tickin'!,Bombs ticking,"Tracer, Pulse Bomb throw line",,tickin|ticking|bomb tickin
+Schooler,Special delivery!,,"Tracer, Pulse Bomb throw line",,special delivery|delivery
+Schooler,Looks good on you!,,"Tracer, Pulse Bomb stick line",,looks good|good on you
+Schooler,Hack the planet.,,"Sombra, voice line",,hack planet|hack the planet|planet
+Schooler,Where's the fun in playing fair?,,"Sombra, voice line",,playing fair|fun playing|fair
+Schooler,EMP activated!,,"Sombra, EMP (allies)",,emp
+Schooler,"Une balle, un mort.",One shot one kill,"Widowmaker, voice line (French)",,balle|un mort|one shot|one kill
+Schooler,No one can hide from my sight.,No one can hide from my sights,"Widowmaker, Infra-Sight (self and allies)",,can hide|no one hide|hide
+Schooler,I'm your huckleberry.,,"Cassidy, voice line",,huckleberry
+Schooler,Reach for the sky.,,"Cassidy, voice line",,reach sky|reach for the sky|reach
+Schooler,Draw!,,"Cassidy, Deadeye while firing",,draw
+Common,Tactical Visor activated.,,"Soldier: 76, Tactical Visor (allies)",,tactical visor|visor
+Common,"Ladies and gentlemen, start your engines!",,"Junkrat, RIP-Tire (allies)",,ladies|gentlemen|start engines|engines
+Schooler,The dragon becomes me!,,"Genji, Dragonblade (allies)",,dragon becomes|becomes me
+Schooler,Let the dragon consume you!,,"Hanzo, Dragonstrike (allies)",,consume|dragon consume
+Schooler,Dong zhu! Bu xu zou!,,"Mei, Blizzard (enemy version, Mandarin)",,dong zhu|bu xu zou|zou
+Common,Helden sterben nicht!,,"Mercy, Valkyrie (enemy version, German)",,helden|sterben|nicht
+Common,Nano boost administered.,,"Ana, Nano Boost (allies)",,nano boost|nano|administered
+Schooler,You're powered up! Get in there!,,"Ana, Nano Boost (boosted ally)",,powered up|powered
+Schooler,Surrender to my will!,,"Moira, Coalescence (self and allies)",,surrender
+Schooler,Fire at will!,,"Zarya, Graviton Surge (allies)",,fire will|at will
+Schooler,Vamos esculachar!,,"Lucio, Sound Barrier (enemy version, Portuguese)",,vamos|esculachar
+Schooler,Setting out the welcome mat!,,"Torbjorn, Molten Core (allies)",,welcome mat|mat welcome|setting out
+Schooler,Rocket Barrage incoming!,,"Pharah, Barrage (allies)",,rocket barrage|barrage incoming
+Schooler,Clearing the area.,,"Reaper, Death Blossom (allies)",,clearing|clearing area
+Schooler,Let the Kitsune guide you!,,"Kiriko, Kitsune Rush (self and allies)",,kitsune guide|guide you
+Schooler,Incoming!,,"Doomfist, Meteor Strike (allies)",,incoming
+Schooler,"Get in there, Bob.",,"Ashe, B.O.B. (allies)",,there bob|get bob
+Schooler,Alla till mig!,,"Brigitte, Rally (enemy version, Swedish)",,alla till|till mig|alla
+Schooler,Curious...,,"Winston, voice line",,curious
+Schooler,"Houston, uh... we have a problem.",Houston we have a problem,"Winston, voice line",,houston
+Schooler,Watch and learn.,,"Cassidy, voice line",,watch learn|watch and learn
+Schooler,A single death can change everything.,,"Widowmaker, voice line",,single death|change everything
+Schooler,We are in harmony.,,"Zenyatta, default voice line",,harmony
+Schooler,Free your mind.,,"Zenyatta, voice line",,free your mind|free mind
+Schooler,"Say, ahh!",,"Mercy, melee final blow",,say ahh|ahh
+Schooler,Speed kills!,,"Tracer, elimination line",,speed kills
+Schooler,Doo-woo!,,"Bastion, default voice line",,doo woo|woo
+Schooler,I require medical attention.,,"Mercy, communication wheel",,medical attention|require medical
+Rare,Warihum quwitak!,Warihum quwitik,"Ana, Nano Boost (enemy version, Arabic)",,warihum|quwitak|quwitik
+Schooler,Unloading scrap.,,"Roadhog, Whole Hog (allies)",,unloading|scrap
+Schooler,Reality bends to my will!,,"Symmetra, Photon Barrier (allies)",,bends|reality bends
+Rare,Yahi param vaastavikta hai!,Yahee param vaastavikata hai,"Symmetra, Photon Barrier (enemy version, Hindi)",,param|vaastavikta|vaastavikata|yahi
+Rare,Géill do mo thoil!,,"Moira, Coalescence (enemy version, Irish)",,geill|thoil|mo thoil
+Rare,Meet your fate!,,"Orisa, Terra Surge (allies)",,meet fate|meet your fate|fate
+Rare,Pade ayanmo re!,,"Orisa, Terra Surge (enemy version, Yoruba)",,pade|ayanmo
+Rare,"Suffer, as I have!",,"Ramattra, Annihilation (enemy version)",,suffer
+Schooler,Rip them to pieces!,,"Ramattra, Annihilation (allies)",,rip them|pieces|rip pieces
+Rare,Time for the reckoning!,,"Junker Queen, Rampage (enemy version)",,reckoning
+Schooler,Let's take 'em to the Wasteland!,,"Junker Queen, Rampage (allies)",,wasteland
+Rare,Ogon po gotovnosti!,,"Zarya, Graviton Surge (enemy version, Russian)",,ogon|gotovnosti
+Rare,Het universum zingt voor mij!,,"Sigma, Gravitic Flux (enemy version, Dutch)",,universum|zingt|het universum
+Schooler,What is that melody?,,"Sigma, Gravitic Flux (allies)",,melody
+Rare,Area denied.,,"Wrecking Ball, Minefield (enemy version)",,area denied|denied
+Schooler,Minefield deployed.,,"Wrecking Ball, Minefield (allies)",,minefield|minefield deployed
+Rare,This ends now!,,"Sojourn, Overclock (enemy version)",,ends now|this ends
+Rare,It's go time!,,"Sojourn, Overclock (allies)",,go time
+Rare,Excavation initiation!,,"Venture, Tectonic Shock (enemy version)",,excavation|initiation
+Rare,Plotting out the dig site!,,"Venture, Tectonic Shock (allies)",,dig site|plotting|dig
+Rare,Personne n'échappe à mon regard.,Personne n'echappe a mon regard,"Widowmaker, Infra-Sight (enemy version, French)",,personne|echappe|regard
+Rare,Kitsune no kagizume o tokihanate!,Kitsune no kagidzume o tokihanate,"Kiriko, Kitsune Rush (enemy version, Japanese)",,kagizume|kagidzume|tokihanate|kitsune no
+Rare,Vide bal sou yo!,,"Baptiste, Amplification Matrix (enemy version, Haitian Creole)",,vide bal|bal sou|vide
+Rare,Life protects life!,,"Lifeweaver, Tree of Life (self and allies)",,life protects|protects life|protects
+Rare,Face the sunrise!,,"Illari, Captive Sun (self and allies)",,sunrise|face sunrise
+Schooler,Welcome to orbit!,,"Juno, Orbital Ray (self and allies)",,welcome orbit|orbit
+Rare,Locking satellite vector!,,"Juno, Orbital Ray (enemy version)",,locking|satellite|vector
+Rare,Adaptive circuits engaged!,,"Echo, Duplicate (enemy version)",,adaptive circuits|adaptive|circuits
+Rare,Duplication initiated!,,"Echo, Duplicate (allies)",,duplication|initiated
+Rare,Inti lluqsimun!,,"Illari, Captive Sun (enemy version, Quechua)",,inti|lluqsimun
+Rare,Chii-wit bpok-bpaawng chii-wit!,,"Lifeweaver, Tree of Life (enemy version, Thai)",,chii|bpok|bpaawng
+Rare,Se se'i koikiiki!,,"Mauga, Cage Fight (enemy version, Samoan)",,koikiiki|koiki
+Rare,We got them where we want them!,,"Mauga, Cage Fight (allies)",,where we want|want them|got them
+Rare,Tear it down!,,"Hazard, Downpour (enemy version)",,tear it|tear down|tear
+Rare,Bringing the rain!,,"Hazard, Downpour (allies)",,bringing rain|bringing
+Deep Cut,Nu vanker der!,,"Freja, Bola Shot (enemy version, Danish)",,vanker|nu vanker
+Rare,Hunting them down!,,"Freja, Bola Shot (allies)",,hunting|hunting down
+Deep Cut,Arriva la punizione!,,"Vendetta, Sundering Blade (enemy version, Italian)",,arriva|punizione
+Rare,Retribution comes!,,"Vendetta, Sundering Blade (allies)",,retribution
+Deep Cut,Huoyu fen tian!,,"Anran, Vermillion Ascent (enemy version, Mandarin)",,huoyu|fen tian|tian
+Deep Cut,Scorch the sky!,,"Anran, Vermillion Ascent (allies)",,scorch|scorch sky
+Deep Cut,Zhuque zhan chi!,,"Anran, Vermillion Revival (enemy version, Mandarin)",,zhuque|zhan chi
+Deep Cut,Rising from the ashes!,,"Anran, Vermillion Revival (allies)",,ashes|rising ashes|rising
+Deep Cut,Etsi ja tuhoa!,,"Emre, Override Protocol (enemy version, Finnish)",,etsi|tuhoa
+Deep Cut,Search and destroy!,,"Emre, Override Protocol (allies)",,search destroy|destroy|search
+Deep Cut,Mere mutabiq chalo!,,"Domina, Panopticon (enemy version, Punjabi)",,mutabiq|chalo|mere
+Deep Cut,Serve my design!,,"Domina, Panopticon (allies)",,serve design|design|serve
+Deep Cut,Bagsalnala!,,"D.Mon, Limit Break (enemy version, Korean)",,bagsalnala|bagsal
+Deep Cut,Game over!,,"D.Mon, Limit Break (allies)",,game over
+Deep Cut,Kore ga atashi no narenohateda!,,"Shion, Satsuriku Spree (enemy version, Japanese)",,narenohateda|atashi|kore ga
+Deep Cut,See what I've become!,,"Shion, Satsuriku Spree (allies)",,see become|see what|ve become
+Deep Cut,Eyes on the skies!,,"Sierra, Trailblazer (enemy version)",,eyes skies|skies|eyes on
+Deep Cut,Deploying R.O.T.H. unit!,,"Sierra, Trailblazer (allies)",,deploying|roth|r o t h
+Deep Cut,The jig is up!,,"Hudson, Lights Out (enemy version)",,jig
+Deep Cut,Let's take 'em downtown!,,"Hudson, Lights Out (allies)",,downtown
+Rare,Reverse the tide!,,"Wuyang, Tidal Blast (self and allies)",,reverse tide|reverse|tide
+Deep Cut,Li wan kuang lan!,,"Wuyang, Tidal Blast (enemy version, Mandarin)",,kuang lan|wan kuang|kuang
+Deep Cut,"Protect us, kekkai!",,"Mizuki, Kekkai Sanctuary (self and allies)",,kekkai|protect us
+Deep Cut,Noroi wo tachikire!,Noroi o tachikire,"Mizuki, Kekkai Sanctuary (enemy version, Japanese)",,noroi|tachikire
+Deep Cut,Embrace your salvation!,,"Doctrine, Deliverance (self and allies)",,embrace|salvation
+Deep Cut,Magumo anonditeerera!,,"Doctrine, Deliverance (enemy version, Shona)",,magumo|anonditeerera
+Deep Cut,"Auf Wiedersehen, Doppelgänger!",,"Mercy, eliminating another Mercy during Valkyrie (German)",,wiedersehen|doppelganger|auf wiedersehen
+One in a Krillmas,"Emre, benim adim Emre.",Emre my name is Emre|Emre benim adım Emre,"Emre, after Override Protocol ends (Turkish)","When Override Protocol ends, Emre can mutter ""Emre, benim adim Emre"", Turkish for ""Emre, my name is Emre"".",benim adim|benim|my name
+Common,Group up with me.,Group up here|Group up,"Every hero, communication wheel",,group up|form up|join me
+Common,Thanks!,Thank you,"Every hero, communication wheel",,thanks|thank you|thank
+Common,Hello!,Hello there|Hi|Hey,"Every hero, communication wheel",,hi|hey|hello there|greetings
+Common,My ultimate is charging.,Ultimate charging|Ult charging,"Every hero, communication wheel",,ultimate charging|ultimate is charging|ult charging|ultimate charge
+Common,My ultimate is ready!,Ultimate ready|Ult ready,"Every hero, communication wheel",,ultimate ready|ultimate is ready|ult ready|ultimates ready
+Common,Acknowledged.,Understood|Got it|Copy that,"Every hero, communication wheel",,acknowledged|acknowledge|understood|copy that|got it
+Schooler,I need armor.,Need armor,"Every hero, communication wheel",,need armor|need armour|armor
+Schooler,Fall back!,,"Every hero, communication wheel",,fall back
+Schooler,Push forward!,,"Every hero, communication wheel",,push forward
+Common,I need help!,Help me,"Every hero, communication wheel",,need help|help me|need assistance
+Common,On my way.,En route|Be right there,"Every hero, communication wheel",,on my way|en route|be right there
+Schooler,You're welcome.,Don't mention it|No problem,"Every hero, communication wheel",,welcome|dont mention|no problem|my pleasure
+Schooler,Sorry.,My bad|My mistake|My apologies,"Every hero, communication wheel",,sorry|my bad|my mistake|apologies
+Schooler,Goodbye.,Bye|Farewell|See ya,"Every hero, communication wheel",,goodbye|bye|farewell|see ya
+Rare,3... 2... 1...,Three two one,"Every hero, communication wheel (countdown)",,three two one|countdown
+Schooler,Loud and clear.,I read you,"Many heroes, communication wheel (acknowledge)",,loud clear|read you
+Schooler,Ready.,I'm ready|I am ready,"Every hero, communication wheel",,ready
+Schooler,Are you with me?,Are you with us,"Winston, Recall animated short",,with me|with us|are you with
+Schooler,"I'm not a monkey, I'm a scientist!",I'm not a monkey,"Winston, Recall animated short (to Reaper)",,not monkey|monkey scientist|not a monkey
+Schooler,"Trying to crash another party, love?",,"Tracer, Alive cinematic (to Widowmaker)",,crash party|crash another|another party
+Schooler,Never accept the world as it appears to be. Dare to see it for what it could be.,Never accept the world as it appears to be,"Dr. Winston, Recall animated short",,never accept|dare to see|accept world|appears
+Schooler,"The world needs us now, more than ever!",The world needs us now,"Winston's recall message, Recall short",,needs us|world needs us|more than ever
+Schooler,Live with honor! Die with glory!,Live with honor|Die with glory,"Balderich and Reinhardt, Honor and Glory animated short",,live honor|die glory|live with honor|die with glory
+Schooler,I have been called. I must answer.,I have been called,"Reinhardt and Balderich, Honor and Glory animated short",,been called|must answer
+Rare,Be their shield!,,"Balderich to Reinhardt, Honor and Glory animated short",,their shield|be shield
+Schooler,Real life is not like the stories our father told us.,Real life is not like the stories our fathers told us,"Hanzo, Dragons animated short",,real life|stories father|stories fathers
+Schooler,I have accepted what I am and I have forgiven you. Now you must forgive yourself.,I have accepted what I am,"Genji, Dragons animated short",,forgiven you|forgive yourself|accepted what
+Rare,Honor resides in one's actions.,,"Genji, Dragons animated short",,resides|honor resides
+Schooler,Only a Shimada can control the dragons.,,"Hanzo, Dragons animated short",,only shimada|control dragons|shimada control
+Schooler,You are not the first assassin sent to kill me and you will not be the last.,,"Hanzo, Dragons animated short",,first assassin|not be the last|assassin sent
+Rare,"Old habits die hard, I guess.",,"Soldier: 76, Hero animated short (to Alejandra)",,habits guess|hard i guess
+Rare,"You're one of those heroes, aren't you?",,"Alejandra, Hero animated short (to Soldier: 76)",,one of those heroes|those heroes
+Schooler,"At the moment of the kill, they are never more alive.",,"Widowmaker, Alive cinematic",,moment kill|never more alive|more alive
+Rare,"When I was a girl, I had a fear of spiders.",,"Widowmaker, Alive cinematic",,fear of spiders|fear spiders|spiders
+Schooler,Looks like the party is over.,,"Widowmaker, Alive cinematic (before the shot)",,looks like party|party is over
+Rare,"Clock's ticking, amiga.",,"Sombra, Infiltration animated short (to Volskaya)",,clock ticking|clocks ticking|amiga
+Deep Cut,I'm here to make a friend.,,"Sombra, Infiltration animated short (to Volskaya)",,make friend|make a friend|here to make
+Rare,Say hi to the monkey for me.,,"Cassidy, Reunion animated short",,hi monkey|say hi
+Schooler,"Hey there, cowboy.",,"Echo, Reunion animated short",,hey there cowboy|there cowboy|cowboy
+Schooler,Jesse McCree. Been a while. You promised you'd write.,You promised you'd write,"Ashe, Reunion animated short",,promised write|promised you|been a while
+Deep Cut,I will not be ignored!,,"Ashe, Reunion animated short (tied up)",,not be ignored|will not ignored|ignored
+Rare,I'm going to rebuild B.O.B. and have him rip off your other arm!,,"Ashe, Reunion animated short",,rebuild|rip off|other arm
+Deep Cut,"Sorry about that, B.O.B. No hard feelings?",,"Cassidy, Reunion animated short",,sorry bob|no hard feelings bob
+Deep Cut,"Stop monitoring my vitals, Athena.",,"Winston, Recall animated short",,monitoring vitals|vitals|monitoring
+Schooler,"Winston? Is that you, love? Oh, it's been too long!",,"Tracer, Recall animated short",,is that you love|too long|been too long
+Deep Cut,Extraction at 32%.,,"Athena, Recall animated short",,extraction|thirty two
+Deep Cut,"Mondatta is in danger, shooter on the roof!",,"Tracer, Alive cinematic",,shooter roof|mondatta danger|shooter on
+Deep Cut,"Adieu, cherie.",Adieu cheri,"Widowmaker, Alive cinematic",,adieu|cherie|cheri
+Deep Cut,Human. Machine. We are all one within the Iris.,,"Mondatta, Alive cinematic",,all one|within iris|within the iris|human machine
+Common,"Cheers, love! It's time to save the world.",,"Tracer, hero select",,time to save the world|save the world|cheers love time
+Rare,"Don't worry, I'll be right behind you.",,"Mercy, hero select",,right behind you|right behind|worry right
+Rare,Honor is all I have left.,,"Hanzo, hero select",,honor left|all i have left
+Rare,"Together, we'll strike them down!",,"Reinhardt, hero select",,strike them down|strike down|together strike
+Rare,Time to save the world? Game on!,,"D.Va, hero select",,game on|save world game
+Rare,I aim to devastate.,,"Widowmaker, hero select",,aim devastate|devastate
+Rare,I will not leave a broken world behind.,,"Ana, hero select",,broken world|leave broken|world behind
+Rare,Every soldier needs a cause.,,"Soldier: 76, hero select",,soldier needs|needs cause|every soldier
+Rare,We're here to be heard!,,"Lúcio, hero select",,here to be heard|be heard|heard
+Rare,A better world is possible today.,,"Winston, hero select",,better world|possible today|world possible
+Rare,Plenty of bombs to go around!,,"Junkrat, hero select",,plenty bombs|bombs go around|bombs around
+Rare,Someone needs to fill this saddle.,,"Cassidy, hero select",,fill saddle|fill this saddle|saddle
+Rare,You can't escape death.,,"Reaper, hero select",,escape death|cant escape
+Rare,"Come on, Snowball! They need our help!",,"Mei, hero select",,snowball|need our help|snowball help
+Rare,We will crush them!,,"Zarya, hero select",,crush them|will crush|crush
+Rare,Strike from above.,,"Pharah, hero select",,strike above|strike from above|from above
+Rare,Apocalypse ain't over.,,"Roadhog, hero select",,apocalypse|apocalypse over
+Rare,Tools in hand; brain in gear.,,"Torbjörn, hero select",,tools hand|brain gear|tools in hand|brain in gear
+Rare,Weapons operational. Grapple primed. Hamster pumped.,,"Wrecking Ball, hero select",,hamster pumped|grapple primed|weapons operational|hamster
+Rare,"Amid discord, we will find tranquility.",,"Zenyatta, hero select",,amid discord|discord find|find tranquility
+Rare,Humanity is shackled. I will find the key.,,"Moira, hero select",,humanity shackled|shackled|find key|find the key
+Deep Cut,Our future will be forged in conflict.,,"Doomfist, hero select",,forged conflict|forged in conflict|future forged
+Deep Cut,"In my world, there are no secrets.",,"Sombra, hero select",,no secrets|my world secrets|world no secrets
+Deep Cut,Breaking me down just builds me up.,,"Brigitte, hero select",,breaking me down|builds me up|builds up
+Deep Cut,Only in unity will we find strength.,,"Orisa, hero select",,in unity|unity strength|only unity
+Deep Cut,I'm the last one you'll ever cross.,,"Ashe, hero select",,last one cross|ever cross|last youll ever
+Deep Cut,I'll find my own path.,,"Kiriko, hero select",,find my own path|own path|find own path
+Rare,Why seek answers when we do not know the question?,,"Sigma, hero select",,seek answers|know the question|know question
+Rare,"From imperfection, we build a new world.",,"Symmetra, hero select",,imperfection|build new world|from imperfection
+Deep Cut,"Another day, another battlefield.",,"Baptiste, hero select",,another battlefield|another day battlefield|day another battlefield
+Deep Cut,I am always ready to learn.,,"Echo, hero select",,always ready learn|ready to learn|ready learn
+Deep Cut,We're in this together. All of us.,,"Sojourn, hero select",,in this together all|all of us together|together all of us
+Deep Cut,My throne is where I say it is.,,"Junker Queen, hero select",,my throne|throne where|throne say
+Deep Cut,We will have peace at any cost.,,"Ramattra, hero select",,peace at any cost|peace any cost|any cost
+Deep Cut,Spend every moment growing into who you truly are.,,"Lifeweaver, hero select",,growing into|moment growing|who you truly are
+Deep Cut,I carry my burdens alone.,,"Illari, hero select",,carry burdens|burdens alone|carry my burdens
+Deep Cut,A gun in each hand and a smile on my face!,,"Mauga, hero select",,gun each hand|smile on my face|smile my face
+Deep Cut,Let's make history!,,"Venture, hero select",,make history|lets make history
+Deep Cut,One small step at a time!,,"Juno, hero select",,small step|one small step
+Deep Cut,"If you're in it with me, you're in it for life.",,"Hazard, hero select",,in it for life|in it with me|it for life
+Deep Cut,I always deliver.,,"Freja, hero select",,always deliver|i always deliver
+Deep Cut,You know what they say. Just go with the flow.,,"Wuyang, hero select",,you know what they say|they say go
+Deep Cut,I am the empire.,,"Vendetta, hero select",,am the empire|empire
+Deep Cut,The fire in my heart will never burn out.,,"Anran, hero select",,fire in my heart|never burn out|burn out
+Deep Cut,I'll put it all on the line.,,"Emre, hero select",,put it all on|all on the line|on the line
+Deep Cut,The perfect world is shaped by my hand.,,"Domina, hero select",,perfect world|shaped by my hand|shaped hand
+Deep Cut,I'll decide my own fate.,,"Mizuki, hero select",,decide my own fate|decide own fate|decide fate
+Deep Cut,Pain is mine to master.,,"Shion, hero select",,pain mine master|mine to master|pain is mine
+Deep Cut,"Always climb, never fall.",,"Sierra, hero select",,climb never fall|always climb|never fall
+Deep Cut,"Play together, win together.",,"D.Mon, hero select",,win together|play together
+Deep Cut,Death is not my destiny.,,"Doctrine, hero select",,not my destiny|death destiny|my destiny
+Deep Cut,There's always more to uncover.,,"Hudson, hero select",,more to uncover|always uncover|uncover
+Deep Cut,Negaeba heiwa wa otozure yo.,,"Genji, hero select (Japanese)",,negaeba|otozure|heiwa wa
+Deep Cut,Terminalen aktiveras.,Terminal activated,"Jetpack Cat, hero select (Swedish)",,terminalen|aktiveras
+Common,The world could always use more heroes.,,"Tracer, voice line",,world could|use more heroes|more heroes
+Schooler,Keep calm and Tracer on!,,"Tracer, voice line",,keep calm|tracer on
+Rare,Blinkity-blinkity! Tracer's here! Yeah!,,"Tracer, set-up chatter",,blinkity
+Rare,And she's back in the game!,,"Tracer, respawn line",,back in the game|back game
+Schooler,"Sorry, I'm taken!",,"Tracer, voice line",,im taken|sorry taken|taken
+Schooler,Eat my dust!,,"Tracer, voice line",,eat my dust|dust
+Schooler,"Bit dodgy, don't you think?",,"Tracer, voice line",,dodgy
+Deep Cut,"It's called a marathon, but once I do it they'll call it a Tracer-thon.",,"Tracer, voice line",,tracer thon|tracerthon|marathon
+Rare,Looks like you need a time out.,,"Tracer, voice line",,time out|need a time out
+Schooler,Sorry I'm late!,,"Tracer, voice line",,sorry late|im late
+Deep Cut,I got lucky with my call sign. Can you imagine if they'd call me Zippy?,,"Tracer, set-up chatter",,zippy|call sign
+Deep Cut,I have a need... for swiftness.,,"Tracer, set-up chatter (Top Gun nod)",,need for swiftness|swiftness
+Deep Cut,Gentle reminder: you started it!,,"Tracer, revenge elimination line",,gentle reminder|you started it
+Deep Cut,Smashing! Get it?,,"Tracer, melee final blow",,smashing get it
+Rare,"Ice wall, coming up!",,"Mei, ability line",,ice wall coming|wall coming up|ice wall
+Rare,Here's the wall you ordered!,,"Mei, Ice Wall ability line",,wall you ordered|wall ordered
+Rare,Try climbing that!,,"Mei, Ice Wall ability line",,try climbing|climbing that
+Schooler,Doctor's orders.,,"Mercy, voice line",,doctors orders|doctor orders
+Schooler,The doctor is in!,,"Mercy, voice line",,doctor is in|doctor in
+Schooler,Someone call the whambulance!,,"Mercy, voice line",,whambulance
+Schooler,Take two and call me in the morning.,,"Mercy, voice line",,take two|call me in the morning|in the morning
+Rare,How barbaric.,,"Mercy, voice line",,barbaric
+Deep Cut,I'll send you my consultation fee.,,"Mercy, voice line",,consultation fee|consultation
+Schooler,Need a second opinion?,,"Mercy, voice line",,second opinion
+Rare,"On a scale of 1 to 10, how is your pain?",,"Mercy, voice line",,scale of 1|how is your pain|your pain
+Schooler,"I'm not a miracle worker... Well, not always.",,"Mercy, voice line",,miracle worker|not always
+Deep Cut,Would you like the sponge or the spray?,,"Mercy, voice line",,sponge spray|sponge or the spray|sponge
+Schooler,Your guardian angel.,,"Mercy, voice line",,guardian angel
+Rare,You should really get that looked at.,,"Mercy, voice line",,looked at|get that looked
+Deep Cut,Zero System activated!,,"Mercy, Zero skin voice line",,zero system
+Deep Cut,"Dance, Carmen!",,"Mercy, Mephisto/opera skin voice line",,carmen
+Deep Cut,Sprechstunde bei der Frau Doktor.,,"Mercy, voice line (German)",,sprechstunde|frau doktor
+Deep Cut,Angel at your shoulder!,,"Mercy, Guardian Angel ability line",,angel at your shoulder|angel shoulder
+Deep Cut,Deine Pflicht ist nicht getan!,,"Mercy, Guardian Angel (hostile, German)",,pflicht|nicht getan
+Common,Catch phrase!,,"Reinhardt, voice line",,catch phrase|catchphrase
+Rare,Smashing!,,"Reinhardt, voice line",,smashing
+Rare,Crusader online!,,"Reinhardt, voice line",,crusader online
+Rare,Bring me another.,,"Reinhardt, voice line",,bring me another|bring another
+Schooler,One hundred percent German power!,,"Reinhardt, voice line",,german power|hundred percent german|100 percent
+Schooler,Would you like to see my muscles?,,"Reinhardt, voice line",,my muscles|see muscles
+Deep Cut,"Ah, this old dog still knows a few tricks.",,"Reinhardt, voice line",,old dog|knows a few tricks
+Deep Cut,"Strong as an ox? Ha! Strong as eight oxen, maybe!",,"Reinhardt, voice line",,eight oxen|strong as an ox
+Schooler,Prost!,,"Reinhardt, voice line",,prost
+Schooler,Beer!,,"Reinhardt, voice line",,beer
+Schooler,Unstoppable!,,"Reinhardt, voice line",,unstoppable
+Deep Cut,You shame yourself!,,"Reinhardt, voice line",,shame yourself
+Deep Cut,Our tale begins in Adlersbrunn...,,"Reinhardt, voice line",,adlersbrunn|our tale begins
+Deep Cut,Six demonic hearts burn within my chest!,,"Reinhardt, voice line",,demonic hearts|six demonic
+Rare,I feel like I could build a Pyramid!,,"Reinhardt, voice line",,build a pyramid|pyramid
+Deep Cut,This isn't even my third-most-final form!,,"Reinhardt, voice line",,third most final|final form
+Deep Cut,I would know if I was a robot. Wouldn't I?,,"Reinhardt, voice line",,would know robot|i was a robot|wouldnt i
+Deep Cut,Glittering prizes!,Oh! Glittering prizes!,"Reinhardt, voice line",,glittering prizes|glittering
+Rare,Barrier up!,,"Reinhardt, Barrier Field ability line",,barrier up
+Deep Cut,Come out and face me!,,"Reinhardt, Barrier Field ability line",,face me|come out
+Deep Cut,"As Balderich always said: ""Together, we are stronger than..."" Ah... I forget the rest.",,"Reinhardt, set-up chatter",,balderich always said|forget the rest
+Deep Cut,Anyone else?,,"Reinhardt, kill streak line",,anyone else
+Deep Cut,I was napping. Did anyone read the mission brief?,,"Reinhardt, set-up chatter",,napping|mission brief
+Deep Cut,A fine day for charging and hitting things!,,"Reinhardt, set-up chatter",,charging and hitting|hitting things
+Schooler,"Aw, yeah!",,"D.Va, voice line",,aw yeah
+Schooler,D.Va: 1! Bad guys: 0.,,"D.Va, voice line",,bad guys|bad guys 0
+Rare,Here comes a new challenger!,,"D.Va, voice line",,new challenger
+Rare,Winky face!,,"D.Va, voice line",,winky
+Schooler,I'm #1!,,"D.Va, voice line",,number one|im number|im 1
+Schooler,Scoreboard.,,"D.Va, voice line",,scoreboard
+Schooler,No hacks required.,,"D.Va, voice line",,no hacks|hacks required
+Schooler,Nice try.,,"D.Va, voice line",,nice try
+Schooler,Level up!,,"D.Va, voice line",,level up
+Schooler,You're the GOAT!,,"D.Va, voice line",,the goat|goat
+Rare,"Winnable, winnable, winnable!",,"D.Va, voice line",,winnable
+Deep Cut,Want to hear something scary? Easy mode.,,"D.Va, voice line",,hear something scary|something scary
+Deep Cut,Diagnostics complete. All systems go.,,"D.Va, voice line",,diagnostics|all systems go
+Deep Cut,I know my KDR.,,"D.Va, voice line",,kdr|know my kdr
+Schooler,I'm a professional.,,"D.Va, voice line",,im a professional|professional
+Rare,Perfect weather for a hotteok.,,"D.Va, voice line",,hotteok
+Deep Cut,It was Mother Sphere... She must've heard me.,,"D.Va, voice line",,mother sphere|mustve heard
+Deep Cut,This is more than an upgrade! It's an evolution!,,"D.Va, voice line",,more than an upgrade|an evolution|upgrade evolution
+Rare,"Don't tilt, Hana. You got this!",,"D.Va, respawn line",,dont tilt|tilt hana
+Rare,Am I getting stream-sniped?,,"D.Va, respawn line",,stream sniped|stream sniper
+Rare,Tokki mobilizing!,,"D.Va, set-up chatter",,tokki
+Rare,This game is sooo free!,,"D.Va, team kill line",,sooo free|game is free|so free
+Rare,Initiating defense matrix!,,"D.Va, Defense Matrix ability line",,initiating defense|defense matrix
+Rare,Gotta bail!,BRB,"D.Va, Eject! ability line",,gotta bail|bail
+Rare,Pilot disengaging!,,"D.Va, Eject! ability line",,pilot disengaging|disengaging
+Deep Cut,"Ooh, jjangi-da!",,"D.Va, voice line (Korean)",,jjangi
+Deep Cut,"Geim-eul hamyeon, igyeoyaji.",I play to win,"D.Va, voice line (Korean)",,geim|igyeoyaji|hamyeon
+Schooler,Kakugo!,,"Genji, voice line (Japanese)",,kakugo
+Common,Mada mada!,,"Genji, voice line (Japanese)",,mada mada
+Rare,Kuso!,,"Genji, voice line (Japanese)",,kuso
+Rare,Yoshi!,,"Genji, voice line (Japanese)",,yoshi
+Deep Cut,"Iza, jinjō ni shōbu!",,"Genji, voice line (Japanese)",,iza|jinjo|shobu
+Deep Cut,Waga tamashī wa fukushu o motomeru.,Waga tamashii wa fukushu wo motomeru,"Genji, voice line (Japanese)",,tamashi|tamashii|fukushu|motomeru
+Schooler,Hah! Simple.,,"Genji, voice line",,hah simple|simple
+Rare,"Measure twice, cut once.",,"Genji, voice line",,measure twice|cut once
+Schooler,You are only human.,,"Genji, voice line",,only human|you are only human
+Rare,A steady blade balances the soul.,,"Genji, voice line",,steady blade|balances soul|blade balances
+Deep Cut,I am the sword in the shadows.,,"Genji, voice line",,sword in the shadows|sword shadows
+Schooler,The dragon and I are one!,,"Genji, voice line",,dragon and i|dragon i are one
+Schooler,My name is... green cyborg ninja dude.,,"Genji, voice line",,green cyborg|ninja dude|cyborg ninja dude
+Schooler,Wait... we had homework?,,"Genji, voice line",,had homework|we had homework|homework
+Rare,Fuzzy slippers balance the mind.,,"Genji, voice line",,fuzzy slippers|slippers
+Schooler,Rust... my greatest weakness.,,"Genji, voice line",,rust greatest|rust weakness|greatest weakness
+Rare,Kaedama!,,"Genji, voice line (Japanese, ramen refill)",,kaedama
+Deep Cut,The sword is an elegant weapon for a more civilized age.,,"Genji, voice line (Star Wars nod)",,elegant weapon|civilized age
+Rare,Ryu-ichimonji strikes.,,"Genji, voice line",,ichimonji
+Rare,My Halloween costume? Cyborg ninja.,,"Genji, voice line",,halloween costume cyborg|cyborg ninja
+Rare,Is that the best you can do?,,"Genji, Deflect ability line",,best you can do|deflect best
+Rare,Retaliation is swift!,,"Genji, Deflect ability line",,retaliation
+Deep Cut,The winds of death are strong.,,"Genji, multi kill line",,winds of death|winds death
+Deep Cut,I learned that from my brother.,,"Genji, melee final blow",,learned brother|from my brother
+Schooler,Simple geometry.,,"Hanzo, voice line",,simple geometry|geometry
+Rare,Never second best!,,"Hanzo, voice line",,second best
+Schooler,Flow like water.,,"Hanzo, voice line",,flow like water|flow water
+Deep Cut,"From one thing, know ten thousand things.",,"Hanzo, voice line",,ten thousand|know ten
+Schooler,Insolent cur.,,"Hanzo, voice line",,insolent|cur
+Deep Cut,Pointless frivolity.,,"Hanzo, voice line",,pointless frivolity|frivolity
+Schooler,Sake!,,"Hanzo, voice line",,sake
+Schooler,Unacceptable.,,"Hanzo, voice line",,unacceptable
+Schooler,Expect nothing less.,,"Hanzo, voice line",,expect nothing less|nothing less
+Rare,The Shimada empire will rise again.,,"Hanzo, voice line",,shimada empire|empire rise
+Schooler,You do not want to rouse the dragon.,,"Hanzo, voice line",,rouse the dragon|rouse dragon
+Rare,"I choose you, spirit dragon.",,"Hanzo, voice line (Pokemon nod)",,choose you|spirit dragon
+Rare,"Without the fox, the dragon would have been lost.",,"Hanzo, voice line",,without the fox|without fox
+Rare,Does the puppet see its strings?,,"Hanzo, voice line",,puppet|strings
+Schooler,Watch your step. It's a long way down.,,"Hanzo, voice line",,long way down|watch your step
+Deep Cut,The archer vanished into the darkness...,,"Hanzo, voice line",,archer vanished|vanished darkness
+Deep Cut,"Master your fears, lest they master you.",,"Hanzo, voice line",,lest they master|master your fears
+Deep Cut,Pool party? Sounds like a trap.,,"Hanzo, voice line",,pool party|sounds like a trap
+Rare,Shot through the heart. And I'm to blame.,,"Hanzo, voice line (Bon Jovi nod)",,shot through the heart|to blame
+Deep Cut,Let fly.,,"Hanzo, voice line",,let fly
+Rare,Marked by the dragon.,,"Hanzo, Sonic Arrow ability line",,marked by the dragon|marked dragon
+Rare,Do you fear me yet?,,"Hanzo, kill streak line",,fear me yet
+Deep Cut,I will beg forgiveness... later.,,"Hanzo, multi kill line",,beg forgiveness|forgiveness later
+Rare,"As good as I am with a bow, I promise you, I was better with a sword.",,"Hanzo, set-up chatter",,better with a sword|good with a bow
+Deep Cut,"I craft my own arrows. Each one, a meditation.",,"Hanzo, set-up chatter",,craft my own arrows|meditation
+Schooler,Ouh là là.,Oh la la,"Widowmaker, voice line",,ouh la la|la la
+Rare,Let them eat cake.,,"Widowmaker, voice line",,eat cake|let them eat
+Rare,Encore?,,"Widowmaker, voice line",,encore
+Schooler,What's an aimbot?,,"Widowmaker, voice line",,aimbot
+Schooler,I don't miss.,,"Widowmaker, voice line",,dont miss|i dont miss
+Schooler,A perfect 10.,,"Widowmaker, voice line",,perfect 10|perfect ten
+Schooler,In your dreams.,,"Widowmaker, voice line",,in your dreams
+Schooler,Rude.,,"Widowmaker, voice line",,rude
+Rare,Magnifique.,,"Widowmaker, voice line (French)",,magnifique
+Rare,"À la vie, à la mort.",Til death do us part,"Widowmaker, voice line (French)",,la vie|la mort
+Deep Cut,Cherchez la femme.,,"Widowmaker, voice line (French)",,cherchez|femme
+Deep Cut,Et c'est comme ça.,,"Widowmaker, voice line (French)",,comme ca|et c est
+Schooler,"""Step into my parlor,"" said the spider to the fly.",Step into my parlour,"Widowmaker, voice line",,parlor|parlour|spider to the fly
+Deep Cut,Dame chance.,Lady Luck,"Widowmaker, voice line (French)",,dame chance|dame
+Deep Cut,Chasseurs toujours.,,"Widowmaker, voice line (French)",,chasseurs|toujours
+Deep Cut,Tout le plaisir est pour moi.,,"Widowmaker, voice line (French)",,plaisir|pour moi
+Deep Cut,Désolée.,,"Widowmaker, voice line (French, insincere)",,desolee|desole
+Schooler,Come closer. I won't bite.,,"Widowmaker, voice line",,come closer|wont bite
+Rare,You will be your own gravestone.,,"Widowmaker, voice line",,own gravestone|gravestone
+Deep Cut,Drift into the void.,,"Widowmaker, voice line",,drift into|drift void
+Rare,"You want me to have ""fun"" in the ""sun""?",,"Widowmaker, voice line",,fun in the sun|fun sun
+Deep Cut,The Countess was feared by all. Rightfully.,,"Widowmaker, voice line",,countess|feared by all
+Deep Cut,Araignée du matin: chagrin. Araignée du soir: cauchemar.,,"Widowmaker, voice line (French)",,araignee|cauchemar|chagrin
+Rare,I have no use for cookies.,,"Widowmaker, voice line",,use for cookies|cookies
+Deep Cut,"Sometimes, it's six shots, one kill.",,"Widowmaker, voice line",,six shots|shots one kill
+Deep Cut,We are simply on different levels.,,"Widowmaker, voice line",,different levels|simply different
+Deep Cut,Never disturb a spider in her web.,,"Widowmaker, revenge elimination line",,disturb a spider|disturb spider
+Deep Cut,Draw them into my web.,,"Widowmaker, set-up chatter",,into my web|draw them
+Deep Cut,It's a wonderful day to die.,,"Widowmaker, multi kill line",,wonderful day|day to die
+Schooler,Wanted: dead or alive.,,"Cassidy, voice line",,wanted dead|dead or alive
+Rare,I tried being reasonable. Didn't take to it.,,"Cassidy, voice line",,tried being reasonable|being reasonable
+Rare,Boom goes the dynamite.,,"Cassidy, voice line",,dynamite|boom goes
+Rare,I'm the quick. You're the dead.,,"Cassidy, voice line",,quick dead|the quick|im the quick
+Rare,I'm not good. I'm not bad. But I sure as hell ain't ugly.,,"Cassidy, voice line (Good, Bad, Ugly nod)",,aint ugly|not good not bad
+Schooler,I've got a bullet with your name on it.,,"Cassidy, voice line",,bullet with your name|bullet name
+Rare,You seem familiar. Ain't I killed you before?,,"Cassidy, voice line",,seem familiar|killed you before
+Deep Cut,I like both kinds of music: country and western.,,"Cassidy, voice line (Blues Brothers nod)",,both kinds of music|country and western|country western
+Deep Cut,It's a Cole day in hell.,,"Cassidy, kill streak line",,cole day|day in hell
+Rare,A man's gotta have rules.,,"Cassidy, voice line",,gotta have rules|have rules
+Schooler,Buckle up!,,"Cassidy, voice line",,buckle up
+Schooler,How do you like me now?,,"Cassidy, voice line",,like me now
+Rare,Don't sass me.,,"Cassidy, voice line",,sass me|dont sass
+Rare,Next round's on me.,,"Cassidy, voice line",,next round|rounds on me
+Deep Cut,"Your lips are movin', but I'm not hearin' any sense.",,"Cassidy, voice line",,lips are movin|lips movin|hearin any sense
+Deep Cut,"Hey, hands off the merchandise.",,"Cassidy, melee final blow",,off the merchandise|merchandise
+Rare,Maybe when hell freezes over.,,"Cassidy, voice line",,hell freezes|freezes over
+Rare,"Move 'em up, get 'em out!",,"Cassidy, kill streak line (Rawhide nod)",,move em up|get em out|rawhide
+Deep Cut,"Come on, Cole. Try a little harder.",,"Cassidy, respawn line",,come on cole|try a little harder
+Rare,"Not as quick as I used to be, but I'm still the fastest gun in the New West.",,"Cassidy, set-up chatter",,fastest gun|new west
+Deep Cut,"""Gunslinger"" never made sense to me. I don't sling guns; I sling bullets.",,"Cassidy, set-up chatter",,sling bullets|gunslinger never
+Deep Cut,"Rise and shine, mortals!",,"Cassidy, match start (skin-specific)",,rise and shine mortals|mortals
+Deep Cut,I ain't gathering no moss.,,"Cassidy, voice line",,gathering moss|no moss
+Deep Cut,"I hear you, pumpkin.",,"Cassidy, voice line",,hear you pumpkin|pumpkin
+Deep Cut,Chew on that.,,"Cassidy, elimination line",,chew on that|chew
+Schooler,I didn't start this war... But I'm damn well gonna finish it.,,"Soldier: 76, voice line",,start this war|finish it|didnt start
+Schooler,"Old soldiers never die, and they don't fade away.",,"Soldier: 76, voice line",,old soldiers|fade away
+Schooler,Young punks... Get off my lawn!,,"Soldier: 76, voice line",,off my lawn|young punks|get off my lawn
+Schooler,"That's ""sir"" to you.",,"Soldier: 76, voice line",,sir to you|thats sir
+Schooler,Stay frosty.,,"Soldier: 76, voice line",,stay frosty|frosty
+Schooler,Smells like victory.,,"Soldier: 76, voice line",,smells like victory|smells victory
+Schooler,You want a medal?,,"Soldier: 76, voice line",,want a medal|medal
+Rare,"Bring the noise, bring the ruckus.",,"Soldier: 76, voice line",,bring the noise|ruckus
+Rare,I'm an army of one.,,"Soldier: 76, voice line",,army of one|army one
+Schooler,Not on my watch.,,"Soldier: 76, voice line",,not on my watch|my watch
+Schooler,Don't call me a hero.,,"Soldier: 76, voice line",,dont call me a hero|call me a hero
+Schooler,I'm not your father.,,"Soldier: 76, voice line",,not your father
+Rare,Shape up! Or I'll have you cleaning stables.,,"Soldier: 76, voice line",,cleaning stables|stables
+Schooler,I've still got it.,,"Soldier: 76, voice line",,still got it
+Schooler,Sit down!,,"Soldier: 76, voice line",,sit down
+Deep Cut,You didn't make the cut.,,"Soldier: 76, voice line",,make the cut|didnt make the cut
+Deep Cut,Prepare to be boarded.,,"Soldier: 76, voice line",,prepare to be boarded|boarded
+Schooler,Old habits die hard.,,"Soldier: 76, voice line",,old habits die hard|habits die hard
+Rare,Whatever you say...,,"Soldier: 76, voice line",,whatever you say
+Deep Cut,One more story to tell around the fire.,,"Soldier: 76, voice line",,story to tell|around the fire
+Deep Cut,The rooster crows at midnight.,,"Soldier: 76, voice line",,crows at midnight|rooster midnight
+Deep Cut,I rubbed some dirt on it. Let's go.,,"Soldier: 76, respawn line",,rubbed some dirt|dirt on it
+Deep Cut,"If anybody asks, I was never here.",,"Soldier: 76, set-up chatter",,was never here|anybody asks
+Deep Cut,Like mowing the lawn.,,"Soldier: 76, multi kill line",,mowing the lawn|mowing lawn
+Rare,Come get healed!,,"Soldier: 76, Biotic Field ability line",,come get healed|get healed
+Rare,Field's online.,,"Soldier: 76, Biotic Field ability line",,fields online
+Rare,Dismissed.,,"Soldier: 76, melee final blow",,dismissed
+Rare,K.I.A.,,"Soldier: 76, elimination line",,kia|k i a
+Common,"Tick-tock, tick-tock, tick-tock!",,"Junkrat, voice line",,tick tock|ticktock
+Schooler,KABOOM!,,"Junkrat, voice line",,kaboom
+Schooler,Everything's coming up explodey!,,"Junkrat, voice line",,explodey|coming up explodey
+Schooler,If at first you don't succeed... blow it up again.,,"Junkrat, voice line",,blow it up again|at first you dont
+Schooler,Anyone want some barbecue?,,"Junkrat, voice line",,barbecue
+Rare,Don't you come the raw prawn with me!,,"Junkrat, voice line",,raw prawn|prawn
+Rare,Going off like a frog in a sock!,,"Junkrat, voice line",,frog in a sock|frog sock
+Schooler,Dipstick!,,"Junkrat, voice line",,dipstick
+Schooler,"Ooooh, shiny!",,"Junkrat, voice line",,shiny
+Schooler,Beep beep! Boom boom!,,"Junkrat, voice line",,beep beep|boom boom
+Schooler,I've always had a gift for fire!,,"Junkrat, voice line",,gift for fire|gift fire
+Schooler,That was the bomb.,,"Junkrat, voice line",,was the bomb|that was bomb
+Schooler,I really blew that one.,,"Junkrat, voice line",,blew that one|really blew
+Rare,I am a sly and stealthy hunter.,,"Junkrat, voice line",,sly and stealthy|stealthy hunter
+Rare,"Sorry I'm late! This rat encountered a black cat, so this rat ratted away!",,"Junkrat, voice line",,ratted away|black cat
+Deep Cut,Behold the brilliance of my beauteous... bomber... blaaast!,,"Junkrat, voice line",,beauteous|brilliance
+Rare,"If I was a Greek god, I'd be Dyne... Dyon.... The one with the grapes!",,"Junkrat, voice line",,greek god|grapes|dionysus
+Rare,"Fly, my little friend!",,"Junkrat, Frag Launcher ability line",,fly my little friend|little friend
+Deep Cut,"Oh, you really stepped in it, mate!",,"Junkrat, Concussion Mine ability line",,stepped in it
+Rare,BRRRRRING!,,"Junkrat, voice line",,brrring|bring bring
+Deep Cut,Who says I can't be a scientist? I can be whatever I want.,,"Junkrat, voice line",,be a scientist|whatever i want
+Rare,Aww... But I wanted to watch the footy!,,"Junkrat, voice line",,watch the footy|footy
+Deep Cut,Go on... give it a shake.,,"Junkrat, voice line",,give it a shake
+Rare,Dear diary. Today I blew up several people... in a row!,,"Junkrat, kill streak line",,dear diary|blew up several
+Deep Cut,Ding dong! Gotcha back!,,"Junkrat, revenge elimination line",,ding dong
+Rare,"A sausage roll and a battered sav, that's what I would like to have!",,"Junkrat, set-up chatter",,sausage roll|battered sav
+Deep Cut,That's what you get for junking with Messrat! Wait a minute...,,"Junkrat, revenge elimination line",,junking with|messrat
+Rare,Doink!,,"Junkrat, melee final blow",,doink
+Schooler,Welcome to the apocalypse.,,"Roadhog, voice line",,welcome apocalypse
+Schooler,"Hook, line, and sinker.",,"Roadhog, voice line",,hook line|sinker
+Rare,"Say ""bacon"" one more time.",,"Roadhog, voice line",,bacon
+Rare,Like takin' candy from a baby.,,"Roadhog, voice line",,candy from a baby|candy baby
+Schooler,Life is pain. So is death.,,"Roadhog, voice line",,life is pain|so is death
+Schooler,Violence is usually the answer.,,"Roadhog, voice line",,violence usually|usually the answer
+Schooler,We're all animals.,,"Roadhog, voice line",,all animals|animals
+Schooler,I'm going hog wild!,,"Roadhog, voice line",,hog wild
+Rare,"I'm beached as, bro.",,"Roadhog, voice line",,beached as|beached
+Schooler,She'll be right.,,"Roadhog, voice line",,shell be right
+Schooler,"There's no ""I"" in team.",,"Roadhog, voice line",,no i in team|i in team
+Rare,"What's mine, is mine.",,"Roadhog, voice line",,whats mine
+Rare,One left hook and they're down.,,"Roadhog, voice line",,left hook
+Deep Cut,"No job too big, no score too small.",,"Roadhog, voice line",,no job too big|score too small
+Deep Cut,Quest log's full.,,"Roadhog, voice line",,quest log
+Deep Cut,Pest control's here.,,"Roadhog, Trap ability line",,pest control
+Deep Cut,I want a nebula to myself.,,"Roadhog, voice line",,nebula
+Rare,You're lucky I don't have my chainsaw.,,"Roadhog, voice line",,chainsaw
+Deep Cut,"I've had rabbit, nothing special.",,"Roadhog, voice line",,had rabbit|rabbit nothing
+Deep Cut,Ahem. Wanna see a movie?,,"Roadhog, voice line",,see a movie|wanna see a movie
+Deep Cut,Push off.,,"Roadhog, voice line",,push off
+Rare,"I'm on vacation, leave me alone.",,"Roadhog, voice line",,on vacation|leave me alone
+Deep Cut,Dining well tonight.,,"Roadhog, general chatter",,dining well
+Deep Cut,Move those bones.,,"Roadhog, general chatter",,move those bones
+Deep Cut,Bury them deep.,,"Roadhog, elimination line",,bury them deep|bury deep
+Schooler,"I think, therefore I am.",,"Zenyatta, voice line",,think therefore|therefore i am
+Rare,Do I think? Does a submarine swim?,,"Zenyatta, voice line",,submarine swim|does a submarine
+Schooler,I dreamt I was a butterfly.,,"Zenyatta, voice line",,dreamt|butterfly
+Rare,I will not juggle.,,"Zenyatta, voice line",,juggle
+Schooler,Peace and blessings be upon you all.,,"Zenyatta, voice line",,peace and blessings|blessings be upon
+Schooler,The Iris embraces you.,,"Zenyatta, voice line",,iris embraces|embraces you
+Schooler,Life is more than a series of ones and zeroes.,,"Zenyatta, voice line",,ones and zeroes|zeroes
+Deep Cut,Death is whimsical today.,,"Zenyatta, voice line",,death whimsical|whimsical
+Rare,Be very afraid.,,"Zenyatta, voice line",,be very afraid|very afraid
+Rare,Less than three.,,"Zenyatta, voice line",,less than three|less than 3
+Rare,"Sunscreen or sunblock, that is the question.",,"Zenyatta, voice line",,sunscreen|sunblock
+Deep Cut,Every rooster crows in its own pen.,,"Zenyatta, voice line",,every rooster|own pen
+Deep Cut,One moon shows in every pool.,,"Zenyatta, voice line",,one moon|every pool
+Rare,"If you do not change direction, you may end up where you're headed.",,"Zenyatta, voice line",,change direction|end up where
+Deep Cut,Look in the mirror.,,"Zenyatta, voice line",,look in the mirror|mirror
+Deep Cut,That was your lesson for today.,,"Zenyatta, voice line",,lesson for today|your lesson
+Deep Cut,Attachment is the source of all suffering.,,"Zenyatta, Orb of Discord ability line",,source of all suffering|attachment suffering
+Rare,Be whole once more.,,"Zenyatta, Orb of Harmony ability line",,whole once more|be whole
+Deep Cut,Perhaps we only exist in the memory of a person now gone.,,"Zenyatta, voice line",,only exist in the memory|memory of a person
+Deep Cut,The only ghosts are the worries that haunt us.,,"Zenyatta, voice line",,only ghosts|worries that haunt
+Deep Cut,Your flaws are revealed... in the Iris.,,"Zenyatta, voice line",,flaws are revealed|flaws revealed
+Deep Cut,No snowflake ever falls in the wrong place.,,"Zenyatta, voice line",,snowflake|wrong place
+Schooler,"Can't stop, won't stop.",,"Lúcio, voice line",,cant stop|wont stop
+Schooler,You gotta believe!,,"Lúcio, voice line",,gotta believe
+Rare,That's how you get tinnitus.,,"Lúcio, voice line",,tinnitus
+Rare,Heal up!,,"Lúcio, healing ability line",,heal up
+Schooler,Give yourself to the rhythm.,,"Lúcio, voice line",,give yourself|rhythm
+Rare,"Oh, come on, ref!",,"Lúcio, voice line",,come on ref|ref
+Deep Cut,"Put me in, coach!",,"Lúcio, voice line",,put me in coach|coach
+Deep Cut,Suboptimal.,,"Lúcio, voice line",,suboptimal
+Schooler,I could do this all day.,,"Lúcio, voice line",,all day
+Rare,I'm on top of the world.,,"Lúcio, voice line",,top of the world|on top of the world
+Rare,So good it's scary!,,"Lúcio, voice line",,good its scary|so good its scary|so good scary
+Rare,Be champions.,,"Lúcio, voice line",,be champions
+Deep Cut,Hit me!,,"Lúcio, voice line",,hit me
+Schooler,Drop the beat!,,"Lúcio, voice line",,drop beat|drop the beat
+Schooler,Soundtrack for a revolution!,,"Lúcio, voice line",,soundtrack revolution|soundtrack
+Rare,Somebody has to stand up for the people!,,"Lúcio, voice line",,stand up for the people|stand up people
+Rare,You can't outrun the god of speed!,,"Lúcio, voice line",,god of speed|outrun
+Schooler,"Hip, hop, hippity hop!",,"Lúcio, voice line",,hippity|hip hop
+Rare,I am sick of your rules!,,"Lúcio, voice line",,sick of your rules
+Rare,Accelerando!,,"Lúcio, Speed Boost ability line",,accelerando
+Deep Cut,Climbing the charts!,,"Lúcio, voice line",,climbing charts|climbing the charts
+Deep Cut,Turn it up in my headphones.,,"Lúcio, voice line",,headphones
+Deep Cut,Have some Lúci-o-ohs!,,"Lúcio, voice line",,luci o ohs|lucio ohs|lucios
+Rare,Audio medic.,,"Lúcio, healing ability line",,audio medic
+Rare,Sky boop!,,"Lúcio, Soundwave ability line",,sky boop
+Deep Cut,Everyone gets their +1.,,"Lúcio, voice line",,gets their|everyone gets
+Schooler,Fly like an Egyptian.,,"Pharah, voice line",,fly like|egyptian
+Rare,Aerial superiority achieved.,,"Pharah, voice line",,aerial superiority|superiority
+Rare,"Play nice, play Pharah.",,"Pharah, voice line",,play nice|play pharah
+Schooler,I am the rocket queen.,,"Pharah, voice line",,rocket queen
+Rare,Shot down.,,"Pharah, voice line",,shot down
+Schooler,Death from above.,,"Pharah, voice line",,death from above
+Rare,Fly casual.,,"Pharah, voice line",,fly casual
+Schooler,Your eye in the sky.,,"Pharah, voice line",,eye in the sky
+Rare,I've got you on my radar.,,"Pharah, voice line",,on my radar|radar
+Deep Cut,Flying the friendly skies.,,"Pharah, voice line",,friendly skies
+Deep Cut,Want to know the forecast?,,"Pharah, voice line",,know the forecast|forecast
+Schooler,Rocket jump? That sounds dangerous.,,"Pharah, voice line",,rocket jump
+Deep Cut,"Sorry, but I need to jet.",,"Pharah, voice line",,need to jet|jet
+Schooler,Stay on target.,,"Pharah, voice line",,stay on target
+Deep Cut,Everyone has a plan until a rocket hits them in the face.,,"Pharah, multi kill line (Mike Tyson nod)",,rocket hits them|plan until
+Rare,"That's hard vacuum, baby!",,"Pharah, voice line",,hard vacuum|vaccum
+Deep Cut,"Clear skies, full hearts, can't lose.",,"Pharah, voice line",,clear skies|full hearts
+Deep Cut,Coming off the bench.,,"Pharah, respawn line",,off the bench|coming off
+Deep Cut,Perimeter secured.,,"Pharah, team kill line",,perimeter
+Deep Cut,Scatter!,,"Pharah, Concussive Blast ability line",,scatter
+Rare,I'm on autopilot!,,"Pharah, voice line",,autopilot
+Common,A-Mei-zing!,,"Mei, voice line",,a mei zing|amei zing|amazing
+Schooler,I'm going to have to science the heck out of this.,,"Mei, voice line",,science the heck|heck out of this
+Schooler,I'm just a scientist.,,"Mei, voice line",,just a scientist
+Rare,I was only trying to help!,,"Mei, voice line",,only trying to help
+Rare,"Wake up, sleepyhead!",,"Mei, voice line",,sleepyhead
+Rare,The cold never bothered me anyway.,,"Mei, voice line (Frozen nod)",,cold never bothered|bothered me anyway
+Schooler,Time to cool off.,,"Mei, voice line",,cool off
+Schooler,"Sorry! Sorry, I'm sorry. Sorry.",,"Mei, voice line",,sorry sorry
+Schooler,"Hey, chill out!",,"Mei, voice line",,chill out
+Schooler,Snowball fight! Yay!,,"Mei, voice line",,snowball fight
+Rare,I'm sure there's a reasonable scientific explanation for this.,,"Mei, voice line",,reasonable scientific|scientific explanation
+Rare,"Don't worry, I'm a nice witch!",,"Mei, voice line",,nice witch
+Deep Cut,So mean! Honestly...,,"Mei, voice line",,so mean honestly
+Deep Cut,Love is brightest in the dark.,,"Mei, voice line",,brightest in the dark|love brightest
+Deep Cut,Every day is a new adventure.,,"Mei, voice line",,new adventure
+Common,Did someone say peanut butter?,,"Winston, voice line",,peanut butter
+Schooler,Get a load of this!,,"Winston, voice line",,load of this
+Schooler,"No, I do not want a banana.",,"Winston, voice line",,banana
+Schooler,The power of science!,,"Winston, voice line",,power of science
+Schooler,No monkey business.,,"Winston, voice line",,monkey business
+Schooler,Natural selection.,,"Winston, voice line",,natural selection
+Schooler,Don't get me angry.,,"Winston, voice line",,get me angry|dont get me angry
+Schooler,Primal punch!,,"Winston, voice line",,primal punch
+Schooler,Playtime's over.,,"Winston, voice line",,playtimes over|playtime
+Schooler,"Oh, it's on!",,"Winston, voice line",,its on|oh its on
+Rare,Can't keep a good ape down!,,"Winston, voice line",,good ape|keep a good ape
+Rare,I have the right stuff!,,"Winston, voice line",,right stuff
+Schooler,Have you seen my glasses?,,"Winston, voice line",,my glasses|seen my glasses
+Rare,"Moon, sweet home.",,"Winston, voice line",,moon sweet home
+Deep Cut,I'm a party animal!,,"Winston, voice line",,party animal
+Rare,Excuse me for dropping in.,,"Winston, Jump Pack landing line",,dropping in
+Rare,The best defense is a good barrier.,,"Winston, Barrier Projector ability line",,best defense|good barrier
+Deep Cut,You're safe with me.,,"Winston, Barrier Projector ability line",,safe with me
+Deep Cut,Did someone call?,,"Winston, Jump Pack landing line",,someone call
+Rare,Darwin would be proud!,,"Winston, kill streak line",,darwin
+Deep Cut,A gorilla never forgets. Like elephants!,,"Winston, revenge elimination line",,gorilla never forgets|like elephants
+Deep Cut,Now that's applied science!,,"Winston, kill streak line",,applied science
+Deep Cut,Further experimentation required.,,"Winston, respawn line",,further experimentation|experimentation
+Deep Cut,Where are my manners?,,"Winston, melee final blow",,my manners|where are my manners
+Deep Cut,You're a couple stars short of a constellation.,,"Winston, voice line",,couple stars|short of a constellation
+Deep Cut,Welcome to the family!,,"Winston, voice line",,welcome to the family
+Deep Cut,Mountain gorillas thrive in colder climates. As a moon gorilla... I could use a jacket.,,"Winston, voice line",,mountain gorillas|moon gorilla|colder climates
+Deep Cut,"I, uh... got you something.",,"Winston, voice line",,got you something
+Rare,Mess with the best and die like the rest.,,"Sombra, voice line (Hackers nod)",,mess with the best|die like the rest
+Schooler,Hope you cleared your browsing history.,,"Sombra, voice line",,browsing history
+Schooler,"Nice argument. Unfortunately, I have your IP address.",,"Sombra, voice line",,ip address|nice argument
+Rare,You're just a glitch in the system.,,"Sombra, voice line",,glitch in the system|glitch system
+Schooler,"If you hold the information, you hold all the cards.",,"Sombra, voice line",,hold the information|hold all the cards
+Schooler,Just squishing a bug.,,"Sombra, voice line",,squishing a bug|squishing
+Rare,Can never have too many monitors.,,"Sombra, voice line",,too many monitors|monitors
+Rare,Did you mean to do that?,,"Sombra, voice line",,mean to do that
+Deep Cut,You're easily impressed.,,"Sombra, voice line",,easily impressed
+Rare,I think you're in over your head.,,"Sombra, voice line",,over your head
+Schooler,Try and keep up.,,"Sombra, voice line",,keep up
+Deep Cut,I got some sun once. Didn't care for it.,,"Sombra, voice line",,got some sun
+Rare,"I'd love to stay and chat, but... I'm not going to.",,"Sombra, voice line",,stay and chat
+Deep Cut,¡De pelos!,,"Sombra, voice line (Spanish)",,pelos
+Deep Cut,¿Qué pex?,,"Sombra, voice line (Spanish)",,pex
+Deep Cut,"Aw, ¿te asusté?",,"Sombra, Reveal ability line (Spanish)",,asuste|te asuste
+Deep Cut,Hackeo listo.,Hack complete,"Sombra, Hack ability line (Spanish)",,hackeo|listo
+Deep Cut,You're mine now!,,"Sombra, Hack ability line",,mine now|youre mine now
+Deep Cut,"Meh, that party was boring.",,"Sombra, Translocator ability line",,party was boring|that party
+Deep Cut,¡Volvamos a la medianoche!,,"Sombra, voice line (Spanish)",,volvamos|medianoche
+Deep Cut,No le saques.,,"Sombra, voice line (Spanish)",,saques
+Deep Cut,"I've got the Midas touch! That's a good thing, right?",,"Sombra, voice line",,midas touch|midas
+Deep Cut,No one is greater than the game.,,"Sombra, voice line",,greater than the game
+Rare,Boop! Too slow.,,"Sombra, melee final blow",,boop too slow|too slow
+Rare,I know who's been naughty.,,"Sombra, voice line",,been naughty
+Deep Cut,Found a bug.,,"Sombra, voice line",,found a bug
+Rare,Hasta luego.,,"Sombra, communication wheel (goodbye)",,hasta luego|luego
+Schooler,Mother knows best.,,"Ana, voice line",,mother knows
+Rare,No scope needed.,,"Ana, voice line",,no scope
+Rare,Witness me.,,"Ana, voice line",,witness me
+Rare,"Children, behave.",,"Ana, voice line",,children behave|behave
+Schooler,Everyone dies.,,"Ana, voice line",,everyone dies
+Rare,Go on. I can wait.,,"Ana, voice line",,i can wait
+Deep Cut,It takes a woman to know it.,,"Ana, voice line",,takes a woman|woman to know
+Rare,Need someone to tuck you in?,,"Ana, voice line",,tuck you in|tuck
+Schooler,"Hush, little baby.",,"Ana, voice line",,hush little baby|little baby
+Rare,"Call me ""cyclops"" again, and see what happens.",,"Ana, voice line",,cyclops
+Rare,Don't make me your nemesis.,,"Ana, voice line",,your nemesis|nemesis
+Schooler,Shh. The adults are talking.,,"Ana, voice line",,adults are talking|adults talking
+Rare,"Follow me, if you want to live.",,"Ana, voice line",,follow me|follow me live
+Schooler,Good kitty.,,"Ana, voice line",,good kitty
+Deep Cut,Stubborn as an ox.,,"Ana, voice line",,stubborn as an ox|stubborn ox
+Rare,This is much better than retirement.,,"Ana, voice line",,better than retirement|retirement
+Deep Cut,"In the desert, the cheetah lives for 3 years, and the camel lives for 9.",,"Ana, voice line",,cheetah|camel
+Schooler,Listen to your mummy.,,"Ana, voice line",,your mummy|listen mummy
+Rare,Sweet dreams.,,"Ana, Sleep Dart ability line",,sweet dreams
+Schooler,Justice delivered.,,"Ana, voice line (also Widowmaker)",,justice delivered
+Deep Cut,Al-aʻdālah nāzlah min fūq.,Justice comes down from above,"Ana, voice line (Arabic)",,adalah|nazlah|min fuq
+Deep Cut,Mish mumkin!,,"Ana, voice line (Arabic)",,mish mumkin|mumkin
+Deep Cut,Ana ḥaḥmik.,Ana ahmik,"Ana, voice line (Arabic)",,ahmik|hahmik
+Deep Cut,More lost than the moon in winter.,,"Ana, voice line",,moon in winter|lost than the moon
+Deep Cut,I think justice could use a little nap.,,"Ana, Sleep Dart on Pharah during Barrage",,justice could use|little nap
+Deep Cut,Enough whining. You're fine.,,"Ana, healing ability line",,enough whining
+Rare,Am I boring you?,,"Ana, Sleep Dart ability line",,boring you
+Deep Cut,Salt for your wounds.,,"Ana, Biotic Rifle ability line",,salt for your wounds|salt wounds
+Schooler,This is a stick up.,,"Ashe, voice line",,stick up
+Rare,We have an understandin'.,,"Ashe, voice line",,understandin|have an understanding
+Rare,Burn it all down.,,"Ashe, voice line",,burn it all down|burn all down
+Rare,Dynamite out.,,"Ashe, Dynamite ability line",,dynamite out
+Rare,I run this show.,,"Ashe, voice line",,run this show
+Rare,Just takin' out the trash...,,"Ashe, voice line",,out the trash|taking out the trash
+Rare,That's rich.,,"Ashe, voice line",,thats rich
+Rare,Did ya need me to repeat myself?,,"Ashe, voice line",,repeat myself
+Rare,I'm a rebel.,,"Ashe, voice line",,im a rebel|rebel
+Deep Cut,Watch your language.,,"Ashe, voice line",,watch your language
+Deep Cut,Mind your manners.,,"Ashe, voice line",,mind your manners
+Rare,Someone fetch my butler.,,"Ashe, voice line",,my butler|fetch my butler
+Schooler,Best way to win is to rig the game.,,"Ashe, voice line",,rig the game
+Rare,Life is a highway.,,"Ashe, voice line (Tom Cochrane nod)",,life is a highway|highway
+Rare,I'm an easy rider.,,"Ashe, voice line",,easy rider
+Deep Cut,Ready for the fireworks to begin.,,"Ashe, voice line",,fireworks to begin
+Rare,I'm gonna put a spell on you.,,"Ashe, voice line",,put a spell on you|spell on you
+Deep Cut,"Bob, I have HAD IT with you!",,"Ashe, B.O.B. ability line",,had it with you|have had it
+Rare,They got Bob! Dammit.,,"Ashe, B.O.B. ability line",,they got bob
+Rare,"Dang it, Bob!",,"Ashe, B.O.B. ability line",,dang it bob
+Deep Cut,"Attaboy, Bob!",,"Ashe, B.O.B. ability line",,attaboy
+Deep Cut,Like shootin' Zomnics under the full moon.,,"Ashe, voice line",,shootin zomnics|zomnics
+Deep Cut,You scared?,,"Ashe, voice line",,you scared
+Deep Cut,Wooo-eee!,,"Ashe, voice line",,wooo eee|woo eee
+Deep Cut,Cold as the wind down a mountain pass.,,"Ashe, voice line",,mountain pass
+Schooler,Come with me if you want to live.,,"Baptiste, voice line (Terminator nod)",,come with me
+Schooler,Do I look like an angel of mercy to you?,,"Baptiste, voice line",,angel of mercy
+Rare,Do you want a bandage for that?,,"Baptiste, voice line",,bandage for that|want a bandage
+Rare,I'll recommend not dying.,,"Baptiste, voice line",,recommend not dying|not dying
+Rare,Looks like that apple a day thing didn't work out for you.,,"Baptiste, voice line",,apple a day
+Rare,This is going to sting.,,"Baptiste, voice line",,going to sting|sting
+Rare,"Time's up, pencils down.",,"Baptiste, voice line",,pencils down
+Schooler,Don't die on me.,,"Baptiste, voice line",,die on me
+Rare,Nothing a little TLC can't fix.,,"Baptiste, voice line",,tlc
+Rare,Did it hurt? When you fell from heaven?,,"Baptiste, voice line",,fell from heaven
+Schooler,"Level up, dude.",,"Baptiste, voice line",,level up dude
+Rare,"The real ""Null Sector""... is the space between your ears!",,"Baptiste, voice line",,space between your ears|real null sector
+Deep Cut,Feeeeeeaaar... is just in your amygdala.,,"Baptiste, voice line",,amygdala
+Deep Cut,There are slimes with more personality than you!,,"Baptiste, voice line",,slimes|more personality
+Deep Cut,Who wants to be immortal?,,"Baptiste, voice line",,be immortal|who wants to be immortal
+Deep Cut,"Lieutenant Augustin, reporting for duty.",,"Baptiste, voice line",,lieutenant augustin|reporting for duty
+Deep Cut,Pansman oswa bal?,Bandage or bullet,"Baptiste, voice line (Haitian Creole)",,pansman|oswa bal
+Deep Cut,Kou lan guet!,,"Baptiste, voice line (Haitian Creole)",,kou lan guet|guet
+Deep Cut,Poze ou.,Settle down,"Baptiste, voice line (Haitian Creole)",,poze ou|poze
+Deep Cut,Behind you-- AHH! Just kidding.,,"Baptiste, voice line",,behind you|just kidding
+Deep Cut,Jack-o-lanterns are a great source of vitamin A.,,"Baptiste, voice line",,vitamin a|jack o lanterns
+Deep Cut,Clearing the LZ!,,"Baptiste, ability line",,clearing the lz|lz
+Deep Cut,Let's go sledding! I've always wanted to try that.,,"Baptiste, voice line",,sledding
+Deep Cut,Do not go gentle into that good night.,,"Baptiste, voice line (Dylan Thomas nod)",,gentle into that good night|go gentle
+Deep Cut,I'm some kind of angel.,,"Baptiste, voice line",,some kind of angel
+Schooler,Dun dun boop boop-boop boop bwooooooooooom.,,"Bastion, voice line (beeps)",,dun dun boop
+Deep Cut,"Doo dun dun woo, doo dun wooo.",,"Bastion, voice line (beeps the Overwatch theme)",,doo dun dun woo
+Deep Cut,Zur-zur ee-num! Zur-zur ee-num!,,"Bastion, voice line (Dalek nod)",,zur zur|ee num
+Deep Cut,Dwee doo hoo.,,"Bastion, voice line (beeps Deck the Halls)",,dwee doo hoo
+Deep Cut,"Hee hoo hoo hoo-wee, hee hee hoo hoo hoo-wee.",,"Bastion, voice line (taunting beeps)",,hee hoo hoo
+Deep Cut,Bweeeeeeeeeeoh.,,"Bastion, voice line (long beep)",,bweeeeeeeeeeoh|bweeeoh
+Deep Cut,Bwoo chirr chirr chirr chirr chirr chirr chirr!,,"Bastion, voice line (churring beeps)",,chirr
+Deep Cut,Dweet! Dweet! Dweet!,,"Bastion, voice line (alarmed beeps)",,dweet
+Deep Cut,Sh-sh-sh dwee!,,"Bastion, voice line (hushing beeps)",,sh sh sh dwee|shshsh
+Deep Cut,Zwing zwing zwing.,,"Bastion, voice line (intense beeps)",,zwing
+Deep Cut,Beepleleleh.,,"Bastion, voice line (cute beeps)",,beepleleleh
+Deep Cut,Boo boo doo de doo.,,"Bastion, voice line (beeps)",,boo boo doo
+Deep Cut,Dah-dah weeeee!,,"Bastion, voice line (trumpeting beeps)",,dah dah|weeeee
+Schooler,Mace to the face.,,"Brigitte, voice line",,mace to the face|mace face
+Rare,Yield to my shield!,,"Brigitte, voice line",,yield to my shield|yield shield
+Schooler,Precision Swedish engineering.,,"Brigitte, voice line",,swedish engineering|precision swedish
+Schooler,That's the Lindholm way!,,"Brigitte, voice line",,lindholm way
+Schooler,Dare to Lindholm!,,"Brigitte, voice line",,dare to lindholm
+Rare,Leave this to an expert.,,"Brigitte, voice line (also Torbjörn)",,leave this to an expert
+Rare,"No shortcuts, just hard work.",,"Brigitte, voice line",,no shortcuts|shortcuts
+Deep Cut,It's just a flesh wound.,,"Brigitte, voice line (Monty Python nod)",,flesh wound
+Rare,How cold? Ice cold!,,"Brigitte, voice line",,how cold|ice cold
+Rare,Someone has to be the voice of reason.,,"Brigitte, voice line",,voice of reason
+Rare,Hard work pays off!,,"Brigitte, voice line (also Torbjörn)",,hard work pays
+Deep Cut,"Come on, everyone!",,"Brigitte, Inspire ability line",,come on everyone
+Deep Cut,Släng dig i väggen!,Get lost,"Brigitte, voice line (Swedish)",,slang dig|vaggen
+Deep Cut,Funkar som den ska.,,"Brigitte, voice line (Swedish)",,funkar|som den ska
+Deep Cut,Dra åt skogen!,,"Brigitte, voice line (Swedish)",,dra at skogen|skogen
+Deep Cut,Skål!,,"Brigitte, voice line (Swedish)",,skal
+Deep Cut,God Jul!,,"Brigitte, voice line (Swedish)",,god jul
+Deep Cut,Ingen ko på isen.,,"Brigitte, voice line (Swedish)",,ingen ko|ko pa isen
+Deep Cut,Du gör en höna av en fjäder.,,"Brigitte, voice line (Swedish)",,hona av en|fjader
+Deep Cut,Skägget i brevlådan.,,"Brigitte, voice line (Swedish)",,brevladan|skagget
+Deep Cut,Vad fan!,,"Brigitte, voice line (Swedish)",,vad fan
+Deep Cut,Glad Midsommar!,,"Brigitte, voice line (Swedish)",,glad midsommar|midsommar
+Deep Cut,Allt som glimmar är inte guld.,,"Brigitte, voice line (Swedish)",,glimmar|inte guld
+Deep Cut,Som man bäddar får man ligga.,,"Brigitte, voice line (Swedish)",,baddar|man ligga
+Deep Cut,Den är paj.,,"Brigitte, voice line (Swedish)",,den ar paj|paj
+Deep Cut,Låt proffsen sköta det här.,,"Brigitte, voice line (Swedish)",,proffsen
+Deep Cut,Gå och dra något gammalt över dig!,,"Brigitte, voice line (Swedish)",,gammalt|nagot
+Schooler,Torbjööörn Lindholm!,,"Torbjörn, voice line",,torbjoorn|torbjooorn
+Schooler,"For the last time, I'm Swedish!",,"Torbjörn, voice line",,last time swedish|im swedish
+Schooler,Working as intended...,,"Torbjörn, voice line",,working as intended
+Schooler,Some assembly required.,,"Torbjörn, voice line",,some assembly|assembly required
+Schooler,Ironclad!,,"Torbjörn, voice line",,ironclad
+Rare,Don't get caught with your beard in the letterbox!,,"Torbjörn, voice line",,beard in the letterbox|letterbox
+Deep Cut,You're making a chicken out of a feather!,,"Torbjörn, voice line",,chicken out of a feather|chicken feather
+Deep Cut,Let's not buy the pig while it's still in the bag.,,"Torbjörn, voice line",,buy the pig|pig in the bag
+Rare,People always underestimate the engineers.,,"Torbjörn, voice line",,underestimate the engineers|underestimate engineers
+Rare,Completion date? When it's done.,,"Torbjörn, voice line",,completion date
+Schooler,If you build it... they will die.,,"Torbjörn, voice line",,if you build it|they will die
+Schooler,Mind the beard.,,"Torbjörn, voice line",,mind the beard
+Rare,My beard is older than you are.,,"Torbjörn, voice line",,beard is older|older than you
+Rare,You should try my meatballs.,,"Torbjörn, voice line",,meatballs
+Rare,Poor craftsmen blame their tools.,,"Torbjörn, voice line",,craftsmen|blame their tools
+Rare,"Hear me, baby? Hold together.",,"Torbjörn, voice line (Firefly nod)",,hear me baby|hold together
+Deep Cut,A thing of beauty!,,"Torbjörn, Turret ability line",,thing of beauty
+Deep Cut,Make your maker proud!,,"Torbjörn, Turret ability line",,maker proud|make your maker
+Rare,Time to let off some steam!,,"Torbjörn, Overload ability line",,let off some steam|off some steam
+Deep Cut,Someone call for the repairman?,,"Torbjörn, voice line",,repairman
+Deep Cut,"Stick to the blueprint, except when it's going to pieces.",,"Torbjörn, voice line",,blueprint
+Deep Cut,You won't sink my battleship!,,"Torbjörn, Captain Torbjörn voice line",,sink my battleship|battleship
+Deep Cut,Pumpkin spice... latte?! Tell me that isn't real...,,"Torbjörn, voice line",,pumpkin spice
+Deep Cut,Give me a warm fire and a book on thermodynamic alloys.,,"Torbjörn, voice line",,thermodynamic alloys|warm fire
+Deep Cut,The viking sought a dragon. But a dragon found him first.,,"Torbjörn, voice line",,viking sought|dragon found him
+Deep Cut,Just start hammering.,,"Torbjörn, voice line",,start hammering
+Rare,"Haha, expert craftsmanship!",,"Torbjörn, voice line",,expert craftsmanship
+Deep Cut,Too hot for you?,,"Torbjörn, voice line",,too hot for you
+Common,Dead man walking.,,"Reaper, voice line",,dead man walking
+Schooler,I'm not a psychopath. I'm a high-functioning psychopath.,,"Reaper, voice line (Sherlock nod)",,high functioning|psychopath
+Schooler,Any last words?,,"Reaper, voice line",,last words
+Schooler,I'll see you in hell.,,"Reaper, voice line",,see you in hell
+Schooler,Haven't I killed you somewhere before?,,"Reaper, voice line",,killed you somewhere|somewhere before
+Deep Cut,"If it lives, I can kill it.",,"Reaper, voice line (Predator nod)",,if it lives|can kill it
+Deep Cut,I'm back in black.,,"Reaper, voice line (AC/DC nod)",,back in black
+Schooler,It's in the refrigerator.,,"Reaper, voice line",,refrigerator
+Rare,Balderdash!,,"Reaper, voice line",,balderdash
+Schooler,You'll be deader than disco!,,"Reaper, voice line",,deader than disco|deader
+Schooler,Too edgy for you?,,"Reaper, voice line",,too edgy|edgy
+Schooler,I work the graveyard shift.,,"Reaper, voice line",,graveyard shift
+Rare,I'm dressed to kill.,,"Reaper, voice line",,dressed to kill
+Rare,I hate this job.,,"Reaper, voice line",,hate this job
+Deep Cut,You fools!,,"Reaper, voice line",,you fools
+Schooler,Where's my candy?,,"Reaper, voice line",,my candy|wheres my candy
+Rare,Immortality... what a joke.,,"Reaper, voice line",,immortality|what a joke
+Schooler,Violence is always the answer.,,"Reaper, voice line",,violence always|always the answer
+Rare,Light the fireworks.,,"Reaper, voice line",,light the fireworks
+Deep Cut,Death's banquet.,,"Reaper, Soul Reaping ability line",,deaths banquet|banquet
+Deep Cut,Everyone who sees me will die.,,"Reaper, voice line",,who sees me
+Deep Cut,"Stand and fight, you cowards!",,"Reaper, voice line",,stand and fight|cowards
+Deep Cut,How dare you do that. Get off my screen!,,"Reaper, voice line",,off my screen
+Deep Cut,Don't fail me. Or else.,,"Reaper, set-up chatter",,fail me|or else
+Rare,I am become death.,,"Reaper, kill streak line (Oppenheimer nod)",,become death
+Deep Cut,Pure carnage.,,"Reaper, multi kill line",,pure carnage
+Deep Cut,Sneaking in undetected is my specialty.,,"Reaper, voice line",,sneaking in undetected|undetected
+Deep Cut,No style. No substance.,,"Reaper, voice line",,no style|no substance
+Deep Cut,A dance with death.,,"Reaper, elimination line",,dance with death
+Deep Cut,Looks like it's amateur hour.,,"Reaper, voice line",,amateur hour
+Schooler,Welcome to my reality.,,"Symmetra, voice line",,welcome to my reality|my reality
+Schooler,Perfect harmony.,,"Symmetra, voice line",,perfect harmony
+Rare,How unsightly.,,"Symmetra, voice line",,unsightly
+Schooler,Exquisite!,,"Symmetra, voice line",,exquisite
+Schooler,Everything by design.,,"Symmetra, voice line",,by design|everything design
+Rare,Such a lack of imagination.,,"Symmetra, voice line",,lack of imagination
+Schooler,Reality is my playground.,,"Symmetra, voice line",,reality playground|my playground
+Schooler,"If I can think it, I can create it.",,"Symmetra, voice line",,think it create it|can think it
+Rare,Kindly adjust.,,"Symmetra, voice line",,kindly adjust
+Rare,Victory is everything.,,"Symmetra, voice line",,victory is everything|victory everything
+Rare,Do not believe everything you see.,,"Symmetra, voice line",,believe everything you see
+Deep Cut,The treat is a lie.,,"Symmetra, voice line (Portal nod)",,treat is a lie|treat lie
+Rare,Setting up the car wash.,,"Symmetra, voice line",,car wash
+Rare,Timepass.,,"Symmetra, voice line (Indian English)",,timepass
+Rare,Why do you struggle?,,"Symmetra, voice line",,why do you struggle
+Deep Cut,Were you expecting a miracle?,,"Symmetra, voice line",,expecting a miracle
+Rare,Let us discuss your failures.,,"Symmetra, voice line",,discuss your failures
+Deep Cut,I have taken your opinion under advisement.,,"Symmetra, voice line",,under advisement
+Deep Cut,Sow seeds of order in a world of chaos.,,"Symmetra, voice line",,seeds of order|sow seeds
+Deep Cut,I am not here to play your silly games.,,"Symmetra, voice line",,silly games
+Deep Cut,Your judgment is flawed.,,"Symmetra, voice line",,judgment is flawed|your judgment
+Deep Cut,Aligning sentry positions.,,"Symmetra, Sentry Turret ability line",,aligning sentry|sentry positions
+Deep Cut,How can anyone tolerate such chaos?,,"Symmetra, voice line",,tolerate such chaos
+Schooler,Welcome to the gun show!,,"Zarya, voice line",,gun show
+Schooler,"Get down, give me 20.",,"Zarya, voice line",,give me 20|give me twenty
+Schooler,I am Mother Russia.,,"Zarya, voice line",,mother russia
+Schooler,"In Russia, game plays you.",,"Zarya, voice line (Russian reversal joke)",,game plays you|in russia
+Schooler,Feel the burn.,,"Zarya, voice line",,feel the burn
+Rare,Strong as the mountain.,,"Zarya, voice line",,strong as the mountain|strong mountain
+Schooler,I can bench more than you.,,"Zarya, voice line",,bench more|can bench
+Deep Cut,I will break you.,,"Zarya, voice line (Rocky IV nod)",,will break you
+Schooler,"No pain, no gain.",,"Zarya, voice line",,no pain no gain|no pain
+Schooler,"I want to hug you like big, fuzzy Siberian bear!",,"Zarya, voice line",,siberian bear|fuzzy siberian
+Schooler,For the Motherland!,,"Zarya, voice line",,motherland
+Schooler,Let's get physical!,,"Zarya, voice line",,get physical
+Rare,This Russian judge is unimpressed.,,"Zarya, voice line",,russian judge
+Rare,I am the strongest woman in the world.,,"Zarya, voice line",,strongest woman
+Schooler,No one competes with this godlike physique!,,"Zarya, voice line",,godlike physique|physique
+Rare,Peace through superior firepower.,,"Zarya, voice line",,superior firepower
+Rare,"My secret? Sit-ups, and push-ups, and plenty of juice.",,"Zarya, voice line",,sit ups|push ups|plenty of juice
+Rare,Are you in need of personal training?,,"Zarya, voice line",,personal training
+Deep Cut,Let's hit the crag.,,"Zarya, voice line",,hit the crag|crag
+Deep Cut,Is it cold in here?,,"Zarya, voice line",,cold in here
+Deep Cut,Get pumped.,,"Zarya, voice line",,get pumped
+Deep Cut,Particle interdiction.,,"Zarya, Particle Barrier ability line",,particle interdiction|interdiction
+Rare,The state of you!,,"Moira, voice line",,state of you
+Rare,What an interesting hypothesis.,,"Moira, voice line",,interesting hypothesis|hypothesis
+Rare,"Better living, through science.",,"Moira, voice line",,better living|through science
+Schooler,Stupidity is not a right.,,"Moira, voice line",,stupidity
+Deep Cut,Idle hands are the devil's workshop.,,"Moira, voice line",,idle hands|devils workshop
+Rare,"One hand gives, the other takes away.",,"Moira, voice line",,one hand gives|other takes away
+Deep Cut,You're a chancer.,,"Moira, voice line",,chancer
+Deep Cut,What are you on about?,,"Moira, voice line",,on about
+Deep Cut,You've made a dog's breakfast of it.,,"Moira, voice line",,dogs breakfast
+Rare,"Good news, everyone.",,"Moira, voice line (Futurama nod)",,good news everyone|good news
+Deep Cut,Something wicked this way comes.,,"Moira, voice line (Macbeth nod)",,something wicked|wicked this way
+Rare,I lay claim to divine fire.,,"Moira, voice line",,divine fire|lay claim
+Rare,This was a triumph.,,"Moira, voice line (Portal nod)",,was a triumph|triumph
+Rare,Sláinte.,,"Moira, voice line (Irish)",,slainte
+Deep Cut,Ar dóigh!,,"Moira, voice line (Irish)",,ar doigh
+Deep Cut,Nollaig shona duit.,,"Moira, voice line (Irish)",,nollaig
+Deep Cut,Performance enhanced.,,"Moira, voice line",,performance enhanced
+Deep Cut,"Clearly, evolution does not distribute its gifts equally.",,"Moira, voice line",,evolution does not|distribute its gifts
+Rare,Get off the stage.,,"Moira, voice line",,off the stage
+Deep Cut,Nothing but coal for you.,,"Moira, voice line",,nothing but coal|coal for you
+Deep Cut,Your ignorance frightens me.,,"Moira, voice line",,ignorance frightens
+Deep Cut,Biology's habits are hard to break.,,"Moira, voice line",,biologys habits
+Deep Cut,A tiger by the tail is still a tiger.,,"Moira, voice line",,tiger by the tail
+Deep Cut,Thar barr!,,"Moira, voice line (Irish)",,thar barr
+Deep Cut,Be beautiful in sin.,,"Moira, voice line",,beautiful in sin
+Deep Cut,"Oh, pathetic creation. So easily discarded.",,"Moira, voice line",,pathetic creation
+Deep Cut,Oíche shamhna shona duit.,,"Moira, voice line (Irish)",,shamhna|oiche
+Rare,Combo breaker!,,"Doomfist, voice line",,combo breaker
+Schooler,Talk to the fist.,,"Doomfist, voice line",,talk to the fist|talk fist
+Schooler,One punch is all I need.,,"Doomfist, voice line (One Punch Man nod)",,one punch
+Rare,K.O.,,"Doomfist, voice line",,ko|k o
+Rare,Don't get back up.,,"Doomfist, voice line",,get back up
+Rare,Spare me the commentary.,,"Doomfist, voice line",,spare me the commentary|commentary
+Rare,You must be joking.,,"Doomfist, voice line",,must be joking
+Schooler,I am the final boss.,,"Doomfist, voice line",,final boss
+Schooler,"Knock, knock.",,"Doomfist, voice line",,knock knock
+Rare,"So mean, I make medicine sick.",,"Doomfist, voice line",,medicine sick|make medicine
+Rare,I'm going to make you punch drunk.,,"Doomfist, voice line",,punch drunk
+Schooler,Step into the ring.,,"Doomfist, voice line",,step into the ring|into the ring
+Rare,You want a battle? I will give you a war.,,"Doomfist, voice line",,give you a war|want a battle
+Rare,Take it on the chin.,,"Doomfist, voice line",,on the chin|take it on the chin
+Rare,I find your lack of belief... troubling.,,"Doomfist, voice line (Darth Vader nod)",,lack of belief|troubling
+Rare,I will eat more dumplings than anyone has ever eaten!,,"Doomfist, voice line",,dumplings
+Rare,Hydration is key for any hard-working warrior.,,"Doomfist, voice line",,hydration
+Deep Cut,Doki-doki Doomfist dance!,,"Doomfist, voice line",,doki doki|doomfist dance
+Deep Cut,Throw a planet at me? I'll throw it back!,,"Doomfist, voice line",,throw a planet|planet at me
+Deep Cut,Premature panic is the sign of an immature mind.,,"Doomfist, voice line",,premature panic|immature mind
+Deep Cut,You wouldn't last a day on the savanna.,,"Doomfist, voice line",,savanna
+Deep Cut,Adapt or die.,,"Doomfist, Rocket Punch ability line",,adapt or die|adapt die
+Rare,Rocket Punch!,,"Doomfist, ability line",,rocket punch
+Deep Cut,Descending.,,"Doomfist, Meteor Strike ability line",,descending
+Deep Cut,See you in your nightmares.,,"Doomfist, voice line",,your nightmares|see you in your nightmares
+Rare,Exterminate! Exterminate!,,"Orisa, voice line (Dalek nod)",,exterminate
+Rare,That does not compute.,,"Orisa, voice line",,does not compute|not compute
+Rare,Error 404: sarcasm module not found.,,"Orisa, voice line",,sarcasm module|error 404
+Rare,Shine your eyes.,,"Orisa, voice line",,shine your eyes
+Schooler,Your security is my primary concern.,,"Orisa, voice line",,primary concern|your security
+Rare,No parking.,,"Orisa, voice line",,no parking
+Schooler,Do you need a hug?,,"Orisa, voice line",,need a hug|hug
+Schooler,Efi will not be happy about this.,,"Orisa, voice line",,efi will not
+Rare,Would you like my analysis of the situation?,,"Orisa, voice line",,analysis of the situation
+Deep Cut,Medical assistance has been requested.,,"Orisa, voice line",,medical assistance
+Deep Cut,Be careful when crossing the street.,,"Orisa, voice line",,crossing the street
+Deep Cut,I am simply following my programming.,,"Orisa, voice line",,following my programming
+Rare,Empathy module not responding.,,"Orisa, voice line",,empathy module
+Rare,Error: division by 0.,,"Orisa, voice line",,division by 0|division by zero
+Rare,Stack overflow.,,"Orisa, voice line",,stack overflow
+Rare,"If lost, please return to Efi.",,"Orisa, voice line",,return to efi
+Rare,I wield the scales and the sword.,,"Orisa, voice line",,scales and the sword
+Rare,I am built different.,,"Orisa, Carved Orisa voice line",,built different
+Deep Cut,Some functionality may still be in beta.,,"Orisa, voice line",,still be in beta|functionality
+Deep Cut,Thank you for your compliance.,,"Orisa, voice line",,your compliance
+Deep Cut,I will take your statement now.,,"Orisa, voice line",,your statement
+Deep Cut,Bear the weight of judgment!,,"Orisa, voice line",,weight of judgment
+Deep Cut,"Star light, star bright.",,"Orisa, voice line",,star light|star bright
+Deep Cut,Slight chance of rain.,,"Orisa, rare voice line",,chance of rain
+Deep Cut,Are you satisfied with your protection?,,"Orisa, voice line",,satisfied with your protection
+Schooler,Unlimited power!,,"Sigma, voice line (Star Wars nod)",,unlimited power
+Deep Cut,"Doe maar normaal, hè? Dan doe je al gek genoeg.",,"Sigma, voice line (Dutch)",,doe maar normaal|gek genoeg
+Schooler,Fascinating.,,"Sigma, voice line",,fascinating
+Rare,Glorious!,,"Sigma, voice line",,glorious
+Rare,Frightful!,,"Sigma, voice line",,frightful
+Schooler,Kneel.,,"Sigma, voice line",,kneel
+Rare,You are a bore!,,"Sigma, voice line",,you are a bore|bore
+Schooler,Are fingers merely hand-toes? Or are toes feet fingers?,,"Sigma, voice line",,hand toes|feet fingers
+Deep Cut,Don't just sit there with your mouth full of teeth.,,"Sigma, voice line",,mouth full of teeth
+Deep Cut,Psycho Crusher!,,"Sigma, voice line (Street Fighter nod)",,psycho crusher
+Deep Cut,Bow down before my Psycho Power!,,"Sigma, voice line (Street Fighter nod)",,psycho power
+Rare,"Ah, so like a spherical cow!",,"Sigma, voice line",,spherical cow
+Rare,Extraordinary claims require extraordinary evidence.,,"Sigma, voice line",,extraordinary claims|extraordinary evidence
+Rare,Approaching escape velocity.,,"Sigma, voice line",,escape velocity
+Rare,A pattern forms!,,"Sigma, voice line",,pattern forms
+Rare,The universe is a holovid.,,"Sigma, voice line",,universe is a holovid|holovid
+Deep Cut,Immovable object meet unstoppable force.,,"Sigma, voice line",,immovable object
+Deep Cut,The man who enters Hell is not the man who leaves.,,"Sigma, voice line",,man who enters hell
+Deep Cut,"Hold it together, hold it together...!",,"Sigma, Kinetic Grasp ability line",,hold it together
+Deep Cut,"Mass, velocity... no, no, no!",,"Sigma, Kinetic Grasp ability line",,mass velocity
+Deep Cut,"Wie boter op zijn hoofd heeft, moet uit de zon blijven.",,"Sigma, voice line (Dutch proverb)",,boter op zijn hoofd|zon blijven
+Deep Cut,"Hah, ik weet het!",,"Sigma, voice line (Dutch)",,ik weet het
+Deep Cut,People often ask me to explain escape velocity at parties... I don't go to many parties.,,"Sigma, voice line",,go to many parties|explain escape velocity
+Deep Cut,Reduce your expectations to zero.,,"Sigma, voice line",,reduce your expectations
+Deep Cut,You are my starlight.,,"Sigma, voice line",,my starlight|starlight
+Deep Cut,Infinitus in infinitum.,,"Sigma, voice line (Latin)",,infinitus
+Deep Cut,Fijne kerstdagen!,,"Sigma, voice line (Dutch)",,kerstdagen|fijne kerst
+Rare,Type: Echo.,,"Echo, voice line",,type echo
+Rare,"Do I dream of electric sheep? Yes, I do dream of electric sheep.",Yes I do dream of electric sheep,"Echo, voice line (Philip K. Dick nod)",,electric sheep
+Rare,Can or not?,,"Echo, voice line (Singlish)",,can or not
+Rare,Alamak!,,"Echo, voice line (Singlish)",,alamak
+Rare,Jialat!,,"Echo, voice line (Singlish)",,jialat
+Rare,So shiok!,,"Echo, voice line (Singlish)",,shiok
+Rare,Loading additional skill modules.,,"Echo, voice line",,additional skill modules|skill modules
+Deep Cut,Following the flight plan.,,"Echo, voice line",,flight plan
+Deep Cut,Double confirmed.,,"Echo, voice line",,double confirmed
+Deep Cut,Is this a non-relevant conversation?,,"Echo, voice line",,non relevant|irrelevant conversation
+Rare,I wish I could eat.,,"Echo, voice line",,wish i could eat
+Rare,A submarine can't swim.,,"Echo, voice line (Zenyatta callback)",,submarine cant swim
+Rare,"If I had a heart, it would beat for you.",,"Echo, voice line",,had a heart|beat for you
+Rare,There is no off switch.,,"Echo, voice line",,no off switch|off switch
+Rare,Do you believe in ghosts?,,"Echo, voice line",,believe in ghosts
+Deep Cut,Imitate the best.,,"Echo, voice line",,imitate the best
+Rare,It was a dark and stormy night... That was pretty good.,,"Echo, voice line",,dark and stormy
+Deep Cut,Nothing a patch won't fix!,,"Echo, voice line",,patch wont fix|nothing a patch
+Deep Cut,I'm going to break down tape of this.,,"Echo, voice line",,break down tape|tape of this
+Deep Cut,Would you like another helping?,,"Echo, voice line",,another helping
+Rare,Gung hei fat choi!,Gung1 hei2 faat3 coi4,"Echo, Lunar New Year voice line (Cantonese)",,gung hei|fat choi|faat3
+Deep Cut,Croissant?,,"Sojourn, voice line",,croissant
+Deep Cut,Eugh... don't give me that decaf.,,"Sojourn, voice line",,decaf
+Deep Cut,Murphy! Down!,,"Sojourn, voice line",,murphy
+Deep Cut,You can call me Vivian.,,"Sojourn, voice line",,call me vivian
+Deep Cut,I'm a safe bet.,,"Sojourn, voice line",,safe bet
+Deep Cut,Quit chirping.,,"Sojourn, voice line",,quit chirping|chirping
+Deep Cut,Sojourn Sparkle Power!,,"Sojourn, voice line (sparkle skin)",,sparkle power
+Deep Cut,It's always the widow.,,"Sojourn, voice line",,always the widow
+Deep Cut,In the emperor's name.,,"Sojourn, voice line (Warhammer 40,000 nod)",,emperors name|in the emperor
+Deep Cut,You should always have a spare... Spare gun... Spare leg... Whatever.,,"Sojourn, voice line",,spare leg|spare gun
+Deep Cut,"The more things change, the more they stay the same.",,"Sojourn, voice line",,more things change|stay the same
+Deep Cut,It's about to get real.,,"Sojourn, voice line",,about to get real
+Deep Cut,No running by the pool!,,"Sojourn, voice line",,running by the pool|no running
+Deep Cut,Let me work my magic.,,"Sojourn, voice line",,work my magic
+Deep Cut,"Come on, do the math.",,"Sojourn, voice line",,do the math
+Deep Cut,"On your mark, get set...",,"Sojourn, voice line",,your mark|get set
+Deep Cut,Keep crying. Rain won't stop.,,"Sojourn, voice line",,keep crying|rain wont stop
+Deep Cut,"With these upgrades, they don't stand a chance.",,"Sojourn, voice line",,these upgrades|stand a chance
+Deep Cut,Even the best journeys end.,,"Sojourn, voice line",,best journeys
+Deep Cut,Got anything for me?,,"Sojourn, voice line",,anything for me
+Rare,Your Queen says... CHARGE!,,"Junker Queen, voice line",,queen says charge|your queen says
+Rare,Bow down!,,"Junker Queen, voice line",,bow down
+Rare,I was born to rule.,,"Junker Queen, voice line",,born to rule
+Deep Cut,It ain't a party until someone's dead.,,"Junker Queen, voice line",,aint a party|someones dead|party until someone
+Deep Cut,Anybody want a faceful of axe?,,"Junker Queen, voice line",,faceful of axe|faceful
+Deep Cut,"""Knife"" to see ya.",,"Junker Queen, voice line",,knife to see ya|knife to see
+Deep Cut,Hot enough for ya?,,"Junker Queen, voice line",,hot enough
+Deep Cut,"I don't play games, I win 'em!",,"Junker Queen, voice line",,dont play games|win em
+Deep Cut,Your queen demands tribute!,,"Junker Queen, voice line",,demands tribute|tribute
+Deep Cut,"I came, I saw, I stomped some face.",,"Junker Queen, voice line",,stomped some face|i came i saw
+Deep Cut,Nice day... for an execution.,,"Junker Queen, voice line",,for an execution|nice day execution
+Deep Cut,One of you numpties owes me a pint.,,"Junker Queen, voice line",,numpties|owes me a pint
+Deep Cut,I got bodies to bag!,,"Junker Queen, voice line",,bodies to bag
+Deep Cut,Break their line!,,"Junker Queen, voice line",,break their line
+Deep Cut,Good on ya!,,"Junker Queen, voice line",,good on ya
+Deep Cut,Ooh! I do love neon!,,"Junker Queen, voice line",,love neon|neon
+Deep Cut,"You trying to get-- is it ""smited"" or ""smitten""?",,"Junker Queen, voice line",,smited|smitten
+Deep Cut,"An opera? In space? Mm, I'd watch it.",,"Junker Queen, voice line",,opera in space|opera
+Deep Cut,What's a god to a queen?,,"Junker Queen, voice line",,god to a queen
+Deep Cut,"Aw, someone shot ya!",,"Junker Queen, Scattergun elimination line",,someone shot ya
+Deep Cut,Tell me a story. And make it a good one.,,"Junker Queen, voice line",,tell me a story
+Deep Cut,"Stop laggin' about, and get over here!",,"Junker Queen, mission line",,laggin about|stop laggin
+Deep Cut,Struck like lightning!,,"Junker Queen, voice line",,struck like lightning
+Deep Cut,"I don't believe in elves. Now, dragons...",,"Junker Queen, voice line",,believe in elves|elves
+Deep Cut,"Without fear, there is no fury.",,"Ramattra, voice line",,without fear|no fury
+Deep Cut,"Do your worst, or I will.",,"Ramattra, voice line",,your worst|do your worst
+Deep Cut,Ignore us at your peril.,,"Ramattra, voice line",,at your peril|ignore us
+Deep Cut,"They will fight us, and they will lose.",,"Ramattra, voice line",,they will lose|fight us
+Deep Cut,We did not start this war.,,"Ramattra, voice line",,did not start this war
+Deep Cut,I fought for peace for too long. I was a fool.,,"Ramattra, voice line",,fought for peace
+Deep Cut,I am the guardian and the gateway.,,"Ramattra, voice line",,guardian and the gateway|gateway
+Deep Cut,Only the merciful deserve mercy.,,"Ramattra, voice line",,merciful deserve
+Deep Cut,Justice is cruel; it demands sacrifice.,,"Ramattra, voice line",,justice is cruel|demands sacrifice
+Deep Cut,I will win by any means!,,"Ramattra, Megatron Ramattra voice line",,win by any means
+Deep Cut,Don't sing your little songs at me...,,"Ramattra, voice line",,little songs
+Deep Cut,Your merriment is unwarranted.,,"Ramattra, voice line",,merriment
+Deep Cut,You will regret your insolence when I free the Kraken.,,"Ramattra, voice line (Clash of the Titans nod)",,free the kraken|kraken
+Deep Cut,Our lives are short. Will you share yours with me?,,"Ramattra, voice line",,lives are short|share yours
+Deep Cut,We will fight like cornered beasts.,,"Ramattra, voice line",,cornered beasts
+Deep Cut,The galaxy will tremble before us!,,"Ramattra, voice line",,galaxy will tremble|tremble
+Deep Cut,"Gods are mere tools. Built to foster fear, and wielded by the wicked.",,"Ramattra, voice line",,gods are mere tools|wielded by the wicked
+Deep Cut,Humanity will always insist on immortality.,,"Ramattra, voice line",,insist on immortality
+Deep Cut,"Bittersweet, but fitting.",,"Ramattra, voice line",,bittersweet
+Deep Cut,Your arrogance will cost you.,,"Ramattra, voice line",,arrogance will cost
+Deep Cut,Epyon... show me the future!,,"Ramattra, Epyon Ramattra voice line (Gundam Wing nod)",,epyon
+Rare,Killer Beam! ...Or whatever!,Killer Beam,"Kiriko, voice line",,killer beam
+Schooler,Don't underestimate the youth.,,"Kiriko, voice line",,underestimate the youth|the youth
+Rare,I've got a few tricks.,,"Kiriko, voice line",,few tricks
+Deep Cut,Wait 'til you see me on my bike.,,"Kiriko, voice line (Akira nod)",,on my bike|see me on my bike
+Deep Cut,Make like Odysseus and get lost!,,"Kiriko, voice line",,odysseus
+Deep Cut,Go push a rock up a hill.,,"Kiriko, voice line",,push a rock|rock up a hill
+Rare,I'm obviously the most precious.,,"Kiriko, voice line",,most precious
+Rare,"If this is a simulation, I guess I'm a glitch.",,"Kiriko, voice line",,simulation|a glitch
+Deep Cut,I have the best Cinnamon roll recipe.,,"Kiriko, voice line",,cinnamon roll
+Rare,Who said it was me?,,"Kiriko, voice line",,who said it was me
+Rare,I run with blades all the time.,,"Kiriko, voice line",,run with blades
+Deep Cut,The shrine is a refuge to anyone who finds it.,,"Kiriko, voice line",,shrine is a refuge|refuge
+Deep Cut,"I'm a warrior, but I'm a girl too.",,"Kiriko, voice line",,warrior but im a girl|girl too
+Deep Cut,The path shapes you. The spirits perfect you.,,"Kiriko, voice line",,path shapes you|spirits perfect
+Deep Cut,Wanna see the underworld?,,"Kiriko, voice line",,see the underworld|underworld
+Deep Cut,Scry some more!,,"Kiriko, voice line",,scry
+Deep Cut,Just don't get caught.,,"Kiriko, voice line",,dont get caught|get caught
+Deep Cut,You can still be good... while being up to no good.,,"Kiriko, voice line",,up to no good
+Deep Cut,Someone has to do the dirty work.,,"Kiriko, voice line",,dirty work
+Deep Cut,Lure me out... I dare you.,,"Kiriko, voice line",,lure me out
+Deep Cut,Why sink when you can swim?,,"Kiriko, voice line",,sink when you can swim
+Deep Cut,I'm game if you are?,,"Kiriko, voice line",,game if you are
+Deep Cut,Divine Attack: Beauty Beam!,,"Lifeweaver, voice line",,beauty beam
+Deep Cut,The audacity!,,"Lifeweaver, voice line",,audacity
+Deep Cut,Nature will outlast us all.,,"Lifeweaver, voice line",,nature will outlast|outlast us
+Deep Cut,"A ""perfect world"" is a perfect prison.",,"Lifeweaver, voice line",,perfect prison
+Deep Cut,Second-guesses are usually first-mistakes.,,"Lifeweaver, voice line",,second guesses|first mistakes
+Deep Cut,"Life is far too short to feel guilty about... well, anything!",,"Lifeweaver, voice line",,too short to feel guilty|feel guilty
+Deep Cut,Another opinion? I feared you'd run out.,,"Lifeweaver, voice line",,another opinion
+Deep Cut,Mmmmwah!,,"Lifeweaver, voice line",,mmmmwah|mwah
+Deep Cut,"Goemon, Strike!",,"Lifeweaver, voice line",,goemon
+Deep Cut,Don't make me get the mayom branch...,,"Lifeweaver, voice line",,mayom
+Deep Cut,Let's cut class together.,,"Lifeweaver, voice line",,cut class
+Deep Cut,Coat weather! My favorite.,,"Lifeweaver, voice line",,coat weather
+Deep Cut,This is my other self!,,"Lifeweaver, voice line",,my other self
+Deep Cut,Safety in numbers!,,"Lifeweaver, Life Grip ability line",,safety in numbers
+Deep Cut,"Minds must change hearts, and hearts must change minds.",,"Lifeweaver, voice line",,minds must change hearts
+Deep Cut,Dream of paradise... and live in hope.,,"Lifeweaver, voice line",,dream of paradise
+Deep Cut,Rise like the sun.,,"Illari, voice line",,rise like the sun|rise like sun
+Deep Cut,Forgiveness is earned.,,"Illari, voice line",,forgiveness is earned|forgiveness earned
+Deep Cut,Better learn from your mistakes.,,"Illari, voice line",,learn from your mistakes
+Deep Cut,Don't make excuses.,,"Illari, voice line",,make excuses
+Deep Cut,Watch who you trust.,,"Illari, voice line",,watch who you trust
+Deep Cut,You haven't seen what I've seen.,,"Illari, voice line",,seen what ive seen
+Deep Cut,Underestimate me at your own risk.,,"Illari, voice line",,underestimate me|own risk
+Deep Cut,Why don't I get cold?,,"Illari, voice line",,dont i get cold
+Deep Cut,This is your curse to bear.,,"Illari, voice line",,curse to bear
+Deep Cut,"Los muertos, muertos están.",,"Illari, voice line (Spanish)",,muertos
+Deep Cut,Me voy a asar.,,"Illari, voice line (Spanish)",,voy a asar|asar
+Deep Cut,Saphinchakuy hamusqaykimanta.,,"Illari, voice line (Quechua)",,saphinchakuy|hamusqaykimanta
+Deep Cut,Wandering off on your own?,,"Illari, voice line",,wandering off
+Deep Cut,I will make up for what I've done.,,"Illari, voice line",,make up for what
+Deep Cut,You're scared? Good.,,"Illari, voice line",,youre scared good|scared good
+Deep Cut,Wanna arm wrestle?,,"Mauga, voice line",,arm wrestle
+Deep Cut,Bigger is better.,,"Mauga, voice line",,bigger is better
+Deep Cut,Hit me as hard as you can!,,"Mauga, voice line",,as hard as you can|hit me as hard
+Deep Cut,Let's get that blood pumping!,,"Mauga, voice line",,blood pumping
+Deep Cut,I'll take all your dumplings.,,"Mauga, voice line",,take all your dumplings
+Deep Cut,As long as I get paid!,,"Mauga, voice line",,long as i get paid|get paid
+Deep Cut,It's never boring around me.,,"Mauga, voice line",,never boring
+Deep Cut,The gods pity the man who remains sane.,,"Mauga, voice line",,gods pity|remains sane
+Deep Cut,I like it when the prey fights back.,,"Mauga, voice line",,prey fights back
+Deep Cut,"Life's a never-ending game, and I'm here to win!",,"Mauga, voice line",,never ending game
+Deep Cut,Let's bash these pumpkins.,,"Mauga, voice line",,bash these pumpkins|bash pumpkins
+Deep Cut,Tell me what you want for Christmas.,,"Mauga, voice line",,want for christmas
+Deep Cut,Lighten up!,,"Mauga, voice line",,lighten up
+Deep Cut,Who's ready to have some fun?,,"Mauga, voice line",,ready to have some fun
+Rare,I can dig that!,,"Venture, voice line",,dig that
+Rare,"""X"" marks the spot!",,"Venture, voice line",,x marks the spot|marks the spot
+Deep Cut,History doesn't repeat... it rhymes!,,"Venture, voice line",,history doesnt repeat|rhymes
+Deep Cut,"If it ain't baroque, don't fix it!",,"Venture, voice line",,aint baroque|baroque
+Deep Cut,Neato!,,"Venture, voice line",,neato
+Deep Cut,You're in de-Nile!,,"Venture, voice line",,de nile|denile
+Deep Cut,I'd gladly share a tomb with you!,,"Venture, voice line",,share a tomb|tomb with you
+Deep Cut,Does anyone know what a mummy sounds like?,,"Venture, voice line",,mummy sounds like
+Deep Cut,I'm sorta making this up as I go.,,"Venture, voice line",,making this up as i go|making this up
+Deep Cut,Tastes like... dirt.,,"Venture, voice line",,tastes like dirt
+Deep Cut,Last one to the dig site's a rotten Jötunn!,,"Venture, voice line",,rotten jotunn|last one to the dig site
+Deep Cut,"Ooh, what's that over there?",,"Venture, voice line",,over there|whats that over there
+Deep Cut,Out of memory? Eh! Just download more.,,"Venture, voice line",,download more|out of memory
+Deep Cut,Just how retro are we talking?,,"Venture, voice line",,how retro
+Deep Cut,¡Abran cancha!,,"Venture, voice line (Spanish)",,abran cancha|cancha
+Deep Cut,"Oh no, I forgot to walk Rosetta!",,"Venture, voice line",,walk rosetta|rosetta
+Deep Cut,"One epic mythological tale, please!",,"Venture, voice line",,mythological tale|epic mythological
+Deep Cut,I've got a good feeling about this!,,"Venture, voice line",,good feeling about this
+Deep Cut,Lucky find!,,"Venture, voice line",,lucky find
+Rare,"Seize the sol, as they say.",,"Juno, voice line",,seize the sol|seize sol
+Deep Cut,For the future of Martiankind.,,"Juno, voice line",,martiankind
+Deep Cut,What on Mars are you doing?,,"Juno, voice line",,what on mars
+Deep Cut,Clustered comets!,,"Juno, voice line",,clustered comets
+Deep Cut,Spinning Bird Kick!,,"Juno, voice line (Street Fighter nod)",,spinning bird kick
+Deep Cut,Lightning Kicks!,,"Juno, voice line (Street Fighter nod)",,lightning kicks
+Deep Cut,It is a good day to have a good day!,,"Juno, voice line",,good day to have a good day
+Deep Cut,"Hello, friends!",,"Juno, voice line",,hello friends
+Deep Cut,A perfect launch does not mean a perfect landing.,,"Juno, voice line",,perfect launch|perfect landing
+Deep Cut,"Extraterrestrials can be human, too.",,"Juno, voice line",,extraterrestrials
+Deep Cut,"So much to see, so little time!",,"Juno, voice line",,so much to see
+Deep Cut,A conspiracy? About me?,,"Juno, voice line",,conspiracy about me
+Deep Cut,Why peppermint?,,"Juno, voice line",,why peppermint|peppermint
+Deep Cut,"You mean, a chicken fried this rice?",,"Juno, voice line",,chicken fried this rice|fried this rice
+Deep Cut,I must go beyond!,,"Juno, voice line (Plus Ultra nod)",,must go beyond|go beyond
+Deep Cut,"Apartment complex? Well, it does sound complicated.",,"Juno, voice line",,apartment complex
+Deep Cut,I have no idea what is going on!,,"Juno, voice line",,no idea what is going on
+Deep Cut,Scaredy cat? But... cats are the scariest creatures of all!,,"Juno, voice line",,scaredy cat
+Rare,Be the ball.,,"Wrecking Ball, voice line (Caddyshack nod)",,be the ball
+Rare,Beware of small mammals.,,"Wrecking Ball, voice line",,small mammals
+Schooler,Keep your eye on the ball.,,"Wrecking Ball, voice line",,eye on the ball
+Schooler,Error. Profanity filter enabled.,,"Wrecking Ball, voice line",,profanity filter
+Rare,Vocabulary not found. Translation impossible.,,"Wrecking Ball, voice line",,vocabulary not found|translation impossible
+Rare,Frustration detected.,,"Wrecking Ball, voice line",,frustration detected
+Rare,Relief detected.,,"Wrecking Ball, voice line",,relief detected
+Rare,What he said.,,"Wrecking Ball, voice line",,what he said
+Rare,Do not disturb.,,"Wrecking Ball, voice line",,do not disturb
+Schooler,Cannonball!,,"Wrecking Ball, voice line",,cannonball
+Schooler,The hamster smells your fear.,,"Wrecking Ball, voice line",,hamster smells
+Rare,Do not tell the mammal how high he can go.,,"Wrecking Ball, voice line",,tell the mammal
+Deep Cut,Too early for flapjacks?,,"Wrecking Ball, voice line",,flapjacks
+Deep Cut,Self assessment: lonely rolling ball.,,"Wrecking Ball, voice line",,lonely rolling ball
+Deep Cut,"He says, he's sorry.",,"Wrecking Ball, voice line",,he says hes sorry
+Deep Cut,Odds of success increasing.,,"Wrecking Ball, voice line",,odds of success
+Deep Cut,He will not be caged again.,,"Wrecking Ball, voice line",,caged again
+Deep Cut,Engaging festive mode.,,"Wrecking Ball, voice line",,festive mode
+Deep Cut,"Under the sea, under my tyranny.",,"Wrecking Ball, Crustacean Wrecking Ball voice line",,under the sea
+Deep Cut,V-v-victory for the small mammal!,,"Wrecking Ball, voice line",,victory for the small
+Deep Cut,Access denied.,,"Wrecking Ball, voice line",,access denied
+Deep Cut,Encouragement module not found.,,"Wrecking Ball, voice line",,encouragement module
+Deep Cut,I'm always on my worst behavior.,,"Hazard, voice line",,worst behavior|worst behaviour
+Deep Cut,Rules are like bones; they're made to be broken.,,"Hazard, voice line",,rules are like bones|made to be broken
+Deep Cut,We could all use a little anarchy!,,"Hazard, voice line",,little anarchy|anarchy
+Deep Cut,Hell mend ye!,,"Hazard, voice line",,hell mend
+Deep Cut,Pure dead brilliant.,,"Hazard, voice line",,pure dead brilliant|dead brilliant
+Deep Cut,Awayyego!,,"Hazard, voice line",,awayyego|away ye go
+Deep Cut,Failin' means yer playin'.,,"Hazard, voice line",,failin means|yer playin
+Deep Cut,Cannae think twice if you hardly think once.,,"Hazard, voice line",,cannae think|hardly think once
+Deep Cut,I've that dog in me!,,"Hazard, voice line",,dog in me
+Deep Cut,You havin' a swatch at me?,,"Hazard, voice line",,swatch
+Deep Cut,I'll gie you a slap.,,"Hazard, voice line",,gie you a slap|gie
+Deep Cut,"Ye having a laugh, pal?",,"Hazard, voice line",,having a laugh
+Deep Cut,Och... what a mess.,,"Hazard, voice line",,och what a mess
+Deep Cut,Pleasure doing business.,,"Freja, voice line",,pleasure doing business|doing business
+Deep Cut,I'm here to collect.,,"Freja, voice line",,here to collect
+Deep Cut,We all have a price.,,"Freja, voice line",,all have a price|have a price
+Deep Cut,You can't afford me.,,"Freja, voice line",,afford me
+Deep Cut,"Not my bounty, not my problem.",,"Freja, voice line",,not my bounty|bounty not my problem
+Deep Cut,"Nothing personal, kid.",,"Freja, voice line",,nothing personal
+Deep Cut,What can I say? It's a living.,,"Freja, voice line",,its a living
+Deep Cut,"Pøj, pøj.",Poj poj,"Freja, voice line (Danish)",,poj poj
+Deep Cut,Hovsa.,,"Freja, voice line (Danish)",,hovsa
+Deep Cut,"Beauty is only skin deep, but lethal goes clean to the bone.",,"Freja, voice line",,skin deep|lethal goes clean
+Deep Cut,"Yo, Joe!",,"Freja, voice line (G.I. Joe nod)",,yo joe
+Deep Cut,"I can be patient, for the right price.",,"Freja, voice line",,patient for the right price|right price
+Deep Cut,Just go with the flow.,,"Wuyang, voice line",,go with the flow
+Deep Cut,What could possibly go wrong?,,"Wuyang, voice line",,possibly go wrong
+Deep Cut,"She sells seashells down by the se-- sh-- ugh, man...",,"Wuyang, voice line",,seashells|sells seashells
+Deep Cut,Nothing in the world is as yielding as water.,,"Wuyang, voice line",,yielding as water|yielding
+Deep Cut,"Be still as a mountain, and move like a great river.",,"Wuyang, voice line",,still as a mountain|great river
+Deep Cut,Break what doesn't bend.,,"Wuyang, voice line",,break what doesnt bend
+Deep Cut,Are you engaging your core?,,"Wuyang, voice line",,engaging your core
+Deep Cut,Want a mandarin?,,"Wuyang, voice line",,want a mandarin|mandarin
+Deep Cut,Don't even sweat it!,,"Wuyang, voice line",,even sweat
+Deep Cut,Rise and grind!,,"Wuyang, voice line",,rise and grind
+Rare,The tide is with you! Dive in!,,"Wuyang, Tidal Blast ability line",,tide is with you|dive in
+Deep Cut,Power of the Wild Card!,,"Wuyang, Joker Wuyang voice line (Persona nod)",,wild card
+Deep Cut,"I am thou, thou art I...",,"Wuyang, Joker Wuyang voice line (Persona nod)",,thou art i|i am thou
+Deep Cut,"Veni, vidi, vici.",I came I saw I conquered,"Vendetta, voice line (Latin)",,veni vidi vici|veni
+Deep Cut,"And so, my reign begins!",,"Vendetta, voice line",,my reign begins|reign begins
+Deep Cut,"I do not desire power, I deserve it.",,"Vendetta, voice line",,do not desire power|deserve it
+Deep Cut,A wolf cannot fill its belly with accolades.,,"Vendetta, voice line",,wolf cannot fill|accolades
+Deep Cut,Cutting words only scar thin skin.,,"Vendetta, voice line",,cutting words|scar thin skin
+Deep Cut,My ambition will not rest!,,"Vendetta, voice line",,ambition will not rest
+Deep Cut,"When the blood runs, I give chase.",,"Vendetta, voice line",,blood runs|give chase
+Deep Cut,A she-wolf feasts alone.,,"Vendetta, voice line",,she wolf feasts|feasts alone
+Deep Cut,You want my affection? Earn it.,,"Vendetta, voice line",,want my affection
+Deep Cut,I am Talon's future.,,"Vendetta, voice line",,talons future
+Deep Cut,Divide and conquer.,Divide et impera,"Vendetta, voice line (Latin)",,divide and conquer|divide conquer
+Deep Cut,"Ancora a bocca aperta, eh?",,"Vendetta, voice line (Italian)",,ancora|bocca aperta
+Deep Cut,Se ti prendo...,,"Vendetta, voice line (Italian)",,se ti prendo|prendo
+Deep Cut,Prove your skill.,,"Vendetta, voice line",,prove your skill
+Deep Cut,All it takes is a spark.,,"Anran, voice line",,takes is a spark|all it takes|spark
+Deep Cut,Diligence over talent.,,"Anran, voice line",,diligence over talent|diligence
+Deep Cut,The grind never stops.,,"Anran, voice line",,grind never stops|the grind
+Deep Cut,Pass me the torch.,,"Anran, voice line",,pass me the torch
+Deep Cut,Fwoosh! Roasted!,,"Anran, voice line",,fwoosh|roasted
+Deep Cut,I'll burn brightest.,,"Anran, voice line",,burn brightest
+Deep Cut,"""Not good enough"" is not an option.",,"Anran, voice line",,not good enough is not
+Deep Cut,Jiā yóu!,,"Anran, voice line (Mandarin, ""Add oil!"")",,jia you
+Deep Cut,"Xué kū le, yě děi xué.",,"Anran, voice line (Mandarin)",,xue ku le|dei xue
+Deep Cut,Bié làngfèi shíjiān.,,"Anran, voice line (Mandarin)",,langfei|shijian
+Deep Cut,"Āiyā, nǐ zài gǎo shénme?",,"Anran, voice line (Mandarin)",,aiya|gao shenme
+Deep Cut,Open sesame.,,"Emre, voice line",,open sesame|sesame
+Deep Cut,I'll sleep when I'm dead.,,"Emre, voice line",,sleep when im dead|sleep when dead
+Deep Cut,Keep up the good fight. It's worth it.,,"Emre, voice line",,keep up the good fight|good fight
+Deep Cut,That's a road I won't go down.,,"Emre, voice line",,road i wont go down|a road i wont
+Deep Cut,You ought to tread lightly.,,"Emre, voice line",,tread lightly
+Deep Cut,So... what are we?,,"Emre, voice line",,what are we
+Deep Cut,You're off by a hare.,,"Emre, voice line",,off by a hare|hare
+Deep Cut,"No monsters, just me.",,"Emre, voice line",,no monsters
+Deep Cut,Funny thing about tough calls. They're usually the right ones.,,"Emre, voice line",,tough calls|funny thing about
+Deep Cut,"Tatlı yiyelim, tatlı konuşalım.",Tatli yiyelim tatli konusalim,"Emre, voice line (Turkish proverb)",,tatli yiyelim|konusalim|yiyelim
+Deep Cut,Sorun mu var? Bana vız gelir tırıs gider.,Sorun mu var bana viz gelir tiris gider,"Emre, voice line (Turkish)",,sorun mu var|viz gelir|tiris gider
+Deep Cut,I don't trust easy.,,"Emre, voice line",,trust easy
+Deep Cut,"Just expense it, darling.",,"Domina, voice line",,expense it
+Deep Cut,"Do speak up, darling.",,"Domina, voice line",,speak up darling|do speak up
+Deep Cut,Shall we negotiate?,,"Domina, voice line",,shall we negotiate
+Deep Cut,What a capital idea!,,"Domina, voice line",,capital idea
+Deep Cut,Many hands make light work.,,"Domina, voice line",,many hands|light work
+Deep Cut,Success is a mindset.,,"Domina, voice line",,success is a mindset|mindset
+Deep Cut,I'm not heartless... I'm busy.,,"Domina, voice line",,not heartless|heartless
+Deep Cut,"Oh, you'll soon regret that.",,"Domina, voice line",,soon regret
+Deep Cut,"Enchanting, aren't I?",,"Domina, voice line",,enchanting arent i|enchanting
+Deep Cut,"I shant be your dame, but I'd have you as my darling.",,"Domina, voice line",,shant be your dame|my darling
+Deep Cut,"Well, aren't you the jester?",,"Domina, voice line",,you the jester|jester
+Deep Cut,Tum mujhe paa nahin sakte.,,"Domina, voice line (Hindi)",,tum mujhe|paa nahin
+Deep Cut,I brought the salt.,,"Mizuki, voice line",,brought the salt
+Deep Cut,Don't jinx it!,,"Mizuki, voice line",,jinx it|dont jinx
+Deep Cut,"Here, kitty-kitty.",,"Mizuki, voice line",,kitty kitty
+Deep Cut,Everyone's got something to hide.,,"Mizuki, voice line",,something to hide
+Deep Cut,I'm not suspicious.,,"Mizuki, voice line",,not suspicious
+Deep Cut,We're like kindred spirits.,,"Mizuki, voice line",,kindred spirits
+Deep Cut,"Aww, that wasn't very nice...",,"Mizuki, voice line",,wasnt very nice|that wasnt very nice
+Deep Cut,"Begone, spirits!",,"Mizuki, voice line",,begone spirits
+Deep Cut,You should count your blessings.,,"Mizuki, voice line",,count your blessings
+Deep Cut,It's Lady Shion to you.,,"Shion, voice line",,lady shion
+Deep Cut,"We are Hashimoto, son!",,"Shion, voice line",,hashimoto
+Deep Cut,I run these streets.,,"Shion, voice line",,run these streets
+Deep Cut,Sing for me!,,"Shion, voice line",,sing for me
+Deep Cut,I love it when they beg...,,"Shion, voice line",,love it when they beg|they beg
+Deep Cut,You're a cheap thrill. I'm the real thing.,,"Shion, voice line",,cheap thrill
+Deep Cut,Pain can always be measured.,,"Shion, voice line",,pain can always|always be measured
+Deep Cut,Oh... you're hexed.,,"Shion, voice line",,youre hexed|hexed
+Deep Cut,Earn your keep.,,"Shion, voice line",,earn your keep
+Deep Cut,I would not stop for death.,,"Shion, voice line (Emily Dickinson nod)",,would not stop for death|stop for death
+Deep Cut,Nothing steadier than a goat on a slope!,,"Sierra, voice line",,goat on a slope|steadier
+Deep Cut,Not enough carabiners...,,"Sierra, voice line",,carabiners
+Deep Cut,"It's just you and me, Dorothy.",,"Sierra, voice line (Wizard of Oz nod)",,dorothy
+Deep Cut,You ever touch grass? Might do you good.,,"Sierra, voice line",,touch grass
+Deep Cut,Wanna go puddle-stompin'?,,"Sierra, voice line",,puddle stompin|puddle
+Deep Cut,"No mountain I can't climb, no target I can't reach.",,"Sierra, voice line",,no mountain|cant climb
+Deep Cut,Never leave a teammate behind.,,"Sierra, voice line",,never leave a teammate|teammate behind
+Deep Cut,I'm thinkin' we could be friends.,,"Sierra, voice line",,we could be friends|thinkin we could
+Deep Cut,You can lean on me.,,"Sierra, voice line",,lean on me
+Deep Cut,Nothin' a long walk won't fix.,,"Sierra, voice line",,long walk wont fix|long walk
+Deep Cut,Putting you on mute.,,"D.Mon, voice line",,on mute|putting you on mute
+Deep Cut,Beast is my ride or die.,,"D.Mon, voice line",,ride or die|beast is my
+Deep Cut,I need a screen break.,,"D.Mon, voice line",,screen break
+Deep Cut,Meet me in the training sim.,,"D.Mon, voice line",,training sim
+Deep Cut,I'm not one to solo queue.,,"D.Mon, voice line",,solo queue
+Deep Cut,I'm the devil on your shoulder.,,"D.Mon, voice line",,devil on your shoulder
+Deep Cut,E-daters...,,"D.Mon, voice line",,e daters|edaters
+Deep Cut,This place needs some sage.,,"D.Mon, voice line",,needs some sage
+Deep Cut,"Bold choice. Wrong choice, but... bold, nonetheless.",,"D.Mon, voice line",,bold choice
+Deep Cut,I control the chaos.,,"D.Mon, voice line",,control the chaos
+Deep Cut,Bap meokja!,,"D.Mon, voice line (Korean)",,bap meokja|meokja
+Deep Cut,Yeoboseyo? Jal deullyeo?,,"D.Mon, voice line (Korean)",,yeoboseyo|deullyeo
+Deep Cut,Why fear death when you can overcome it?,,"Doctrine, voice line",,fear death|overcome it
+Deep Cut,"When death knocks, do not answer.",,"Doctrine, voice line",,death knocks|do not answer
+Deep Cut,Bury your sorrow.,,"Doctrine, voice line",,bury your sorrow
+Deep Cut,Endure through the centuries.,,"Doctrine, voice line",,endure through
+Deep Cut,I shall not yield to time.,,"Doctrine, voice line",,not yield to time
+Deep Cut,Take what is owed.,,"Doctrine, voice line",,take what is owed
+Deep Cut,Renewal is celebrated until it requires tragedy.,,"Doctrine, voice line",,renewal is celebrated|requires tragedy
+Deep Cut,May nothing sate you.,,"Doctrine, voice line",,nothing sate
+Deep Cut,Ngauve upenyu hwako hurefu.,,"Doctrine, voice line (Shona)",,ngauve|upenyu
+Deep Cut,"What is folly, if not virtue in the making?",,"Doctrine, voice line",,what is folly|folly
+Deep Cut,Weatherproof.,,"Hudson, ability line",,weatherproof
+Rare,Meow.,Mew|Mrow,"Jetpack Cat, voice line (Hero Select and emotes)",,meow|mew|mrow
+Rare,Don't be scared!,,"Ana, voice line",,dont be scared
+Deep Cut,"Go on, waste your bullets!",,Hudson,,waste your bullets|waste bullets
+Deep Cut,I'm on the case.,,Hudson,,on the case
+Deep Cut,A real hero never turns tail.,,Hudson,,turns tail|turn tail|real hero
+Deep Cut,Talk about foul play...,,Hudson,,foul play
+Deep Cut,"Well, at least I'm not dead-dead.",,Hudson,,dead dead
+Deep Cut,"Watch out, I'm a live wire!",,Hudson,,live wire
+Deep Cut,Now that's a five dollar idea!,,Hudson,,five dollar|dollar idea
+Deep Cut,You clank your mother with that mouth?,,Hudson,,clank mother|clank your
+Deep Cut,Just a red herring.,,Hudson,,red herring
+Deep Cut,"Vroom, vroom!",,Shion,,vroom
+Deep Cut,The world's my road!,,Shion,,world road
+Deep Cut,Parts break. I don't.,,Shion,,parts break
+Deep Cut,I'm a one-woman army.,,Shion,,one woman army|woman army
+Deep Cut,Let's drag them to their graves.,,Shion,,drag graves|their graves
+Deep Cut,Miss me?,,Mizuki,,miss me
+Deep Cut,Can't live without me?,,Mizuki,,live without
+Deep Cut,"If you want my help, you'd better be dying.",,Mizuki,,want my help|better be dying
+Deep Cut,Quake on the way!,,Sierra,,quake on|quake way
+Deep Cut,Hot on your trail.,,Sierra,,hot trail|your trail
+Deep Cut,Ready to rumble?,,Sierra,,ready to rumble|rumble
+Deep Cut,Salvation at hand!,,Doctrine,,salvation hand|at hand
+Deep Cut,I sharpen your will.,,Doctrine,,sharpen will|sharpen your

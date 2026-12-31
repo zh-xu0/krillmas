@@ -1,0 +1,26 @@
+# prompt: Name a Pokémon type
+# topic: Pokémon
+# color: #f6ea4d
+tier,answer,also_accept,note,fun_fact
+Common,Fire,,Gen 1,
+Common,Water,,Gen 1,
+Common,Grass,,Gen 1,
+Common,Electric,Lightning,Gen 1,
+Schooler,Normal,,Gen 1,
+Schooler,Psychic,,Gen 1,
+Schooler,Ghost,,Gen 1,
+Schooler,Dragon,,Gen 1,
+Schooler,Flying,,Gen 1,
+Rare,Ice,,Gen 1,
+Rare,Fighting,,Gen 1,
+Rare,Poison,,Gen 1,
+Rare,Ground,,Gen 1,
+Rare,Bug,,Gen 1,
+Rare,Rock,,Gen 1,
+Rare,Dark,Darkness,Added in Gen 2,
+Rare,Steel,Metal,Added in Gen 2,
+Rare,Fairy,,Added in Gen 6 (2013),
+Deep Cut,Shadow,,"Move type only, in Colosseum and XD",
+Deep Cut,Stellar,,"Tera type only, Scarlet/Violet (Gen 9)",
+One in a Krillmas,Bird,,"Unused type in Gen 1/2 data, only glitch Pokémon have it","MissingNo. is Bird/Normal type in English Red and Blue, using a Bird type no real Pokémon ever had."
+Deep Cut,Mystery,Question mark type|Unknown type|Curse type,??? type used by Curse in Gens 2 to 4,

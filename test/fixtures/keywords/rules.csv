@@ -1,0 +1,10 @@
+# prompt: Name a Singapore rule
+# topic: Singapore
+# match: keywords
+tier,answer,also_accept,note,fun_fact,keywords
+Common,Chewing gum,,,,gum
+Common,Durians on the MRT,,,,durian
+Common,Eating on the MRT,,,,eating|drinking|food
+Common,Not flushing,,,,flush
+Rare,Feeding pigeons,,,,pigeon|feeding birds
+One in a Krillmas,Singing obscene songs,,,Up to 3 months' jail.,obscene song|rude song

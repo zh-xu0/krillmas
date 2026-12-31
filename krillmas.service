@@ -1,0 +1,70 @@
+# Example systemd service. It expects the game in /opt/krillmas and a system user named "krillmas";
+# the README shows how to set both up. Change the paths and the user here if yours differ.
+
+[Unit]
+Description=Krillmas game server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=krillmas
+Group=krillmas
+WorkingDirectory=/opt/krillmas
+ExecStart=/usr/bin/node server.ts
+Environment=NODE_ENV=production
+Environment=PORT=8787
+Environment=HOST=127.0.0.1
+Restart=always
+RestartSec=3s
+
+# Sandbox: if someone ever broke into the game server, they'd be stuck in here.
+
+# Files: the server sees the game read-only, and can write only data/.
+# Home folders and everything else in /opt are hidden.
+ProtectHome=tmpfs
+ProtectSystem=strict
+TemporaryFileSystem=/opt:ro
+BindReadOnlyPaths=/opt/krillmas
+BindPaths=/opt/krillmas/data
+InaccessiblePaths=-/mnt -/media -/srv
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectProc=invisible
+UMask=0077
+
+# Privileges: no root powers, no kernel tweaks, only the system calls a normal service needs.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RemoveIPC=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @debug @mount @module @raw-io @reboot @swap @clock @cpu-emulation @obsolete
+SystemCallErrorNumber=EPERM
+# Not set on purpose: MemoryDenyWriteExecute=yes stops Node's JIT compiler, so Node won't start.
+
+# Network: only this machine. A reverse proxy or tunnel on the same machine reaches it on
+# 127.0.0.1; the server never needs to connect out.
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+# Limits: it normally uses about 120-170 MB.
+MemoryHigh=384M
+MemoryMax=512M
+TasksMax=128
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

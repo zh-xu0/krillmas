@@ -1,0 +1,691 @@
+# prompt: Name something a customer asks for that isn't on the menu
+# topic: Waiter life
+# color: #8bf6d6
+# match: keywords
+tier,answer,also_accept,note,fun_fact,keywords
+Common,Ketchup,Tomato sauce|Catsup,Even with steak,,ketchup|tomato sauce|catsup
+Common,Tap water,Free water|Plain water|Water,Instead of buying a drink,,water|tap water|free water|plain water
+Common,Hot sauce,Chili sauce|Chilli sauce|Sriracha|Tabasco,,,hot sauce|chili|chilli|sriracha|tabasco
+Common,Extra napkins,Napkins|Tissues|Serviettes,,,napkin|tissue|serviette
+Common,Free refill,Refill|Refills,,,refill
+Common,Takeaway box,Doggy bag|To-go box|Tapau|Da bao|Box,For the leftovers,,takeaway|take away|doggy bag|to go|box|container|tapau|da bao|leftover
+Common,Wi-Fi password,WiFi|Wi-Fi|Internet,,,wifi|wi fi|password|internet|free wifi|free wi fi|free internet
+Common,Ice,More ice|Extra ice|No ice|Ice kosong|Kosong ice,,,ice|extra ice|more ice|no ice|less ice
+Common,Mayonnaise,Mayo,,,mayo|mayonnaise
+Common,Ranch,Ranch dressing,,,ranch
+Common,Bread,Free bread|Bread basket,,,bread
+Common,Lemon,Lemon water|Lemon slice,Usually in their water,,lemon
+Common,Substitution,Swap a side|Substitute|Swap,"Fries for salad, rice for fries…",,substitut|swap|replace|instead of|substitut fries|swap fries|fries instead
+Common,To speak to the manager,Manager,,,manager
+Common,Kids' menu,Kids menu|Children's menu|Kid's portion,,,kid|kids menu|children|child
+Common,Phone charger,Charger|Charging|Power socket|Plug,,,charg|charger|plug|socket|outlet|power bank
+Schooler,Birthday candle,Candle|Birthday cake|Birthday surprise,,,birthday|candle
+Common,Staff singing Happy Birthday,Sing Happy Birthday|Birthday song,,,sing|singing|birthday song|sing birthday
+Common,Straw,Straws,,,straw
+Common,Salt and pepper,Salt|Pepper,,,salt|pepper
+Schooler,High chair,Baby chair|Booster seat,,,high chair|baby chair|booster
+Common,Gluten-free option,Gluten free|Gluten-free,,,gluten|gluten free|celiac|coeliac
+Common,Vegan option,Vegan|Plant-based,,,vegan|plant based
+Common,Vegetarian option,Vegetarian|Veggie|Meatless,,,vegetarian|veggie|meatless|no meat
+Common,Sauce on the side,Dressing on the side|On the side,,,on the side|side sauce|separate sauce
+Schooler,Half portion,Smaller portion|Half|Small portion,,,half|smaller portion|small portion|less rice
+Common,Extra cheese,Cheese|More cheese,,,cheese|more cheese|extra cheese
+Schooler,Breakfast after hours,Breakfast|All-day breakfast|Brunch,,,breakfast|brunch
+Schooler,Coke when they only have Pepsi,Coke|Pepsi|Coca-Cola|Sprite,Or the other way round,,coke|pepsi|coca cola|sprite
+Common,Spicier,Extra spicy|More spicy|Make it spicy,,,spicier|spicy|extra spicy|more spice|hotter
+Common,Less spicy,Mild|Not spicy|No chilli,,,mild|less spicy|not spicy|no spice|no chilli|no chili
+Schooler,Plant milk,Oat milk|Almond milk|Lactose-free milk|Dairy-free,,,oat milk|almond milk|lactose|dairy free|non dairy|plant milk
+Schooler,Decaf,Decaf coffee,,,decaf
+Schooler,Toilet key,Toilet|Restroom|Bathroom,,,toilet|restroom|bathroom|washroom
+Schooler,Ice cream,Gelato|Scoop of ice cream,,,ice cream|gelato
+Schooler,A side of fries,Fries|Chips|French fries,,,fries|french fry|side of chips
+Common,Sambal,Sambal chilli|Sambal belacan,,,sambal|belacan
+Schooler,Sugar or sweetener,Sugar|Sweetener|Honey|Sugar-free,,,sugar|sweetener|honey|sugar free|less sweet|siew dai
+Schooler,A different table,Window seat|Booth|Better table|Change table,,,window|booth|better table|different table|change table|another table
+Schooler,Separate bills,Split the bill|Separate checks|Split bill,,,split|separate bill|separate check|separately
+Common,Extra sauce,More sauce,,,extra sauce|more sauce
+Schooler,Chilli flakes,Chili flakes|Red pepper flakes,,,flake
+Schooler,Parmesan,Grated cheese|Parmigiano,,,parmesan|parmigiano|grated cheese
+Schooler,Butter,More butter,,,butter
+Common,Extra rice,More rice|Rice,,,rice|extra rice|more rice
+Schooler,Side salad instead,Salad|Side salad,,,salad|side salad
+Schooler,Upsize,Large size|Bigger size|Bigger portion,,,upsize|large size|bigger size|bigger portion|larger
+Schooler,Iced version of a hot drink,Iced|Iced coffee,,,iced
+Schooler,Fresh juice,Juice|Orange juice,,,juice
+Schooler,Wiping the table,Clean the table|Wipe the table,,,wipe table|wipe the table|clean the table|clean table|sticky table
+Schooler,Outdoor seating,Outside|Indoor seating|Al fresco,Or indoors,,outdoor|outside|indoor|al fresco|alfresco|terrace|patio
+Common,Receipt,Itemised bill|Invoice,,,receipt|invoice|itemis|itemiz
+Schooler,Food faster,Hurry|Rush order|Quick,,,faster|hurry|quick|rush|asap|in a rush
+Schooler,Teh tarik,Pulled tea,"Frothy milk tea, mamak style",,teh tarik|pulled tea|tarik
+Schooler,Milo dinosaur,Dinosaur|Milo dino,Iced Milo with a heap of Milo powder on top,,milo dinosaur|dinosaur|milo dino|dino
+Schooler,Kopi peng,Iced kopi|Kopi ice,Kopi with ice,,kopi peng|iced kopi|kopi ice
+Common,Bottled water,Mineral water|Water in a bottle|Sparkling or still,Water you pay for,,bottled water|mineral water|water in a bottle|water in bottle|sparkling or still
+Schooler,Iced water,Ice water|Cold water|Water with ice|Chilled water,"Cold, not tap-warm",,iced water|ice water|cold water|water with ice|chilled water
+Schooler,Dry version,Make it dry|Dry noodles|Mee pok dry|Dry not soup|Dry style|Noodles dry,Noodles without the soup,,dry version|make it dry|dry noodles|mee pok dry|dry not soup|dry style|noodles dry|dry
+Common,No pork,Pork-free|Without pork|No lard|Pork free|No pork no lard,A common request,,no pork|pork free|without pork|no lard|no pork no lard|without lard
+Schooler,No egg,Egg-free|Egg allergy|Without egg|Egg free|Allergic to egg|No eggs,Even in the noodles,,no egg|egg free|egg allergy|without egg|allergic to egg|no eggs
+Schooler,No vegetables,No veg|No veggies|Without vegetables|No salad|Hold the veg|Hold the vegetables,The picky eater,,no vegetables|no veg|no veggies|without vegetables|no salad|hold the veg|hold veg|hold the vegetables|hold vegetables|no vegetable|no veggie|without veg
+Schooler,No tomato,Hold the tomato|No tomatoes|Without tomato,They hate tomatoes,,no tomato|hold the tomato|hold tomato|no tomatoes|without tomato
+Schooler,No cucumber,Hold the cucumber|Without cucumber,Cucumber haters,,no cucumber|hold the cucumber|hold cucumber|without cucumber
+Schooler,No mushrooms,No mushroom|Hold the mushrooms|Without mushrooms,Mushroom haters,,no mushrooms|no mushroom|hold the mushrooms|hold mushrooms|without mushrooms|hold mushroom|without mushroom
+Schooler,No cheese,Hold the cheese|Without cheese|No cheese please,Cheese haters or dairy-free,,no cheese|hold the cheese|hold cheese|without cheese|no cheese please
+Schooler,No bean sprouts,No beansprouts|No taugeh|Hold the sprouts|No sprouts,Singapore noodle classic,,no bean sprouts|no beansprouts|no taugeh|hold the sprouts|hold sprouts|no sprouts|no tauge|without sprout|without taugeh|without bean sprout|hold taugeh
+Schooler,No spring onion,Hold the spring onion|No scallion|Without spring onion|No green onion,Please remove,,no spring onion|hold the spring onion|hold spring onion|no scallion|without spring onion|no green onion
+Schooler,No mayo,Hold the mayo|Without mayonnaise|No mayonnaise,Please,,no mayo|hold the mayo|hold mayo|without mayonnaise|no mayonnaise|without mayo
+Schooler,No butter,Hold the butter|Without butter|Butter free,Please,,no butter|hold the butter|hold butter|without butter|butter free
+Schooler,Well-done steak,Steak well done|Well done|Cooked through steak|Fully cooked steak|Burnt steak|No pink|Steak with no pink,Ruins the chef's day,,well done steak|steak well done|well done|cooked through steak|fully cooked steak|burnt steak|no pink|steak with no pink
+Schooler,Baby spoon,Small spoon|Kids cutlery|Child-size cutlery|Baby cutlery|Plastic spoon|Plastic fork|Disposable cutlery|Plastic cutlery,For a little one,,baby spoon|small spoon|kids cutlery|child size cutlery|baby cutlery|plastic spoon|plastic fork|disposable cutlery|plastic cutlery|child cutlery
+Schooler,Sparklers,Sparkler|Fireworks candle|Sparkly candle|Birthday sparkler,On the cake,,sparklers|sparkler|fireworks candle|sparkly candle|birthday sparkler|firework|sparkler candle
+Schooler,Fan on,Turn on the fan|Ceiling fan|Turn off the fan|Fan off|Switch on the fan|Switch off the fan|Stand fan|Table fan|Portable fan,It's too hot,,fan on|turn on the fan|turn on fan|ceiling fan|turn off the fan|turn off fan|fan off|switch on the fan|switch on fan|switch off the fan|switch off fan|stand fan|table fan|portable fan|standing fan|electric fan
+Schooler,Aircon off,Turn off the aircon|Switch off the aircon|Aircon too cold|Aircon is freezing|Turn the aircon down,It's freezing,,aircon off|turn off the aircon|turn off aircon|switch off the aircon|switch off aircon|aircon too cold|aircon is freezing|turn the aircon down|turn aircon down|off the aircon|off aircon|aircon so cold|aircon is cold
+Schooler,Close the door,Shut the door|Open the door|Door open|Door closed|Close the window|Open the window,Draught or noise,,close the door|close door|shut the door|shut door|open the door|open door|door open|door closed|close the window|close window|open the window|open window
+Common,Today's special,Yesterday's special|Daily special|The special|Specials|Special of the day|Specials board,What's special,,todays special|yesterdays special|daily special|the special|special|specials|special of the day|special of day|specials board
+Common,The bill,Check please|Bill please|Cheque|Can I have the bill|Can we have the bill|Calculate,Please,,the bill|bill|check please|bill please|cheque|can i have the bill|can i have bill|can we have the bill|can we have bill|calculate
+Schooler,No service charge,Waive the service charge|Remove the service charge|No GST|Without GST and service charge|Take off the service charge|Without service charge,10 percent plus GST,,no service charge|waive the service charge|waive service charge|remove the service charge|remove service charge|no gst|without gst and service charge|take off the service charge|take off service charge|without service charge|service charge|gst|waive|serviced charge
+Schooler,Another menu,Menu|Second menu|The menu|Menu again,One more copy,,another menu|menu|second menu|the menu|menu again
+Common,A recommendation,What's good|Best seller|Bestseller|Signature dish|What's popular|What do you recommend|Your favourite,Waiter's pick,,a recommendation|recommendation|whats good|best seller|bestseller|signature dish|whats popular|what do you recommend|your favourite|recommend|signature|popular|what s good|what is good|favourite|favorite
+Common,Chopsticks,Chopstick,,,chopstick
+Schooler,Cutlery,Fork|Spoon|Knife|Utensils,At a place that gave them chopsticks,,fork|cutlery|utensil|spoon|knife
+Schooler,Gravy,,,,gravy
+Schooler,BBQ sauce,Barbecue sauce|BBQ,,,bbq|barbecue|barbeque
+Schooler,Mustard,Dijon,,,mustard|dijon
+Schooler,Vinegar,Malt vinegar,,,vinegar
+Schooler,Soy sauce,Kicap|Shoyu,,,soy sauce|kicap|shoyu
+Schooler,Garlic bread,,,,garlic bread
+Schooler,Cut chilli padi,Chilli padi|Sliced chilli|Cut chilli|Cili padi in soy sauce,The Singapore move,,chilli padi|chili padi|cut chilli|cut chili|sliced chilli|sliced chili|cili padi
+Rare,"Plain, no seasoning",Plain|No sauce|No seasoning|Nothing on it,,,plain|no sauce|no seasoning|nothing on it|unseasoned
+Rare,Mac and cheese,Macaroni cheese|Macaroni and cheese|Mac n cheese,Usually for a kid,,mac and cheese|mac n cheese|mac cheese|macaroni|macaroni cheese|macaroni and cheese
+Schooler,Chicken nuggets,Nuggets|Chicken tenders|Chicken fingers,,,nugget|chicken tender|chicken finger|chicken strip
+Rare,Plain buttered pasta,Butter pasta|Plain pasta|Pasta with butter,Another kids' classic,,plain pasta|butter pasta|buttered pasta|pasta with butter
+Schooler,Grilled cheese,Cheese toastie|Toastie,,,grilled cheese|cheese toastie|cheese sandwich
+Schooler,Milkshake,Shake,,,milkshake|shake
+Schooler,Hot water,Warm water,"For tea, or just to drink",,hot water|warm water
+Schooler,Sparkling water,Soda water|Fizzy water,,,sparkling|soda water|fizzy water
+Schooler,Lime,Lime wedge,,,lime
+Schooler,Add an egg,Fried egg on top|Egg on top|Extra egg|Egg,,,egg|add egg|fried egg|egg on top|extra egg
+Deep Cut,Egg-white omelette,Egg whites only|Egg white,,,egg white
+Schooler,Avocado,Avo|Add avocado,,,avocado|avo
+Schooler,Bacon,Add bacon|Extra bacon,,,bacon
+Schooler,Extra pickles,Pickles,,,pickle
+Rare,Kopi or teh,Kopi|Teh|Kopi O|Teh C,At a western place,,kopi|teh
+Schooler,Hot chocolate,Milo|Cocoa,,,hot chocolate|cocoa|milo
+Rare,Mocktail,Virgin cocktail|Non-alcoholic drink|Virgin mojito,,,mocktail|virgin|non alcoholic|alcohol free|zero proof
+Rare,A custom cocktail,Cocktail|Something not on the drinks list,,,cocktail
+Rare,Alcohol at an unlicensed place,Beer|Wine|Alcohol,,,alcohol|beer|wine|booze|liquor
+Rare,Whatever the next table is having,What they're having|Same as that table,,,next table|other table|that table|what they re having|same as them
+Rare,A taste before ordering,Sample|Tasting|Try first,,,taste|sample|try first|tester|tasting
+Schooler,Mints,Breath mints|After-dinner mint,,,mint|breath mint
+Schooler,Wet wipes,Wet tissue|Hand towel|Wipes,,,wet tissue|wet wipe|wipe|hand towel
+Schooler,Extra plates for sharing,Sharing plates|Extra plate|Small plates,,,share|sharing|extra plate|plate|bowl
+Rare,Bubble tea,Boba|Pearl milk tea,,,bubble tea|boba|pearl
+Deep Cut,A dish taken off the menu,Old menu item|Discontinued dish|The thing you used to have,,,old menu|discontinued|used to have|previous menu|last menu|old dish
+Schooler,A discount,Cheaper price|Discount|Something for free,,,discount|cheaper|for free|free|on the house|lower price|free dessert|free drink
+Deep Cut,Happy hour price after happy hour,Happy hour,,,happy hour
+Schooler,Turning the music down,Music|Lower the music|Change the song,,,music|volume|quieter|change the song|turn down
+Schooler,Colder aircon,Aircon|Air con|Air conditioning|Colder|Warmer,Or warmer,,aircon|air con|air conditioning|temperature|colder|warmer|heater|fan
+Rare,Jam,Jelly|Marmalade,,,jam|jelly|marmalade
+Rare,Maple syrup,Syrup,,,syrup|maple
+Schooler,Whipped cream,Cream,,,whipped cream|cream
+Rare,Sour cream,,,,sour cream
+Rare,Guacamole,Guac,,,guac
+Rare,Salsa,,,,salsa
+Rare,Honey mustard,,,,honey mustard
+Rare,Tartare sauce,Tartar sauce,,,tartar
+Rare,Sweet chilli sauce,Sweet chili,,,sweet chilli|sweet chili
+Rare,Curry sauce,Curry,,,curry
+Rare,Aioli,Garlic mayo,,,aioli|garlic mayo
+Rare,Olive oil,Oil and vinegar,For the bread,,olive oil|oil and vinegar
+Rare,Salad dressing,Dressing|Vinaigrette,,,dressing|vinaigrette
+Rare,Coleslaw,Slaw,,,slaw
+Schooler,Onion rings,,,,onion ring
+Rare,Mashed potatoes,Mash,,,mash
+Rare,Sweet potato fries,Sweet potato,,,sweet potato
+Rare,Hash brown,Hash browns,,,hash brown
+Rare,Toast,Toasted bread|Kaya toast,,,toast
+Rare,Pancakes,Pancake,,,pancake
+Rare,Waffles,Waffle,,,waffle
+Schooler,Soup,Soup of the day,,,soup
+Rare,A sandwich,Sandwich,,,sandwich
+Rare,A burger,Burger|Hamburger,At a place that doesn't do burgers,,burger
+Rare,Pizza,,At a place that doesn't do pizza,,pizza
+Rare,Smoothie,,,,smoothie
+Rare,Coconut,Coconut water|Young coconut,,,coconut
+Rare,Iced tea,Ice tea|Lemon tea,,,iced tea|ice tea|lemon tea
+Rare,Herbal tea,Green tea|Chamomile|Peppermint tea,,,green tea|herbal tea|chamomile|peppermint
+Schooler,Espresso shot,Extra shot|Double shot|Espresso,,,espresso|extra shot|double shot
+Rare,A glass of milk,Milk|Warm milk,,,milk|glass of milk|warm milk
+Rare,Chocolate sauce,Chocolate syrup,,,chocolate sauce|chocolate syrup
+Deep Cut,Extra-hot drink,Extra hot coffee|Extra hot,,,extra hot
+Rare,Double meat,Extra meat|Extra chicken|Double patty,,,double meat|extra meat|more meat|extra chicken|double patty|extra protein
+Schooler,Less salt,No salt|Low salt|Low sodium,,,less salt|no salt|low salt|low sodium
+Schooler,No coriander,Coriander|Cilantro|Parsley,,,coriander|cilantro|parsley
+Schooler,The secret menu,Secret menu|Secret item,,,secret
+Rare,Ingredients list,Ingredients|What's in it,,,ingredient|what s in it
+Rare,Something to dip it in,Dipping sauce|Dip,,,dip|dipping
+Schooler,Pushing tables together,Join tables|Bigger table,For a big group,,push tables|join tables|tables together|bigger table|push together
+Schooler,A table without a reservation,Walk-in|No booking,On a full night,,reservation|booking|book a table|walk in|no booking
+Schooler,A quiet table,Quiet corner|Away from the kids,,,quiet table|quiet corner|quiet spot|away from
+Rare,Milo godzilla,Godzilla,Even more Milo powder than a dinosaur,,milo godzilla|godzilla
+Rare,Teh peng,Iced teh|Teh ice,Iced milk tea,,teh peng|iced teh|teh ice
+Rare,Kopi gao,Thick kopi|Strong kopi,Extra strong,,kopi gao|thick kopi|strong kopi|gao
+Rare,Kopi po,Weak kopi|Thin kopi,Lighter kopi,,kopi po|weak kopi|thin kopi
+Rare,Kopi siew dai,Kopi less sugar|Kopi less sweet,Less sugar,,kopi siew dai|kopi less sugar|kopi less sweet
+Rare,Teh halia,Ginger tea|Ginger milk tea,,,teh halia|ginger tea|ginger milk tea|halia
+Rare,Teh O limau,Teh limau|Limau peng|Teh O lemon,"Tea with lemon, no milk",,teh o limau|teh limau|limau peng|teh o lemon|limau
+Rare,Yuan yang,Yuenyeung|Yin yang|Yuen yeung,Coffee and tea mixed,,yuan yang|yuenyeung|yin yang|yuen yeung
+Deep Cut,Horlicks,Ovaltine|Malted drink|Hot Horlicks,At a place that only has Milo,,horlicks|ovaltine|malted drink|hot horlicks
+Rare,Soya bean milk,Soy bean milk|Soybean milk|Soya milk|Tau chui|Soy milk,Hot or cold,,soya bean milk|soy bean milk|soybean milk|soya milk|tau chui|soya bean|soybean|soy milk
+Rare,Chrysanthemum tea,Chrysanthemum|Kek hua tea|Chrysanthemum drink,,,chrysanthemum tea|chrysanthemum|kek hua tea|chrysanthemum drink
+Rare,Chinese tea,Jasmine tea|Oolong tea|Pu-erh|Pot of tea|Tea refill|Hot Chinese tea,At a place that only has teabags,,chinese tea|jasmine tea|oolong tea|pu erh|pot of tea|tea refill|hot chinese tea|jasmine|oolong|puer
+Rare,Calamansi juice,Calamansi|Kalamansi|Limau kasturi|Calamansi drink,Singapore's favourite little lime,,calamansi juice|calamansi|kalamansi|limau kasturi|calamansi drink
+Rare,Fresh lime juice,Lime juice|Limau|Lime soda,Not just a lime wedge,,fresh lime juice|lime juice|lime soda
+Rare,100 Plus,100plus|Isotonic drink|Gatorade|Pocari Sweat|Sports drink,The Singapore isotonic,,100 plus|100plus|isotonic drink|gatorade|pocari sweat|sports drink|isotonic|pocari
+Rare,Soft drink,Soda|Fizzy drink|Cola|Coke Zero|Diet Coke|Root beer|Ginger ale|Ginger beer,At a place that has none,,soft drink|soda|fizzy drink|cola|coke zero|diet coke|root beer|ginger ale|ginger beer|dr pepper|fanta
+Rare,Lemonade,Lemon squash|Fresh lemonade,,,lemonade|lemon squash|fresh lemonade|squash
+Deep Cut,Tonic water,Tonic|Club soda|Soda water with lime,For a gin,,tonic water|tonic|club soda|soda water with lime
+Rare,Matcha latte,Matcha|Chai latte|Hojicha latte|Hojicha,At a place that doesn't do these,,matcha latte|matcha|chai latte|hojicha latte|hojicha
+Rare,Red Bull,Energy drink|Monster|Redbull,At a place that has no energy drinks,,red bull|energy drink|monster|redbull
+Rare,Latte,Cappuccino|Flat white|Americano|Mocha|Macchiato|Frappuccino|Cortado|Long black|Cafe latte|Starbucks|Coffee,At a place that only does kopi,,latte|cappuccino|flat white|americano|mocha|macchiato|frappuccino|cortado|long black|cafe latte|starbucks|frappe|coffee bean|coffee
+Rare,Watermelon juice,Apple juice|Mango juice|Mixed fruit juice|Pineapple juice|Carrot juice|Sugarcane lime,A fruit juice they don't have,,watermelon juice|apple juice|mango juice|mixed fruit juice|pineapple juice|carrot juice|sugarcane lime|watermelon|fruit juice|mixed juice
+Rare,Tiger beer,Tiger|Heineken|Carlsberg|Draught beer|Beer on tap|Cold beer|Stout,A specific beer,,tiger beer|tiger|heineken|carlsberg|draught beer|beer on tap|cold beer|stout|on tap|guinness
+Rare,Jug of beer,Pitcher of beer|Beer tower|Beer pitcher|Bucket of beer|Beer bucket,For the table,,jug of beer|pitcher of beer|beer tower|beer pitcher|bucket of beer|beer bucket|jug|pitcher|tower
+Rare,Whisky on the rocks,Whiskey|Whisky|Brandy|Cognac|Gin|Vodka|Rum|Tequila,A spirit they don't stock,,whisky on the rocks|whisky on rocks|whiskey|whisky|brandy|cognac|gin|vodka|rum|tequila
+Rare,Champagne,Champagne flutes|Prosecco|Bubbly|Sparkling wine|Cava|Free champagne,For a celebration,,champagne|champagne flutes|prosecco|bubbly|sparkling wine|cava|free champagne|flute
+Rare,Milk for their coffee,Milk jug|Creamer|Coffee creamer|Cold milk on the side|Milk on the side|Cream for the coffee,Not in the cup already,,milk for their coffee|milk jug|creamer|coffee creamer|cold milk on the side|cold milk on side|milk on the side|milk on side|cream for the coffee|cream for coffee|milk for coffee|coffee milk
+Deep Cut,Cooler drink,Ice cold|Extra cold|Colder drink|Chilled drink|Very cold drink,Colder than cold,,cooler drink|ice cold|extra cold|colder drink|chilled drink|very cold drink|very cold
+Rare,Hot water for their flask,Fill their water bottle|Refill their flask|Top up their thermos|Fill a tumbler|Refill their bottle|Fill their bottle,Bringing their own container,,hot water for their flask|fill their water bottle|refill their flask|top up their thermos|fill a tumbler|fill tumbler|refill their bottle|fill their bottle|flask|thermos|tumbler|water bottle|fill bottle|refill bottle
+Rare,Ikan bilis,Fried anchovies|Crispy anchovies|Dried anchovies|Anchovies|Ikan bilis and peanuts,Crispy and salty,,ikan bilis|fried anchovies|crispy anchovies|dried anchovies|anchovies|ikan bilis and peanuts|bilis|anchovy
+Rare,Plain rice,White rice|Steamed rice|Bowl of rice|Rice only|A bowl of white rice,"Not fried, not flavoured",,plain rice|white rice|steamed rice|bowl of rice|rice only|a bowl of white rice|bowl of white rice
+Rare,Fried rice,Egg fried rice|Yang chow fried rice|Yangzhou fried rice|Nasi goreng|Chicken fried rice,At a place that doesn't cook it,,fried rice|egg fried rice|yang chow fried rice|yangzhou fried rice|nasi goreng|chicken fried rice|egg rice
+Rare,Extra soup,More soup|Soup refill|Another bowl of soup|Soup top up|Top up the soup,The broth ran out,,extra soup|more soup|soup refill|another bowl of soup|soup top up|top up the soup|top up soup
+Rare,Soup version,Make it soup|In soup|Soup instead of dry|Soupy|With soup,Noodles in soup instead,,soup version|make it soup|in soup|soup instead of dry|soupy|with soup
+Rare,Different noodles,Change the noodles|Mee pok instead|Bee hoon instead|Kway teow instead|Noodle swap|Swap the noodles|Yellow noodles|Thick bee hoon|Mee kia|Mee sua|Glass noodles,At a stall with one kind of noodle,,different noodles|change the noodles|change noodles|mee pok instead|bee hoon instead|kway teow instead|noodle swap|swap the noodles|swap noodles|yellow noodles|thick bee hoon|mee kia|mee sua|glass noodles|different noodle|change noodle|swap noodle|bee hoon|mee pok|kway teow|kuay teow|thick noodle|thin noodle
+Schooler,Extra noodles,More noodles|Add noodles|Double noodles|Bigger noodle portion,Hungry,,extra noodles|more noodles|add noodles|double noodles|bigger noodle portion|extra noodle|more noodle|add noodle|double noodle
+Schooler,Extra vegetables,More veg|More vegetables|Extra greens|Add veggies|More greens|Extra veg,Please,,extra vegetables|more veg|more vegetables|extra greens|add veggies|more greens|extra veg|add veg|more green|extra green|vegetable
+Rare,Kai lan,Kailan|Choy sum|Chinese greens|Chye sim|Bak choy|Xiao bai cai|Stir-fried greens,A side of greens,,kai lan|kailan|choy sum|chinese greens|chye sim|bak choy|xiao bai cai|stir fried greens|pak choi|chinese green
+Rare,Half-boiled eggs,Soft-boiled eggs|Soft boiled eggs|Runny eggs|Kaya toast eggs|Eggs with dark soy and pepper,Kopitiam style,,half boiled eggs|soft boiled eggs|runny eggs|kaya toast eggs|eggs with dark soy and pepper|half boiled|soft boiled|runny egg|half boiled egg|half boiled eggs
+Rare,Hard-boiled egg,Boiled egg|Fully cooked egg|Hard boiled egg,No runny yolk,,hard boiled egg|boiled egg|fully cooked egg|hard boiled
+Rare,Egg cooked their way,Sunny side up|Over easy|Poached egg|Scrambled eggs|Omelette|Omelet|Egg any style,"Eggs, but not as listed",,egg cooked their way|sunny side up|over easy|poached egg|scrambled eggs|omelette|omelet|egg any style|sunny side|poach|scrambled|egg their way|fried egg runny
+Schooler,Kaya,Kaya jam|Coconut jam|Kaya spread|Extra kaya|Kaya and butter,With the toast,,kaya|kaya jam|coconut jam|kaya spread|extra kaya|kaya and butter
+Rare,Pickled green chilli,Cili pickles|Pickled chilli|Pickled chili|Green chilli in vinegar,The side that comes with noodles,,pickled green chilli|cili pickles|pickled chilli|pickled chili|green chilli in vinegar|green chilli|green chili|cili|pickled green
+Rare,Dark soy sauce,Sweet soy sauce|Kicap manis|Thick soy|Sweet soy|Dark soy,For the rice,,dark soy sauce|sweet soy sauce|kicap manis|thick soy|sweet soy|dark soy
+Rare,Sesame oil,Sesame|Ma you|Chinese sesame oil|Toasted sesame oil,A drizzle,,sesame oil|sesame|ma you|chinese sesame oil|toasted sesame oil
+Schooler,Chilli oil,Chili oil|Chilli crisp|Lao gan ma|La you|Chilli in oil,For dumplings,,chilli oil|chili oil|chilli crisp|lao gan ma|la you|chilli in oil|chili crisp
+Rare,Oyster sauce,Oyster|Oyster sauce on the side,,,oyster sauce|oyster|oyster sauce on the side|oyster sauce on side
+Rare,Black vinegar,Chinese vinegar|Zhenjiang vinegar|Chinkiang vinegar|Red vinegar,For dumplings or xiao long bao,,black vinegar|chinese vinegar|zhenjiang vinegar|chinkiang vinegar|red vinegar|zhenjiang|chinkiang
+Deep Cut,Ginger paste,Ginger sauce|Grated ginger|Chicken rice ginger|Ground ginger|Shredded ginger,For the chicken,,ginger paste|ginger sauce|grated ginger|chicken rice ginger|ground ginger|shredded ginger|fresh ginger
+Rare,Garlic chilli sauce,Garlic chili sauce|Chilli garlic|Chili garlic|Chilli garlic sauce,Chicken-rice style,,garlic chilli sauce|garlic chili sauce|chilli garlic|chili garlic|chilli garlic sauce|garlic chilli|garlic chili
+Schooler,Extra garlic,More garlic|Garlic on top|Raw garlic|Crushed garlic|Fried garlic|Add garlic,Lots of garlic,,extra garlic|more garlic|garlic on top|raw garlic|crushed garlic|fried garlic|add garlic|garlic
+Rare,Prawn crackers,Keropok|Kerupuk|Prawn chips|Shrimp chips|Crackers|Fish crackers,A crunchy side,,prawn crackers|keropok|kerupuk|prawn chips|shrimp chips|crackers|fish crackers|prawn cracker|prawn chip|shrimp chip|fish cracker
+Deep Cut,Papadum,Poppadom|Papad|Papadam|Indian crisps|Poppadum,With the curry,,papadum|poppadom|papad|papadam|indian crisps|poppadum|poppad
+Rare,Roti prata,Prata|Roti canai|Roti|Plain prata|Egg prata|Naan|Naan bread,At a place that doesn't serve it,,roti prata|prata|roti canai|roti|plain prata|egg prata|naan|naan bread|canai
+Schooler,Extra curry,Extra curry gravy|More curry|Dhal|Dal|Curry gravy|Dhal curry,For the prata,,extra curry|extra curry gravy|more curry|dhal|dal|curry gravy|dhal curry
+Rare,Satay,Sate|Satay sticks|Chicken satay|Mutton satay|Satay set,At a place without satay,,satay|sate|satay sticks|chicken satay|mutton satay|satay set
+Rare,Peanut sauce,Satay sauce|Kuah kacang|Extra peanut sauce|Extra satay sauce,For the satay,,peanut sauce|satay sauce|kuah kacang|extra peanut sauce|extra satay sauce
+Schooler,Extra toppings,Extra topping|More toppings|Extra everything|Loaded|All the toppings,Everything on it,,extra toppings|extra topping|more toppings|extra everything|loaded|all the toppings|all toppings|topping
+Deep Cut,Bread swap,Brown bread|Whole wheat bread|Wholemeal bread|White bread|Sourdough|Different bread|Bun swap,Not the bread listed,,bread swap|brown bread|whole wheat bread|wholemeal bread|white bread|sourdough|different bread|bun swap|wholemeal|whole wheat
+Rare,No bun,Lettuce wrap|Burger without the bun|Bunless|Burger in a bowl|Without the bun,Carb-free burger,,no bun|lettuce wrap|burger without the bun|burger without bun|bunless|burger in a bowl|burger in bowl|without the bun|without bun|burger bowl
+Schooler,Sauce sachets,Sauce packets|Chilli packets|Extra chilli packet|Packet of sauce|Extra packets|Sachets,For takeaway,,sauce sachets|sauce packets|chilli packets|extra chilli packet|packet of sauce|extra packets|sachets|sachet|sauce packet|chilli packet|chili packet|extra packet
+Schooler,Wasabi,Horseradish|Wasabi paste|Extra wasabi,,,wasabi|horseradish|wasabi paste|extra wasabi
+Rare,Pickled ginger,Gari|Sushi ginger|Ginger slices,,,pickled ginger|gari|sushi ginger|ginger slices
+Deep Cut,Worcestershire sauce,Worcester sauce|Lea and Perrins|Lea & Perrins|Worcester,,,worcestershire sauce|worcester sauce|lea and perrins|lea perrins|worcester
+Rare,Teriyaki sauce,Teriyaki|Extra teriyaki,,,teriyaki sauce|teriyaki|extra teriyaki
+Deep Cut,Hoisin sauce,Hoisin|Plum sauce|Sweet bean sauce,For duck or wraps,,hoisin sauce|hoisin|plum sauce|sweet bean sauce|sweet bean
+Rare,Fish sauce,Nam pla|Nuoc mam|Patis|Fish sauce with chilli,With lime and chilli,,fish sauce|nam pla|nuoc mam|patis|fish sauce with chilli
+Rare,Peri-peri sauce,Piri piri|Peri peri|Nando's sauce|Peri peri sauce,Flame-grilled chicken sauce,,peri peri sauce|piri piri|peri peri|nandos sauce|nandos
+Rare,Spicy mayo,Sriracha mayo|Chilli mayo|Chili mayo|Wasabi mayo|Japanese mayo|Kewpie,The drizzle,,spicy mayo|sriracha mayo|chilli mayo|chili mayo|wasabi mayo|japanese mayo|kewpie
+Rare,Thousand Island,Thousand Island dressing|Burger sauce|Marie Rose|Special sauce|Big Mac sauce,The pink one,,thousand island|thousand island dressing|burger sauce|marie rose|special sauce|big mac sauce
+Deep Cut,Cocktail sauce,Seafood sauce|Prawn cocktail sauce,,,cocktail sauce|seafood sauce|prawn cocktail sauce
+Rare,Nutella,Chocolate spread|Hazelnut spread|Nutella on the toast,On the pancakes,,nutella|chocolate spread|hazelnut spread|nutella on the toast|nutella on toast
+Rare,Cinnamon,Cinnamon powder|Cinnamon sugar|Cinnamon on top|Nutmeg|Chocolate powder,On the coffee,,cinnamon|cinnamon powder|cinnamon sugar|cinnamon on top|nutmeg|chocolate powder|cocoa powder
+Rare,Brown sugar,Raw sugar|Sugar cubes|Demerara|Gula melaka|Palm sugar|Rock sugar|Sugar syrup,Not the white stuff,,brown sugar|raw sugar|sugar cubes|demerara|gula melaka|palm sugar|rock sugar|sugar syrup|sugar cube|gula
+Rare,Black pepper,Fresh cracked pepper|Pepper grinder|Pepper mill|Crushed black pepper|Ground pepper,Fresh from the grinder,,black pepper|fresh cracked pepper|pepper grinder|pepper mill|crushed black pepper|ground pepper|cracked pepper
+Rare,Fruit platter,Cut fruit|Fruit plate|Watermelon|Sliced fruit|Fruit after the meal|Orange slices,"Dessert, but healthy",,fruit platter|cut fruit|fruit plate|sliced fruit|fruit after the meal|fruit after meal|orange slices|fruit after
+Rare,Cheese platter,Cheese board|Charcuterie|Cold cuts|Cheese and crackers|Grazing board,At a place that doesn't have one,,cheese platter|cheese board|charcuterie|cold cuts|cheese and crackers|grazing board|cold cut|grazing|cheese and cracker
+Rare,Extra tomatoes,Tomato slices|More tomato|Extra tomato,On the side,,extra tomatoes|tomato slices|more tomato|extra tomato|tomato slice
+Schooler,No beef,Beef-free|Beef free|Without beef|No beef at all,A common request,,no beef|beef free|without beef|no beef at all
+Rare,Soy allergy,No soy|Soy-free|Soya allergy|Allergic to soy|Soy free,Hidden in everything,,soy allergy|no soy|soy free|soya allergy|allergic to soy
+Deep Cut,Sesame allergy,No sesame|Sesame-free|Allergic to sesame|Sesame free,Hidden in the sauce,,sesame allergy|no sesame|sesame free|allergic to sesame
+Rare,Wheat-free,Wheat allergy|No wheat|Wheat free|Wheat intolerance,,,wheat free|wheat allergy|no wheat|wheat intolerance|wheat
+Schooler,Allergen list,Allergen menu|Allergy chart|Allergen information|Allergy menu|Allergen chart|Allergens,Before they order,,allergen list|allergen menu|allergy chart|allergen information|allergy menu|allergen chart|allergens|allergen
+Rare,Diabetic option,Sugar-free dessert|Diabetic friendly|Diabetes friendly|Low sugar|Low GI option|No sugar added,For blood sugar reasons,,diabetic option|sugar free dessert|diabetic friendly|diabetes friendly|low sugar|low gi option|no sugar added|diabetic|diabetes|low gi
+Deep Cut,Low-fat option,Low fat|Healthy option|Lighter option|Healthier choice|Diet option|Low calorie option|Light menu,Something healthier,,low fat option|low fat|healthy option|lighter option|healthier choice|diet option|low calorie option|light menu|healthy|healthier|light option|low calorie
+Schooler,Grilled instead of fried,Not fried|Baked not fried|Grilled version|Healthier cooking|Grill it|Bake it|Air-fried,Please don't deep fry it,,grilled instead of fried|not fried|baked not fried|grilled version|healthier cooking|grill it|bake it|air fried|grilled|baked|instead of fried
+Rare,Fried instead of grilled,Deep fried|Fried version|Batter it|Fry it|Make it crispy fried,Make it fried,,fried instead of grilled|deep fried|fried version|batter it|fry it|make it crispy fried|instead of grilled
+Rare,Pasta swap,Spaghetti instead|Different pasta shape|Penne instead|Change the pasta|Different pasta|Fusilli instead|Linguine instead,Different pasta shape,,pasta swap|spaghetti instead|different pasta shape|penne instead|change the pasta|change pasta|different pasta|fusilli instead|linguine instead|spaghetti|penne|fusilli|linguine
+Deep Cut,Softer pasta,Overcooked pasta|Well-cooked noodles|Cook it longer|Soft pasta|Cooked longer|Soggy noodles,Not al dente,,softer pasta|overcooked pasta|well cooked noodles|cook it longer|soft pasta|cooked longer|soggy noodles|overcook|cook longer|not al dente|well cooked noodle
+Rare,Piping hot food,Hotter food|Steaming hot|Scalding hot|Food piping hot|Hot hot|Make it hotter,Hot as lava,,piping hot food|hotter food|steaming hot|scalding hot|food piping hot|hot hot|make it hotter|piping hot|scalding|food hotter
+Rare,Dessert first,Dessert before dinner|Dessert before the main|Sweet first|Dessert before mains,Out of order,,dessert first|dessert before dinner|dessert before the main|dessert before main|sweet first|dessert before mains|dessert before
+Rare,Everything at once,Food all together|Starter and main together|Serve all at the same time|All dishes together|Serve everything together|Mains and starters at the same time,No courses,,everything at once|food all together|starter and main together|serve all at the same time|serve all at same time|all dishes together|serve everything together|mains and starters at the same time|mains and starters at same time|at once|all together|same time|everything together|together
+Rare,Slower service,Food served slowly|Spread out the dishes|Serve one by one|Take your time|Slow down the dishes|Serve slower,They're not in a rush,,slower service|food served slowly|spread out the dishes|spread out dishes|serve one by one|take your time|slow down the dishes|slow down dishes|serve slower|slowly|slower|one by one|slow down|no rush|take our time
+Rare,Half-half order,Half and half|Half half|Half pizza half pasta|Two flavours in one|Mix and match|Half n half|Two flavors in one,Two things in one dish,,half half order|half and half|half half|half pizza half pasta|two flavours in one|mix and match|half n half|two flavors in one|two flavour|two flavor|mix two
+Schooler,Plastic bowl for the baby,Baby bowl|Plastic plate|Unbreakable plate|Plastic cup|Melamine plate|Plastic plate for kids,So it won't smash,,plastic bowl for the baby|plastic bowl for baby|baby bowl|plastic plate|unbreakable plate|plastic cup|melamine plate|plastic plate for kids|plastic bowl|melamine|unbreakable
+Schooler,Toys for the kids,Toys|Puzzles|Games|iPad for the kid|Something to keep the kids busy|Activity book|Colouring book,Anything to keep them quiet,,toys for the kids|toys for kids|toys|puzzles|games|ipad for the kid|ipad for kid|something to keep the kids busy|something to keep kids busy|activity book|colouring book|toy|puzzle|keep busy|keep the kids|keep kids|tablet|games for
+Rare,Lollipop,Stickers|Sweets for the kids|Candy|Free sweets|Free toy|Balloon animal|Goodie bag|Gift for the child,A treat for the kids,,lollipop|stickers|sweets for the kids|sweets for kids|candy|free sweets|free toy|balloon animal|goodie bag|gift for the child|gift for child|sticker|candies|sweets for
+Rare,A place for the pram,Stroller parking|Space for the stroller|Where to park the pram|Baby stroller|Pram|Stroller|Buggy,Beside the table,,a place for the pram|place for pram|stroller parking|space for the stroller|space for stroller|where to park the pram|where to park pram|baby stroller|pram|stroller|buggy|baby carriage
+Rare,Baby changing room,Nappy changing station|Change a diaper|Diaper changing|Place to change nappy|Nursing room|Breastfeeding room|Baby room,For a quick change,,baby changing room|nappy changing station|change a diaper|change diaper|diaper changing|place to change nappy|nursing room|breastfeeding room|baby room|nappy|diaper|changing room|changing station|breastfeed
+Rare,Space for a wheelchair,Wheelchair-friendly table|Wheelchair access|Ramp|Wheelchair space|Wheelchair accessible table|Step-free access,Accessible seating,,space for a wheelchair|space for wheelchair|wheelchair friendly table|wheelchair access|ramp|wheelchair space|wheelchair accessible table|step free access|wheelchair|accessible|step free
+Schooler,Laptop charger,Plug for their laptop|Laptop plug|Extension cord|Power strip|Multi-plug|Travel adaptor|Adapter|Socket for their laptop,The laptop is dying,,laptop charger|plug for their laptop|laptop plug|extension cord|power strip|multi plug|travel adaptor|adapter|socket for their laptop|plug for laptop|extension|adaptor
+Schooler,USB-C cable,Lightning cable|iPhone cable|Android charger|Type-C cable|Charging cable|iPhone charger|Micro USB,The right cable,,usb c cable|lightning cable|iphone cable|android charger|type c cable|charging cable|iphone charger|micro usb|usb c|usb|lightning|type c|cable
+Schooler,Faster Wi-Fi,Better Wi-Fi|Stronger signal|Wi-Fi that works|Wi-Fi not working|Better reception|Mobile data,The Wi-Fi isn't working,,faster wi fi|better wi fi|stronger signal|wi fi that works|wi fi not working|better reception|mobile data|faster wifi|better wifi|wifi not working|signal|reception
+Schooler,Parking validation,Parking coupon|Stamp the parking ticket|Validate the parking|Free parking|Carpark coupon|Parking ticket stamp,Free carpark,,parking validation|parking coupon|stamp the parking ticket|stamp parking ticket|validate the parking|validate parking|free parking|carpark coupon|parking ticket stamp|validate|carpark
+Rare,Birthday card,Greeting card|Happy Birthday card|Signed card|Card signed by the staff|Anniversary card,Signed by the team,,birthday card|greeting card|happy birthday card|signed card|card signed by the staff|card signed by staff|anniversary card|card signed
+Rare,Party hats,Party hat|Birthday hat|Tiara|Crown|Birthday crown|Sash,For the birthday girl,,party hats|party hat|birthday hat|tiara|crown|birthday crown|sash
+Deep Cut,Party poppers,Confetti|Streamers|Party popper|Noise makers,Confetti everywhere,,party poppers|confetti|streamers|party popper|noise makers|streamer|noisemaker|noise maker
+Schooler,Dimmed lights,Dim the lights|Lights off for the cake|Turn the lights down|Candlelight|Romantic lighting|Lights too bright,Mood lighting,,dimmed lights|dim the lights|dim lights|lights off for the cake|lights off for cake|turn the lights down|turn lights down|candlelight|romantic lighting|lights too bright|dimmed|lights off|turn off lights|lights down|romantic|too bright
+Schooler,Storing their cake in the fridge,Fridge space|Keep the cake in the fridge|Cake in the chiller|Store the cake|Hide the cake in the kitchen|Keep the cake hidden,Until the surprise,,storing their cake in the fridge|storing their cake in fridge|fridge space|keep the cake in the fridge|keep cake in fridge|cake in the chiller|cake in chiller|store the cake|store cake|hide the cake in the kitchen|hide cake in kitchen|keep the cake hidden|keep cake hidden|cake fridge|fridge|chiller|keep the cake|keep cake|hide the cake|hide cake
+Schooler,Cake knife and plates,Cake plates|Cake forks|Knife for the cake|Cake slicer|Candle lighter|Matches|Lighter for the candles,For their own cake,,cake knife and plates|cake plates|cake forks|knife for the cake|knife for cake|cake slicer|candle lighter|matches|lighter for the candles|lighter for candles|cake knife|cake plate|cake fork|cake server|lighter for candle
+Deep Cut,A vase for flowers,Vase|Water for the flowers|Place for their bouquet|Bouquet|Flowers,For the bouquet,,a vase for flowers|vase for flowers|vase|water for the flowers|water for flowers|place for their bouquet|bouquet|flowers|flower|roses
+Schooler,Corkage waived,BYO wine|Bring their own wine|Corkage|Open their own bottle|Wine glasses for their own bottle|Bring your own bottle,Their own bottle,,corkage waived|byo wine|bring their own wine|corkage|open their own bottle|wine glasses for their own bottle|bring your own bottle|byo|bring your own|bring own wine|own bottle|own wine
+Rare,Bottle opener,Corkscrew|Wine opener|Can opener,For a bottle they brought,,bottle opener|corkscrew|wine opener|can opener
+Rare,Ice bucket,Wine cooler|Ice bucket for wine|Bucket of ice|Ice for the bottle|Chiller,For the wine,,ice bucket|wine cooler|ice bucket for wine|bucket of ice|ice for the bottle|ice for bottle
+Schooler,Louder music,Turn the music up|Music louder|Turn it up|Volume up|Play livelier songs|More upbeat music|Play something livelier,Turn it up,,louder music|turn the music up|turn music up|music louder|turn it up|volume up|play livelier songs|more upbeat music|play something livelier|music up|louder|turn up|livelier|upbeat|more lively
+Rare,A seat near a power socket,Seat near the plug|Table near a socket|Plug point seat|Table with a power outlet|Power point seat,For the charger,,a seat near a power socket|seat near power socket|seat near the plug|seat near plug|table near a socket|table near socket|plug point seat|table with a power outlet|table with power outlet|power point seat|near socket|near plug|near outlet|power point|socket seat|plug point|table with socket
+Rare,A seat away from the toilet,Away from the toilet|Not near the bathroom|Table far from the toilet|Away from the restroom|Not near the toilet,Smell,,a seat away from the toilet|seat away from toilet|away from the toilet|away from toilet|not near the bathroom|not near bathroom|table far from the toilet|table far from toilet|away from the restroom|away from restroom|not near the toilet|not near toilet|near toilet|far from toilet|near washroom|near restroom|near bathroom|toilet smell
+Rare,A seat away from the kitchen,Table far from the kitchen|Not near the kitchen door|Away from the noise|Away from the kitchen smell|Not near the kitchen,Heat and noise,,a seat away from the kitchen|seat away from kitchen|table far from the kitchen|table far from kitchen|not near the kitchen door|not near kitchen door|away from the noise|away from noise|away from the kitchen smell|away from kitchen smell|not near the kitchen|not near kitchen|near kitchen|away from kitchen|far from kitchen|kitchen door|kitchen noise|noise
+Rare,A sofa seat,Couch|Comfy seat|Comfortable seat|Armchair|Soft seat|Cushioned seat,Not a hard chair,,a sofa seat|sofa seat|couch|comfy seat|comfortable seat|armchair|soft seat|cushioned seat|sofa|comfy|comfortable
+Rare,A seat at the bar,Bar seat|Counter seat|Counter seating|Bar stool|Sit at the kitchen counter|Seat at the counter,At the bar instead,,a seat at the bar|seat at bar|bar seat|counter seat|counter seating|bar stool|sit at the kitchen counter|sit at kitchen counter|seat at the counter|seat at counter|the bar|bar|at the counter|at counter|kitchen counter
+Rare,A corner table,Corner seat|Corner booth|Seat by the wall|Back table|Table in the corner,A bit more privacy,,a corner table|corner table|corner seat|corner booth|seat by the wall|seat by wall|back table|table in the corner|table in corner|corner|by the wall|by wall
+Schooler,A private room,VIP room|Private dining room|Separate room|Function room|Closed room|Private area,For a quiet meeting,,a private room|private room|vip room|private dining room|separate room|function room|closed room|private area|private dining|vip
+Rare,McDonald's,McD|Big Mac|McSpicy|Maccas|McNuggets|Mcdonalds fries,At a place that is not McDonald's,,mcdonalds|mcd|big mac|mcspicy|maccas|mcnuggets|mcdonalds fries|mcdonald|mcnugget
+Rare,KFC,Kentucky|Zinger|Fried chicken|Kentucky Fried Chicken|Colonel's chicken,Not on this menu,,kfc|kentucky|zinger|fried chicken|kentucky fried chicken|colonels chicken
+Rare,Laksa,Katong laksa|Curry laksa|Asam laksa|Laksa noodles,At a place that doesn't serve it,,laksa|katong laksa|curry laksa|asam laksa|laksa noodles
+Rare,Nasi lemak,Coconut rice|Coconut rice with sambal,Without it on the menu,,nasi lemak|coconut rice|coconut rice with sambal
+Rare,Char kway teow,CKT|Fried kway teow|Fried flat noodles|Char kuey teow,At a place without wok hei,,char kway teow|ckt|fried kway teow|fried flat noodles|char kuey teow
+Rare,Bak kut teh,BKT|Pork rib soup|Peppery pork rib soup,At a place that serves no pork soup,,bak kut teh|bkt|pork rib soup|peppery pork rib soup
+Rare,Hokkien mee,Fried Hokkien prawn mee|Hokkien prawn mee|Prawn mee,At a place without it,,hokkien mee|fried hokkien prawn mee|hokkien prawn mee|prawn mee|hokkien prawn
+Rare,Chilli crab,Black pepper crab|Crab|Salted egg crab|Crab bee hoon|Sri Lankan crab,At a place that serves no crab,,chilli crab|black pepper crab|salted egg crab|crab bee hoon|sri lankan crab|chili crab
+Rare,Mee goreng,Mee goreng mamak|Fried yellow noodles|Maggi goreng,At a place without it,,mee goreng|mee goreng mamak|fried yellow noodles|maggi goreng|mamak
+Rare,Fried carrot cake,Carrot cake|Chai tow kway|Black carrot cake|White carrot cake,Fried radish cake,,fried carrot cake|carrot cake|chai tow kway|black carrot cake|white carrot cake|radish cake
+Rare,Wanton mee,Wonton noodles|Wonton mee|Dumpling noodles|Char siew noodles,At a place without it,,wanton mee|wonton noodles|wonton mee|dumpling noodles|char siew noodles|wanton|wonton|char siew
+Rare,Bak chor mee,Minced pork noodles|Minced meat noodles|Fishball noodles|Fish ball noodles|Teochew noodles,At a place that doesn't do noodles,,bak chor mee|minced pork noodles|minced meat noodles|fishball noodles|fish ball noodles|teochew noodles|minced pork|fishball|fish ball|teochew noodle
+Rare,Steamboat,Hotpot|Hot pot|Mala hotpot|Mala xiang guo|Mala|Mala soup,At a place without the pot,,steamboat|hotpot|hot pot|mala hotpot|mala xiang guo|mala|mala soup
+Rare,Ramen,Tonkotsu ramen|Udon|Soba|Japanese noodles,At a place that doesn't do it,,ramen|tonkotsu ramen|udon|soba|japanese noodles|tonkotsu
+Rare,Dim sum,Har gow|Siew mai|Xiao long bao|Dumplings|Char siu bao|Bao|Steamed buns,At a place that doesn't do it,,dim sum|har gow|siew mai|xiao long bao|dumplings|char siu bao|bao|steamed buns|dumpling|steamed bun
+Rare,Pho,Vietnamese noodle soup|Banh mi|Spring rolls|Rice paper rolls,At a place without it,,pho|vietnamese noodle soup|banh mi|spring rolls|rice paper rolls|spring roll|rice paper
+Rare,Tom yum,Pad thai|Green curry|Thai basil chicken|Mango sticky rice|Tom yum soup,At a place without Thai,,tom yum|pad thai|green curry|thai basil chicken|mango sticky rice|tom yum soup|thai basil|mango sticky
+Rare,Biryani,Butter chicken|Tandoori chicken|Thosai|Dosa|Idli|Chapati|Briyani,At a place without Indian food,,biryani|butter chicken|tandoori chicken|thosai|dosa|idli|chapati|briyani|tandoori
+Rare,Kimchi,Bibimbap|Korean fried chicken|Tteokbokki|Korean BBQ|Kimchi jjigae|Bulgogi,At a place without Korean,,kimchi|bibimbap|korean fried chicken|tteokbokki|korean bbq|kimchi jjigae|bulgogi
+Rare,Curry puff,Sardine puff|Epok epok|Karipap|Curry puffs,From the bakery,,curry puff|sardine puff|epok epok|karipap|curry puffs|epok
+Rare,Fish and chips,Steak|Nachos|Tacos|Spaghetti|Pasta|Western food,At a hawker stall,,fish and chips|steak|nachos|tacos|pasta|western food
+Rare,Ice kachang,ABC|Ais kacang|Shaved ice|Ice kacang|Ice jelly,Shaved ice dessert,,ice kachang|abc|ais kacang|shaved ice|ice kacang|ice jelly
+Rare,Chendol,Cendol|Cendol dessert|Gula melaka chendol,Coconut and pandan jelly,,chendol|cendol|cendol dessert|gula melaka chendol
+Rare,Beancurd,Tau huay|Douhua|Soya beancurd|Tau huey|Taho|Soybean pudding,Silky and warm,,beancurd|tau huay|douhua|soya beancurd|tau huey|taho|soybean pudding
+Rare,Mango sago,Mango pomelo sago|Sago dessert|Mango dessert|Bubur cha cha|Tau suan|Red bean soup,A sweet bowl,,mango sago|mango pomelo sago|sago dessert|mango dessert|bubur cha cha|tau suan|red bean soup|mango pomelo|sago
+Rare,Kueh,Kuih|Nonya kueh|Ang ku kueh|Ondeh ondeh|Kueh lapis|Kueh salat,Bite-sized cakes,,kueh|kuih|nonya kueh|ang ku kueh|ondeh ondeh|kueh lapis|kueh salat|ondeh
+Deep Cut,Lunch set at dinner,Lunch menu in the evening|Lunch special|Set lunch|Lunch price|Business lunch|Lunch menu,The cheaper menu,,lunch set at dinner|lunch menu in the evening|lunch menu in evening|lunch special|set lunch|lunch price|business lunch|lunch menu|lunch set
+Rare,Set meal upgrade,Make it a set|Make it a combo|Upgrade to a set|Swap the drink in the set|Different side for the set|Add a drink to make it a set|Combo|Set meal,Mix and match,,set meal upgrade|make it a set|make it set|make it a combo|make it combo|upgrade to a set|upgrade to set|swap the drink in the set|swap drink in set|different side for the set|different side for set|add a drink to make it a set|add drink to make it set|combo|set meal|swap drink|swap the drink|different drink in set
+Rare,All-you-can-eat,Buffet|Free flow|Unlimited refills|Unlimited|Free-flow drinks|Bottomless|AYCE,At a place with no buffet,,all you can eat|buffet|free flow|unlimited refills|unlimited|free flow drinks|bottomless|ayce|unlimited refill
+Rare,Free peanuts,Free snacks|Free appetiser|Complimentary starter|Free tidbits|Free popcorn|Welcome snack|Kacang puteh|Boiled peanuts|Complimentary peanuts,Free table snacks,,free peanuts|free snacks|free appetiser|complimentary starter|free tidbits|free popcorn|welcome snack|kacang puteh|boiled peanuts|complimentary peanuts|free peanut|complimentary peanut|boiled peanut|kacang|free snack|free appetizer|free starter|complimentary|free tidbit|peanut|nuts
+Rare,Senior citizen discount,Seniors discount|Pioneer Generation discount|Old folks discount|Merdeka Generation discount|Elderly discount,For their grandparents,,senior citizen discount|seniors discount|pioneer generation discount|old folks discount|merdeka generation discount|elderly discount|senior|pioneer generation|merdeka generation
+Rare,Student discount,Student price|Student card discount|Student deal,,,student discount|student price|student card discount|student deal|student
+Rare,Using a voucher,Coupon|Redeem voucher|Promo code|Gift card|Gift voucher|Chope voucher|GrabFood voucher,From an app,,using a voucher|using voucher|coupon|redeem voucher|promo code|gift card|gift voucher|chope voucher|grabfood voucher|voucher|redeem
+Rare,1-for-1 deal,One for one|Buy one get one free|BOGO|1 for 1|2-for-1|Burpple Beyond|Entertainer deal,Two for the price of one,,1 for 1 deal|one for one|buy one get one free|bogo|1 for 1|2 for 1|burpple beyond|entertainer deal|buy one get one|two for one|burpple|entertainer
+Rare,Bank card discount,Credit card promotion|Card promo|UOB card discount|DBS card promo|OCBC card promo|Credit card privilege,Their card has a deal,,bank card discount|credit card promotion|card promo|uob card discount|dbs card promo|ocbc card promo|credit card privilege|card discount|card promotion|credit card promo|bank promo|dbs|uob|ocbc
+Schooler,Birthday freebie,Free birthday dessert|Birthday discount|Free birthday cake|Birthday treat,The birthday perk,,birthday freebie|free birthday dessert|birthday discount|free birthday cake|birthday treat|free birthday
+Deep Cut,Loyalty stamp,Stamp card|Member discount|Membership points|Use points|Loyalty card,Their loyalty card,,loyalty stamp|stamp card|member discount|membership points|use points|loyalty card|stamp|member|loyalty|points|membership
+Schooler,Drinks menu,Drink menu|Wine list|Drinks list|Beverage menu|Bar menu,Not the food menu,,drinks menu|drink menu|wine list|drinks list|beverage menu|bar menu
+Schooler,Dessert menu,Desserts menu|Sweet menu|Dessert list,After the main,,dessert menu|desserts menu|sweet menu|dessert list
+Schooler,Clean cutlery,Replacement cutlery|New spoon|New fork|Fresh cutlery|Clean fork|Clean spoon|Clean plate|Clean glass|Clean cup,The fork is dirty,,clean cutlery|replacement cutlery|new spoon|new fork|fresh cutlery|clean fork|clean spoon|clean plate|clean glass|clean cup|new cutlery|replacement|dropped fork|dropped spoon
+Rare,Another glass,Extra glass|Empty glass|Spare glass|Water glass|Wine glass|Beer glass|Another cup|Extra cup|Mug|Glass|Cup,For a drink they brought,,another glass|extra glass|empty glass|spare glass|water glass|wine glass|beer glass|another cup|extra cup|mug|spare cup|empty cup
+Rare,Hand sanitiser,Hand sanitizer|Hand soap|Soap|Sanitiser,Before eating,,hand sanitiser|hand sanitizer|hand soap|soap|sanitiser|sanitizer
+Schooler,Pineapple on pizza,Pineapple,,,pineapple
+Rare,Ice in red wine,Ice in wine,,,ice in wine|ice in red wine|wine with ice|ice wine
+Rare,Steak cooked blue,Blue steak|Blue|Extra rare,Barely seared,,blue|extra rare|blue rare
+Rare,Extra crispy,Crispier|Burnt|Charred,,,extra crispy|crispier|crispy|burnt|charred
+Deep Cut,Crusts cut off,No crust|Crustless,,,crust|no crust|crustless
+Rare,À la mode,A la mode|Ice cream on top,Ice cream on their dessert,,a la mode|ala mode|ice cream on top
+Deep Cut,Steamed with no oil,No oil|Oil-free|Steamed,,,steam|steamed|no oil|oil free|less oil
+Rare,Keto option,Keto|Low carb|No carbs|Paleo,,,keto|low carb|no carb|carb|paleo
+Schooler,Halal option,Halal,,,halal
+Rare,Kosher option,Kosher,,,kosher
+Rare,No onion or garlic,Jain food|No onion|No garlic,,,jain|no garlic|without garlic|no onion|without onion
+Rare,Nut-free version,Nut free|No nuts|Peanut allergy,,,nut free|allergy|allergic|no nut|without nut|no peanut|without peanut|nut allergy|peanut allergy
+Rare,No shellfish,Shellfish allergy|No prawns|No shrimp,,,shellfish|no lobster|no shellfish|no prawn|no shrimp|no crab|without prawn|without shrimp|without crab|prawn allergy|shrimp allergy|crab allergy
+Rare,Water bowl for their dog,Dog bowl|Dog water|Food for the dog,,,dog|puppy|pet|dog bowl
+Deep Cut,Bones for their dog,Leftover bones,,,bones for|dog bone|leftover bone|bone for the dog
+Rare,A photo of their table,Photo|Take our picture|Group photo,,,photo|picture|camera
+Rare,A ring hidden in the dessert,Engagement ring|Proposal|Marriage proposal,For a proposal,,ring|propos|engagement|marry|marriage
+Rare,To buy a bottle of the sauce,Buy the sauce|Bottle of sauce,,,buy the sauce|bottle of sauce|bottle the sauce|sell the sauce|jar of sauce
+Deep Cut,Sauce from a different dish,Another dish's sauce,,,another dish|other dish|different dish
+Deep Cut,Food from another restaurant,Food from next door|Order from outside,,,another restaurant|other restaurant|next door|different restaurant|outside food
+Rare,Cutting a cake they brought,Cake cutting|Their own cake|Outside cake,Restaurants often charge a cakeage fee,,cake cutting|cut cake|cut their cake|own cake|outside cake|cakeage
+Rare,Chef's choice,Surprise me|Omakase|Whatever's good,,,surprise|chef choice|chefs choice|omakase|whatever s good
+Schooler,To speak to the chef,Chef|Compliments to the chef|The cook,,,chef|cook
+Rare,The recipe,Recipe,,,recipe
+Schooler,A plastic bag,Bag|Carrier bag,,,plastic bag|bag|carrier
+Rare,An ashtray,Ashtray|Lighter|Smoking area,,,ashtray|lighter|smok
+Rare,To borrow an umbrella,Umbrella,,,umbrella|brolly
+Rare,To borrow a pen,Pen,Usually to sign something or play a game,,pen
+Rare,Reading glasses,Glasses|Magnifying glass,To read the menu,,glasses|reading glass|magnif|bigger font|large print
+Rare,To call them a taxi,Taxi|Grab|Cab|Uber,,,taxi|grab|cab|uber
+Schooler,Toothpick,Toothpicks,,,toothpick
+Rare,Crayons for the kids,Crayons|Colouring sheet|Coloring,,,crayon|colouring|coloring|drawing
+Deep Cut,Bread to feed the birds,Bread for the ducks|Feed the pigeons,,,feed the bird|feed the duck|feed the pigeon|for the birds|for the ducks
+Rare,Brown rice,Cauliflower rice,Instead of white,,brown rice|cauliflower rice
+Deep Cut,Baked potato,Jacket potato,,,baked potato|jacket potato
+Deep Cut,French toast,,,,french toast
+Deep Cut,Porridge,Congee|Oatmeal,,,porridge|congee|oatmeal|oats
+Rare,Cheese sauce,Nacho cheese,,,cheese sauce|nacho cheese
+Rare,Chicken rice,Hainanese chicken rice,At a place that doesn't sell it,,chicken rice
+Deep Cut,Instant noodles,Maggi|Maggi mee|Cup noodles,,,maggi|instant noodle|cup noodle|maggie
+Deep Cut,Sushi,,At a place that doesn't do sushi,,sushi
+Deep Cut,Barley water,Barley,,,barley
+Deep Cut,Sugarcane juice,Sugarcane,,,sugarcane|sugar cane
+Rare,Raw egg,Raw egg on top,,,raw egg
+Deep Cut,Boneless fish,No bones|Deboned|Fish fillet,,,boneless|deboned|no bones|fish fillet
+Rare,Skin off,Skinless|No skin,,,skinless|no skin|skin off|remove the skin
+Rare,Cut into small pieces,Cut it up|Smaller pieces,For a kid or a grandparent,,cut up|cut it|small pieces|smaller pieces|bite size
+Rare,Reheating their food,Heat it up|Warm it up|Reheat,,,reheat|heat it up|warm it up|food is cold|too cold
+Deep Cut,Microwaving their own food,Microwave,,,microwave
+Deep Cut,Warming a baby bottle,Baby bottle|Heat the bottle|Formula,,,baby bottle|heat the bottle|warm the bottle|formula|milk bottle
+Deep Cut,Blending baby food,Baby food|Puree,,,baby food|puree|blend
+Deep Cut,A sippy cup,Cup with a lid|Kids cup,,,sippy|lid|kids cup
+Deep Cut,Sprinkles,,,,sprinkle
+Rare,A hot towel,Hot towel|Oshibori,,,hot towel|oshibori
+Rare,A bib,Lobster bib|Bib,,,bib
+Deep Cut,A finger bowl,Finger bowl,,,finger bowl
+Deep Cut,Crab crackers,Nutcracker|Shell cracker,,,crab cracker|nutcracker|shell cracker|cracker
+Rare,Spring onion,Scallion|Fried shallots,,,spring onion|scallion|shallot
+Schooler,No MSG,MSG|Less MSG,,,msg
+Deep Cut,An ice pack,Ice pack,,,ice pack
+Rare,A plaster,Band-Aid|First aid kit,,,plaster|band aid|bandaid|first aid
+Deep Cut,Panadol,Painkiller|Paracetamol|Medicine,,,panadol|painkiller|paracetamol|medicine|ibuprofen
+Deep Cut,A hair tie,Rubber band|Hair band,,,hair tie|rubber band|hair band
+Rare,A blanket,Jacket|Shawl,Because the aircon is too cold,,blanket|jacket|shawl
+Deep Cut,To borrow the restaurant phone,Use your phone|Call someone,,,use your phone|borrow your phone|borrow the phone|call someone|restaurant phone
+Rare,Change for parking,Coins|Small change|Break a note,,,coin|small change|change for|break a note|break a fifty
+Rare,Paying by card at a cash-only place,Card|PayNow|Credit card,,,card|paynow|credit|contactless|nets|apple pay
+Rare,To stay after closing,Stay late|Open late|Keep the kitchen open,,,closing|stay late|open late|after close|kitchen open|cook after closing|stay open
+Deep Cut,A kitchen tour,See the kitchen|Kitchen,,,kitchen
+Rare,A message on the dessert plate,Happy Anniversary on the plate|Writing on the plate,,,writing|message on|on the plate|anniversary|chocolate writing
+Rare,Balloons and decorations,Balloons|Decorations,,,balloon|decoration|decorate
+Schooler,A song request,Play my song|Change the playlist,,,song request|request a song|play my song|play a song|playlist|spotify
+Rare,Football on the TV,TV|Turn on the match|Television,,,tv|television|football|soccer|the match|the game on
+Rare,Make it how their mum makes it,Like my mum makes it|Grandma's recipe,,,mum|mom|mother|grandma|grandmother
+Deep Cut,A dish from a TikTok video,TikTok trend|Viral dish,,,tiktok|viral|instagram|trend
+Rare,The staff meal,Family meal|What the staff eat,,,staff meal|family meal|staff eat|staff food
+Schooler,The waiter's number,Your number|Your Instagram|A date,,,your number|waiter s number|phone number|your instagram|ask you out|date
+Deep Cut,A menu in another language,English menu|Chinese menu|Translation,,,another language|english menu|chinese menu|translat|mandarin|malay menu
+Rare,A menu with pictures,Picture menu|Photo menu,,,picture menu|photo menu|menu with picture|menu with photo
+Rare,Calorie count,Calories|Nutrition info|Macros,,,calorie|nutrition|macros|protein
+Rare,Sirap bandung,Rose syrup milk|Pink milk drink|Bandung,Pink Malay drink,,sirap bandung|rose syrup milk|pink milk drink|sirap|bandung
+Schooler,Air kosong,Plain water kosong,Malay for plain water,,air kosong|plain water kosong
+Deep Cut,Sour plum drink,Asam boi|Asam boi drink|Sour plum juice|Salted plum drink,,,sour plum drink|asam boi|asam boi drink|sour plum juice|salted plum drink|sour plum|salted plum
+Rare,Room temperature water,Water at room temperature|Normal water|Not-cold water|Water not cold|Water without ice cubes,For stomach reasons,,room temperature water|water at room temperature|normal water|not cold water|water not cold|room temperature|not cold|water without ice|water no ice
+Rare,Cold brew,Nitro coffee|Cold drip|Iced americano,Specialty coffee,,cold brew|nitro coffee|cold drip|iced americano|nitro
+Deep Cut,Kombucha,Protein shake|Detox juice|Green juice|Celery juice|Wheatgrass,Wellness drinks,,kombucha|protein shake|detox juice|green juice|celery juice|wheatgrass|detox
+Rare,Beer in a frozen mug,Frosted mug|Frozen glass|Ice cold beer|Beer in a frosted glass,Extra cold,,beer in a frozen mug|beer in frozen mug|frosted mug|frozen glass|ice cold beer|beer in a frosted glass|beer in frosted glass|frozen mug|frosted
+Rare,Sake or soju,Soju|Sake|Baijiu|Maotai|Makgeolli|Rice wine,At a place without Asian spirits,,sake or soju|soju|sake|baijiu|maotai|makgeolli|rice wine
+Deep Cut,Cincau,Grass jelly drink|Grass jelly|Chin chow|Cincau drink,,,cincau|grass jelly drink|grass jelly|chin chow|cincau drink
+Rare,Condensed milk,Evaporated milk|Susu|Carnation milk|Extra condensed milk,For the kopi or the toast,,condensed milk|evaporated milk|susu|carnation milk|extra condensed milk|carnation
+Deep Cut,Paper straw,Metal straw|Reusable straw|Bamboo straw|Straw that isn't plastic|No plastic straw|Plastic-free straw,Eco-friendly request,,paper straw|metal straw|reusable straw|bamboo straw|straw that isnt plastic|no plastic straw|plastic free straw|plastic free
+Deep Cut,Drink in a can,Canned drink|Unopened can|Sealed bottle|Bottle not a can|Can instead of a glass|Drink in a bottle,They want to open it themselves,,drink in a can|drink in can|canned drink|unopened can|sealed bottle|bottle not a can|bottle not can|can instead of a glass|can instead of glass|drink in a bottle|drink in bottle|in a can|in can|canned|unopened|sealed|in a bottle|in bottle|bottle not
+Rare,Hot water to rinse the cutlery,Boiled water for cutlery|Rinse the cutlery|Rinse the utensils|Wash cutlery in hot water|Hot water to wash the spoon|Cutlery in hot water,A real habit at some tables,,hot water to rinse the cutlery|hot water to rinse cutlery|boiled water for cutlery|rinse the cutlery|rinse cutlery|rinse the utensils|rinse utensils|wash cutlery in hot water|hot water to wash the spoon|hot water to wash spoon|cutlery in hot water|rinse utensil|wash cutlery|wash utensil|hot water cutlery|hot water spoon
+Deep Cut,Warm water for their pills,Water for pills|Warm water for medicine|Water to take medicine|Water for their tablets,To take their medicine,,warm water for their pills|water for pills|warm water for medicine|water to take medicine|water for their tablets|pills|pill|tablets|take medicine|warm water medicine
+Deep Cut,Soup on the side,Separate soup|Soup separately|Soup in a separate bowl|Soup packed separately,Keep it from going soggy,,soup on the side|soup on side|separate soup|soup separately|soup in a separate bowl|soup in separate bowl|soup packed separately|soup separate
+Rare,Century egg,Pidan|Preserved egg|Thousand-year egg|Pi dan|Black egg,Add to the porridge,,century egg|pidan|preserved egg|thousand year egg|pi dan|black egg
+Rare,Salted egg,Salted egg yolk|Salted egg sauce|Salted egg yolk sauce|Salted egg fries,On everything,,salted egg|salted egg yolk|salted egg sauce|salted egg yolk sauce|salted egg fries
+Deep Cut,Ketupat,Lontong|Compressed rice|Rice cake for satay|Nasi impit,The rice that comes with satay,,ketupat|lontong|compressed rice|rice cake for satay|nasi impit
+Deep Cut,Cucumber and onion,Cucumber slices|Sliced cucumber|Extra cucumber|Onion slices|Raw onion|Sliced onions,The side with satay,,cucumber and onion|cucumber slices|sliced cucumber|extra cucumber|onion slices|raw onion|sliced onions|cucumber|sliced onion|onion slice|extra onion|more onion
+Deep Cut,Crispy fried onions,Fried onion|Bawang goreng|Crispy onions|Crispy fried onion,On top,,crispy fried onions|fried onion|bawang goreng|crispy onions|crispy fried onion|crispy onion
+Deep Cut,Maggi seasoning,Maggi sauce|Maggi liquid seasoning|Knorr seasoning|Seasoning sauce,A dash on the eggs,,maggi seasoning|maggi sauce|maggi liquid seasoning|knorr seasoning|seasoning sauce|knorr|seasoning
+Deep Cut,A specific brand of sauce,Heinz|Hellmann's|Kikkoman|Lee Kum Kee|Huy Fong|Brand name ketchup,Not the house brand,,a specific brand of sauce|specific brand of sauce|heinz|hellmanns|kikkoman|lee kum kee|huy fong|brand name ketchup|hellmann|brand
+Deep Cut,Chimichurri,Pesto|Pesto sauce|Chimichurri sauce|Romesco,Green sauce,,chimichurri|pesto|pesto sauce|chimichurri sauce|romesco
+Deep Cut,Hummus,Tzatziki|Baba ganoush|Dips and pita|Hummus and pita,Mediterranean dips,,hummus|tzatziki|baba ganoush|dips and pita|hummus and pita|pita
+Deep Cut,Truffle oil,Truffle mayo|Truffle fries|Truffle shavings|Truffle,Fancy,,truffle oil|truffle mayo|truffle fries|truffle shavings|truffle
+Deep Cut,Balsamic vinegar,Balsamic|Balsamic glaze,For the bread,,balsamic vinegar|balsamic|balsamic glaze
+Deep Cut,Marmite,Vegemite|Bovril|Yeast extract,Love it or hate it,,marmite|vegemite|bovril|yeast extract
+Rare,Pregnancy-safe version,Pregnancy safe|Safe for pregnant|No raw food|Cooked through|Fully cooked|No raw fish,For an expecting mum,,pregnancy safe version|pregnancy safe|safe for pregnant|no raw food|cooked through|fully cooked|no raw fish|pregnan|no raw
+Rare,Soft food for the elderly,Soft food|Easy to chew|Softer food|Soft diet|Minced food|Mashed food,For grandma or grandpa,,soft food for the elderly|soft food for elderly|soft food|easy to chew|softer food|soft diet|minced food|mashed food|chew|elderly|minced
+Rare,Al dente,Firmer pasta|Less cooked noodles|Chewy noodles|Harder noodles|Undercooked pasta|Firmer noodles,Firmer than they cook it,,al dente|firmer pasta|less cooked noodles|chewy noodles|harder noodles|undercooked pasta|firmer noodles|firmer|less cooked|chewy|undercooked
+Deep Cut,Training chopsticks,Kids chopsticks|Easy chopsticks|Chopstick helper|Chopstick holder|Learner chopsticks|Child chopsticks,For the little ones,,training chopsticks|kids chopsticks|easy chopsticks|chopstick helper|chopstick holder|learner chopsticks|child chopsticks|training chopstick|kids chopstick|child chopstick|learner chopstick
+Rare,Cartoons on the TV,Baby Shark|Bluey|Paw Patrol|Peppa Pig|Kids' show|Kids show|YouTube for kids,The kids are bored,,cartoons on the tv|cartoons on tv|baby shark|bluey|paw patrol|peppa pig|kids show|youtube for kids|cartoon|peppa
+Deep Cut,Cushion for the chair,Booster cushion|Pillow|Back support|Seat cushion|Footrest|Lumbar pillow,Comfort,,cushion for the chair|cushion for chair|booster cushion|pillow|back support|seat cushion|footrest|lumbar pillow|cushion
+Deep Cut,Connect to the speakers,Bluetooth speaker|Play from their phone|Aux cable|Cast to the TV|Screen mirroring|Projector|HDMI cable|Plug their laptop into the TV,For a presentation,,connect to the speakers|connect to speakers|bluetooth speaker|play from their phone|aux cable|cast to the tv|cast to tv|screen mirroring|projector|hdmi cable|plug their laptop into the tv|plug their laptop into tv|bluetooth|aux|connect speaker|cast|screen mirror|hdmi|connect phone|connect laptop
+Rare,A place to study,Study corner|Quiet place to work|Work from the cafe|Co-working space|Stay all day|Sit for hours with a laptop,Camping with a laptop,,a place to study|place to study|study corner|quiet place to work|work from the cafe|work from cafe|co working space|stay all day|sit for hours with a laptop|sit for hours with laptop|study|studying|work all day|work from|co working|cowork|stay for hours
+Deep Cut,Lost property,Lost and found|Lost item|Their lost phone|Left behind umbrella|Left something here yesterday|Forgot something|Lost wallet,Left last time,,lost property|lost and found|lost item|their lost phone|left behind umbrella|left something here yesterday|forgot something|lost wallet|lost phone|left behind|left something|forgot|lost
+Rare,To chope a seat,Chope|Chope a table|Chope seats|Tissue packet to reserve|Reserve a table with a tissue packet,Singapore's tissue-packet reservation,,to chope a seat|to chope seat|chope|chope a table|chope table|chope seats|tissue packet to reserve|reserve a table with a tissue packet|reserve table with tissue packet|choping|choped|tissue packet|tissue to reserve
+Rare,Brighter lighting,More light|Turn on the lights|Torch|Flashlight|Phone torch|Too dark to read|Brighter lights,They can't read the menu,,brighter lighting|more light|turn on the lights|turn on lights|torch|flashlight|phone torch|too dark to read|brighter lights|brighter|too dark
+Deep Cut,Gift wrapping,Wrap a present|Hold a gift|Hide their gift|Keep a present behind the counter|Present|Gift|Bring out the gift,For the surprise,,gift wrapping|wrap a present|wrap present|hold a gift|hold gift|hide their gift|keep a present behind the counter|keep present behind counter|present|gift|bring out the gift|bring out gift|gift wrap|wrap a|wrap|wrap the|surprise gift
+Deep Cut,A microphone,Mic|Mic for a speech|Karaoke|Speaker system|Make an announcement|Announcement,For a speech,,a microphone|microphone|mic|mic for a speech|mic for speech|karaoke|speaker system|make an announcement|make announcement|announcement|speech|announce
+Deep Cut,Shisha,Hookah|Cigar|Cigarettes|Vape|E-cigarette|Cigarette,Vapes are banned in Singapore,,shisha|hookah|cigar|cigarettes|vape|e cigarette|cigarette
+Deep Cut,Chewing gum,Gum|Mint gum|Bubble gum|Bubblegum,Sale is banned in Singapore,,chewing gum|gum|mint gum|bubble gum|bubblegum
+Rare,A seat near the aircon,Closer to the aircon|Under the aircon|Seat near the aircon vent|Cold air,Singapore heat,,a seat near the aircon|seat near aircon|closer to the aircon|closer to aircon|under the aircon|under aircon|seat near the aircon vent|seat near aircon vent|cold air|near aircon|closer aircon|aircon vent
+Rare,A seat away from the aircon vent,Away from the aircon|Not under the aircon|Away from the draught|No cold wind|Away from the cold air,Too cold,,a seat away from the aircon vent|seat away from aircon vent|away from the aircon|away from aircon|not under the aircon|not under aircon|away from the draught|away from draught|no cold wind|away from the cold air|away from cold air|vent|draught|draft|cold wind
+Deep Cut,Different TV channel,Change the channel|Remote control|Subtitles on the TV|TV remote|Turn the TV off|TV off|Turn off the TV|Different channel,The TV is on,,different tv channel|change the channel|change channel|remote control|subtitles on the tv|subtitles on tv|tv remote|turn the tv off|turn tv off|tv off|turn off the tv|turn off tv|different channel|remote|subtitle
+Deep Cut,Different music genre,Mandopop|K-pop|Jazz|Oldies|Taylor Swift|Classical music|Christmas music|Switch the genre|Different music,Not this playlist,,different music genre|mandopop|k pop|jazz|oldies|taylor swift|classical music|christmas music|switch the genre|switch genre|different music|genre|kpop|classical|hip hop|dj
+Deep Cut,Feng shui seating,Seat facing the door|Seat facing the entrance|Not facing the toilet|Auspicious table|Lucky seat|Feng shui table,For good luck,,feng shui seating|seat facing the door|seat facing door|seat facing the entrance|seat facing entrance|not facing the toilet|not facing toilet|auspicious table|lucky seat|feng shui table|feng shui|facing the door|facing door|facing entrance|auspicious
+Deep Cut,A lucky table number,Table number 8|Table 88|Not table 4|Avoid table 4|Unlucky table|Lucky table,Four sounds like death,,a lucky table number|lucky table number|table number 8|table 88|not table 4|avoid table 4|unlucky table|lucky table|lucky number|table 8|table 9|no table 4|number 8
+Deep Cut,A table with a view,Table with a view|Sea view|Skyline view|River view|Rooftop view|Balcony table|Sit on the balcony,The good view,,a table with a view|table with view|table with a view|sea view|skyline view|river view|rooftop view|balcony table|sit on the balcony|sit on balcony|view|balcony|skyline|rooftop
+Deep Cut,Shade from the sun,Table in the shade|Blinds down|Close the curtains|Sun in their eyes|Pull down the blinds|Too sunny,Sun in their eyes,,shade from the sun|shade from sun|table in the shade|table in shade|blinds down|close the curtains|close curtains|sun in their eyes|pull down the blinds|pull down blinds|too sunny|shade|blind|curtain|sun in|glare|sunny
+Rare,Pet-friendly seating,Bring their dog inside|Dog inside|Pets allowed|Pet seat|Bring their pet,Dog allowed inside,,pet friendly seating|bring their dog inside|dog inside|pets allowed|pet seat|bring their pet|pet friendly|bring dog inside|bring pet|bring their dog
+Rare,Bringing their own food,Own food|Homemade food|Packed lunch|Eat their tapau here|Eat their McDonald's here|Bring a packed lunch|Bring takeaway,From home,,bringing their own food|own food|homemade food|packed lunch|eat their tapau here|eat their mcdonalds here|bring a packed lunch|bring packed lunch|bring takeaway|bring food|bring their|homemade|eat tapau|bring outside
+Deep Cut,A prayer room,Surau|Musolla|Place to pray|Prayer space|Suraus,For prayer time,,a prayer room|prayer room|surau|musolla|place to pray|prayer space|suraus
+Deep Cut,Durian,Durian dessert|Durian puff|Mao shan wang|Durian cake|D24|Durian ice cream,The king of fruit,,durian|durian dessert|durian puff|mao shan wang|durian cake|d24|durian ice cream|musang king
+Deep Cut,Ice cream sandwich,Ice cream with bread|Rainbow bread ice cream|Wafer ice cream|Potong ice cream|Ice cream bread,The street cart classic,,ice cream sandwich|ice cream with bread|rainbow bread ice cream|wafer ice cream|potong ice cream|ice cream bread|rainbow bread|potong
+Deep Cut,Pandan chiffon cake,Pandan cake|Chiffon cake|Pandan|Gula melaka cake,,,pandan chiffon cake|pandan cake|chiffon cake|pandan|gula melaka cake|chiffon
+Rare,Menu from another branch,Dish from the other outlet|Other branch|Another outlet|Another branch|Different branch|Different outlet,Not at this outlet,,menu from another branch|dish from the other outlet|dish from other outlet|other branch|another outlet|another branch|different branch|different outlet|other outlet
+Rare,Kids' meal for an adult,Adult kids meal|Kids portion for adults|Child's set for themselves|Kids meal,For the grown-up,,kids meal for an adult|kids meal for adult|adult kids meal|kids portion for adults|childs set for themselves|kids meal|kid meal|adult kids|kids portion|child portion|child s meal
+Deep Cut,Dropping the cents,Round the bill|Take off the cents|Round down|Round off the bill|Round the total,Round it down,,dropping the cents|dropping cents|round the bill|round bill|take off the cents|take off cents|round down|round off the bill|round off bill|round the total|round total|cents|round off
+Rare,Pay later,Pay tomorrow|Run a tab|Put it on their tab|Forgot their wallet|Pay by instalment|Bring money tomorrow,They forgot their wallet,,pay later|pay tomorrow|run a tab|run tab|put it on their tab|forgot their wallet|pay by instalment|bring money tomorrow|forgot wallet|forgot my wallet|on their tab
+Deep Cut,Paying in a foreign currency,Pay in ringgit|Malaysian ringgit|Pay in US dollars|Accept USD|Pay in yen|Euros|Pay in RMB,From across the Causeway,,paying in a foreign currency|paying in foreign currency|pay in ringgit|malaysian ringgit|pay in us dollars|accept usd|pay in yen|euros|pay in rmb|ringgit|us dollar|usd|foreign currency|euro|yen|rmb|renminbi|baht|currency
+Deep Cut,Company name on the receipt,Tax invoice|GST number on the receipt|Receipt for claim|Expense claim receipt|Claim receipt,For expenses,,company name on the receipt|company name on receipt|tax invoice|gst number on the receipt|gst number on receipt|receipt for claim|expense claim receipt|claim receipt|company name|company receipt|gst number|uen|expense claim|for claim
+Deep Cut,Steak knife,Sharper knife|Sharp knife|Better knife|Knife that cuts,The knife is blunt,,steak knife|sharper knife|sharp knife|better knife|knife that cuts
+Deep Cut,Chinese soup spoon,Porcelain spoon|Ceramic spoon|Soup spoon|Renge,For the soup,,chinese soup spoon|porcelain spoon|ceramic spoon|soup spoon|renge|chinese spoon
+Rare,Rice bowl,Small bowl|Extra bowl|Empty bowl|Bowl for rice|Bowl for sharing,Empty bowl,,rice bowl|small bowl|extra bowl|empty bowl|bowl for rice|bowl for sharing
+Rare,Scissors,Tape|Stapler|Safety pin|Needle and thread|Sewing kit|Sticky tape|Glue|Stationery,Something from the supply drawer,,scissors|tape|stapler|safety pin|needle and thread|sewing kit|sticky tape|glue|stationery|needle|sewing
+Deep Cut,A calculator,Phone calculator|Abacus|Something to do the maths,To split the bill,,a calculator|calculator|phone calculator|abacus|something to do the maths|something to do maths
+Deep Cut,Scrap paper,Notepad|Paper|Blank paper|Paper to draw on|Tissue paper to draw on,To write or draw,,scrap paper|notepad|paper|blank paper|paper to draw on|tissue paper to draw on|paper to draw
+Deep Cut,Tiger Balm,Medicated oil|Axe oil|Eucalyptus oil|Salonpas|Strepsils|Throat sweets|Lozenges|Cough drops|Antacid|Eno,From the first-aid corner,,tiger balm|medicated oil|axe oil|eucalyptus oil|salonpas|strepsils|throat sweets|lozenges|cough drops|antacid|eno|eucalyptus|strepsil|lozenge|throat sweet|cough
+Rare,A bag to be sick in,Sick bag|Vomit bag|Bucket|Place to throw up|Bag to throw up,Too much chilli crab,,a bag to be sick in|bag to be sick in|sick bag|vomit bag|bucket|place to throw up|bag to throw up|vomit|throw up|puke
+Deep Cut,A cup lid,Lid for the cup|Seal the cup|Cling wrap|Seal the bag|Straw and lid,For a tapau,,a cup lid|cup lid|lid for the cup|lid for cup|seal the cup|seal cup|cling wrap|seal the bag|seal bag|straw and lid|lid for
+Deep Cut,A drinks carrier,Drink holder|Cup holder|Drinks tray|Bag for the drinks|Cup carrier,For takeaway,,a drinks carrier|drinks carrier|drink holder|cup holder|drinks tray|bag for the drinks|bag for drinks|cup carrier|drink carrier|drink tray
+Deep Cut,A rubbish bin,Dustbin|Trash can|Trash bin|Garbage bin|Where to throw rubbish|Bin,Where to throw this,,a rubbish bin|rubbish bin|dustbin|trash can|trash bin|garbage bin|where to throw rubbish|bin|garbage
+One in a Krillmas,Fortune cookie,Fortune cookies,At a Chinese restaurant,Fortune cookies are rare in China; they likely descend from Japanese crackers and spread via California.,fortune|fortune cookie
+Rare,Mosquito repellent,Mosquito coil|Mosquito spray|Mosquito patch,,,mosquito repel|mosquito coil|mosquito spray|mozzie|insect repellent|mosquito patch
+Rare,Kill an insect,Kill the cockroach|Chase away the lizard|Swat a fly,,,kill cockroach|catch lizard|swat fly|insect spray|kill bug|chase cockroach|fly swatter
+Deep Cut,Chase the birds away,Shoo the mynahs|Chase the pigeons off,,,shoo bird|chase mynah|chase pigeon|shoo mynah|chase birds away|crow stealing
+Deep Cut,Chase a stray cat away,Get the cat out|Shoo the cat,,,shoo cat|chase cat|stray cat|cat under table|remove cat
+Deep Cut,Pet the shop cat,Play with the resident cat|Where's the shop cat,,,pet shop cat|resident cat|play with cat|stroke cat|meet cat
+Schooler,A sanitary pad,Tampon|Sanitary napkin|Period pad,,,sanitary|tampon|period pad|menstrual|pad for period
+Deep Cut,Sunscreen,Sunblock|Suncream,,,sunscreen|sunblock|suncream|sun cream|spf lotion
+Deep Cut,Dental floss,Floss|Interdental brush,,,floss|interdental|stuck in teeth|dental stick
+Deep Cut,A mirror,Pocket mirror|Compact mirror|Checking their teeth|Checking their makeup,,,compact mirror|pocket mirror|check makeup|check teeth|check lipstick|mirror
+Deep Cut,A comb,Hairbrush,,,comb|hairbrush|brush hair|fix their hair
+Deep Cut,Deodorant or perfume,Perfume|Fabric spray|Febreze,,,deodorant|perfume|febreze|smell like hotpot|fabric spray|cologne
+Deep Cut,Eye drops,Contact lens solution|Lens case,,,eye drop|contact lens|lens solution|lens case|saline
+Deep Cut,An inhaler,EpiPen|Antihistamine,,,inhaler|epipen|antihistamine|allergy pill|asthma
+Deep Cut,A nail clipper,Nail file|Tweezers,,,nail clipper|nail cutter|nail file|tweezer|splinter
+Deep Cut,A cotton bud,Q-tip|Cotton wool,,,cotton bud|qtip|q-tip|cotton wool|ear bud cotton
+Deep Cut,Stain remover,Something for the stain|Stain wipe|Vanish,,,stain remov|clean their shirt|spill on shirt|stain wipe|remove stain|detergent
+Deep Cut,A spare shirt,Spare uniform|A T-shirt|Change of clothes,,,spare shirt|spare cloth|change of clothes|tshirt|borrow shirt|dry pants
+Deep Cut,Slippers,Flip-flops|Spare shoes,,,slipper|flip flop|spare shoes|sandal
+Deep Cut,A raincoat,Poncho,,,raincoat|poncho|rain jacket
+Deep Cut,Earphones,Headphones|Earbuds,,,earphone|headphone|earbud|airpod
+Deep Cut,A phone holder,Phone stand|Tripod,,,phone stand|phone holder|tripod|selfie stick|ring light|prop up phone
+Deep Cut,An angbao packet,Red packet|Ang pow|Hongbao,,,angbao|ang pow|red packet|hongbao|ang bao|green packet
+Deep Cut,An envelope,Envelope for the money,,,envelope
+Deep Cut,A newspaper,Magazine|Something to read,,,newspaper|magazine|something to read|straits times|shin min
+Deep Cut,A chair for their handbag,Seat for their bag|Bag stool|Place to put their bag,,,bag chair|bag stool|handbag|place bag|bag hook|seat for bag|basket for bag
+Deep Cut,A coat hanger,Hook for their jacket|Coat rack,,,coat hang|coat rack|hang jacket|hook jacket|hang coat
+Deep Cut,A place for their luggage,Keep their suitcase|Luggage storage,,,luggage|suitcase|store bags|backpack storage
+Deep Cut,Looking after their helmet,A place for their helmet|Keep the helmet,,,helmet|motorbike gear|riding jacket
+Deep Cut,Parking their bicycle inside,Bring the e-scooter in|Keep their bike inside,,,bicycle|bike inside|scooter inside|foldable bike|pmd inside|park bike
+Deep Cut,A place for a wet umbrella,Umbrella stand|Umbrella bag,,,wet umbrella|umbrella stand|umbrella bag|umbrella sleeve|drip umbrella
+Deep Cut,Keeping their groceries in the fridge,Chill their seafood|Store their groceries,,,grocery|groceries|marketing fridge|frozen item|keep in freezer
+Deep Cut,Keeping medicine cold,Fridge for insulin|Store breast milk,,,insulin|breast milk|breastmilk|medicine fridge|keep medicine cold
+Deep Cut,Watching their bag,Look after their things|Watch their laptop,,,watch bag|watch laptop|look after things|watch belonging|guard bag|keep an eye on stuff
+Rare,Holding the table while they step out,Don't clear my food|Save their seat,,,save seat|hold table|dont clear|don't clear|smoke break|be right back|reserve seat while toilet
+Rare,Holding the baby,Carry the baby|Babysit,,,hold baby|carry baby|babysit|hold infant|carry their child
+Deep Cut,Watching the kids,Keep an eye on their child|Discipline their kid,,,watch kid|watch children|watch child|scold kid|discipline kid|mind the kids
+Deep Cut,Watching their dog,Look after the dog|Walk the dog,,,watch dog|walk dog|hold leash|look after dog|hold dog
+Deep Cut,Feeding their child,Feed the kid,,,feed child|feed kid|feed toddler|feed the baby
+Deep Cut,Peeling their prawns,Deshell the prawns,,,peel prawn|shell prawn|peel shrimp|deshell|remove shell
+Deep Cut,Deboning the fish,Fillet the fish at the table|Remove the bones,,,debone fish|fillet at table|remove bones|pick bones
+Deep Cut,Breaking up the crab for them,Break the crab shell|Remove crab meat,,,crack it for|crab meat|break crab|shell crab
+Deep Cut,Cooking the food at the table,Grill the meat for them|Manage the steamboat,,,cook for us|grill meat for|cook at table|flip meat|cook steamboat for
+Deep Cut,Carving at the table,Slice the meat for them|Plate it for them,,,carve|serve onto plates|portion food|slice meat for|dish it out
+Deep Cut,Changing the grill pan,Change the net|New grill plate,,,grill pan|change net|grill net|grill plate|change grill|new pan
+Deep Cut,Adjusting the stove,Turn down the fire|Lower the flame,,,stove|turn down fire|lower flame|induction|gas fire|turn up heat
+Rare,Tossing the yusheng,Lo hei|Yu sheng,,,yusheng|yu sheng|lo hei|lohei|prosperity toss
+Deep Cut,Saying the lo hei phrases,Say auspicious words|CNY greetings,,,auspicious word|auspicious phrase|cny greeting|huat ah|lucky saying
+Rare,A paper menu instead of the QR code,Physical menu|Printed menu,,,paper menu|physical menu|printed menu|no qr|hard copy menu
+Rare,Ordering with the waiter instead of the QR code,Take my order instead|Order for them,,,order for me|take my order|help me order|dont want scan|scan qr for me|qr ordering
+Deep Cut,Fixing the payment app,Help with PayNow|Payment not going through,,,payment fail|help scan pay|nets not working|payment app|transaction declined
+Deep Cut,Paying with cash at a cashless place,Cash only customer,,,pay cash|accept cash|cashless|cash instead
+Deep Cut,Change in new notes,Brand new notes for CNY|Exchange new notes,,,new notes|crisp notes|exchange notes|fresh notes
+Deep Cut,Cash out from the till,Where's the ATM,,,atm|cash out|withdraw money|cash back from till
+Deep Cut,Borrowing money,Lend them cab fare,,,lend money|borrow money|loan me|cab fare|bus fare
+Deep Cut,Removing an item from the bill,Didn't eat it so don't charge,,,remove from bill|didnt eat|dont charge|take off bill|not chargeable
+Deep Cut,Refunding wet tissue charges,Don't charge the peanuts|Take back the tissue,,,tissue charge|peanut charge|take back peanuts|take away tissue|charge for towel
+Rare,Free dessert for a complaint,Compensation|Comp the meal,,,compensat|comp meal|free for waiting|free because|make it up to
+Deep Cut,Free food for an influencer,Free meal for a review|Collab,,,influencer|collab|free meal for post|exposure|food blogger
+Deep Cut,A discount for a Google review,Discount for a review,,,google review|review discount|review for free|tripadvisor|five star
+Deep Cut,Filming a TikTok with staff,Be in their vlog|Dance on camera,,,vlog|film tiktok|staff dance|in their video|livestream|be on camera
+Deep Cut,A performance from the staff,Do a dance|Sing a song for them,,,sing for us|dance for|magic trick|perform|sing mandarin song
+Deep Cut,Shouting a toast,Yum seng|Lead the yam seng,,,yum seng|yam seng|yamseng|lead toast
+Deep Cut,Settling an argument,Be the judge|Who is right,,,settle argument|be judge|who is right|take sides|referee
+Deep Cut,Relationship advice,Life advice|Listen to their problems,,,relationship advice|life advice|their problems|vent to|therapy|heartbreak
+Deep Cut,4D lottery numbers,Lucky numbers|Toto tips,,,4d|toto|lottery|winning number|horse racing
+Deep Cut,A hug,Handshake|High five,,,hug|handshake|high five|fist bump|hold my hand
+Deep Cut,A massage,Neck rub,,,massage|neck rub|back rub|foot rub
+Deep Cut,Somewhere to nap,Sleep on the sofa,,,nap|sleep on|sleep here|lie down
+Deep Cut,Pretending something is sold out,Tell the kid no more ice cream,,,sold out|tell kid no|pretend finish|say no more|lie to child
+Deep Cut,Pretending it's their friend's birthday,Fake birthday,,,fake birthday|pretend birthday|not actually birthday|prank friend
+Deep Cut,Secretly taking the payment,Don't let them see the bill|Don't let my friend pay,,,dont let them pay|secretly pay|give bill to me|reject their card|fight to pay
+Deep Cut,Delivering a drink to a stranger,Send a drink to that table|Pass a note,,,drink to stranger|send drink|pass note|pass my number|buy them a drink
+Deep Cut,Asking the next table to be quiet,Tell them to lower their voice|Deal with the crying baby,,,tell them quiet|next table noisy|crying baby|shut up|lower voice|too noisy
+Deep Cut,Moving another customer,Ask them to move tables|Chase someone off their seat,,,move them|ask them move|took my seat|chase away customer
+Deep Cut,Waking up their drunk friend,Carry their drunk friend,,,drunk friend|wake friend|carry friend|passed out
+Deep Cut,Calling their family,Page their friend|Find their companion,,,call mum|call family|find my friend|page someone|call wife|call husband
+Rare,Directions to the MRT,Where's the nearest 7-Eleven|Directions,,,direction|nearest mrt|how to get|where is mrt|7 eleven|nearest
+Deep Cut,A recommendation for another place to eat,Where to go for supper|Nearby bar,,,another place to eat|nearby bar|where supper|where to drink|other restaurant recommend
+Deep Cut,Speaking their dialect,Explain in Mandarin|Speak Hokkien,,,speak mandarin|speak hokkien|speak malay|explain in|dialect
+Deep Cut,Reading the menu out loud,Explain every dish,,,read menu|explain every|explain dish|read it out|pronounce
+Deep Cut,A drink pairing,Which wine goes with this,,,pairing|which wine|goes with|sommelier
+Rare,Proof it's halal,See the halal cert,,,halal cert|is it halal|proof halal|muis
+Deep Cut,Where the ingredients come from,Which farm is the fish from,,,which farm|where from|fresh today|sourced|is it frozen|origin
+Deep Cut,Seeing the raw ingredients first,Show the fish before cooking|Pick from the tank,,,tank|show fish|pick the fish|choose crab|see raw
+Deep Cut,Buying raw ingredients,Sell me some eggs|Buy frozen food to cook at home,,,sell raw|buy eggs|buy rice from|buy ingredient|buy frozen
+Deep Cut,Buying the plates or cups,Take the mug home|Buy the decor,,,buy cup|buy plate|buy mug|buy chair|buy decor|merchandise|souvenir
+Deep Cut,A menu to take home,Copy of the menu|Takeaway menu,,,menu home|copy menu|menu pamphlet|flyer|brochure
+Deep Cut,A business card,Contact number of the shop|Restaurant Instagram,,,name card|business card|shop number|shop instagram|your website
+Deep Cut,A job,Are you hiring|Part-time job for their kid,,,hiring|job|part time|application|work here
+Deep Cut,How much you earn,Ask about your pay,,,your salary|your pay|how much earn|how much paid
+Deep Cut,A feedback form,Complaint form|Head office contact,,,feedback form|complaint form|head office|hotline|lodge complaint
+Deep Cut,Sweeping the floor under the table,Mop the spill|Clear the broken glass,,,mop|sweep|broken glass|clean floor|spill on floor
+Deep Cut,Wiping the chair,Dry the wet seat,,,wipe chair|wipe seat|wet chair|wet seat|dry chair
+Rare,Fixing a wobbly table,Put something under the table leg,,,wobbl|table leg|shaky table|uneven table|table shaking
+Rare,Clearing the plates immediately,Take away the dirty plates,,,clear plate|take away plate|clear table now|remove dirty|clear dishes
+Deep Cut,Leaving the empty plates there,Don't clear yet|Keep the bottles on the table,,,leave plate|keep empty bottle|leave bottles|not finished yet|still eating
+Deep Cut,Removing a chair,Take away the extra seat|Remove cutlery setting,,,remove chair|take away chair|extra seat away|remove setting
+Schooler,An extra chair,One more seat|Chair for a friend,,,extra chair|one more chair|another chair|one more seat|additional seat|stool|chair
+Rare,Changing the tablecloth,New tablecloth|Disposable table cover,,,tablecloth|table cloth|table cover|newspaper on table
+Deep Cut,A tray,Serving tray|Tray to carry it themselves,,,tray
+Deep Cut,A ladle,Serving spoon|Serving chopsticks|Tongs,,,ladle|serving spoon|tong|serving chopstick|common spoon|communal
+Deep Cut,A strainer spoon,Slotted spoon for steamboat,,,strainer|slotted spoon|skimmer|sieve
+Deep Cut,An apron,Disposable apron for hotpot,,,apron
+Deep Cut,Disposable gloves,Plastic gloves for crab,,,glove
+Deep Cut,A skewer or fork for seafood,Lobster pick|Snail pick,,,lobster pick|seafood fork|snail pick|skewer|crab fork
+Deep Cut,A shot glass,Shot glasses for their own drinks,,,shot glass|jigger
+Deep Cut,A decanter,Decant the wine,,,decant|carafe
+Deep Cut,Dice for drinking games,Cards|Drinking game set,,,dice|playing card|drinking game|poker|mahjong
+Deep Cut,A board game,Uno|Jenga|Chess,,,board game|uno|jenga|chess set
+Deep Cut,A printout of their document,Use the printer|Photocopy,,,printer|printout|photocopy|print document|fax
+Deep Cut,A rubber stamp for their passport,Store stamp,,,rubber stamp|store stamp|passport stamp|collect stamp souvenir
+Deep Cut,Double bagging,Extra plastic bag|Paper bag instead,,,double bag|paper bag|extra plastic bag|two bags
+Rare,Using their own container,Fill their own tiffin|Bring their own lunchbox,,,own container|tiffin|tupperware|own box|own lunchbox
+Deep Cut,Keeping their unfinished bottle,Takeaway the unfinished drink|Keep the bottle for next time,,,unfinished drink|keep bottle|bottle keep|leftover drink|store whisky
+Rare,Delivering to their home,Send it to my block|Islandwide delivery,,,deliver home|delivery to|send to my|send it over
+Deep Cut,Bringing food to their car,Curbside pickup|Drive-through,,,to their car|curbside|drive through|drive thru|bring to carpark
+Deep Cut,Booking for next week,Reserve the same table next time|Pre-order for CNY,,,reserve next|book next|pre order|preorder|same table next time
+Deep Cut,Catering for their event,Book out the whole restaurant|Do you cater,,,cater|book whole|buyout|buy out|event booking
+Schooler,Jumping the queue,Seat me first|Priority queue,,,jump queue|queue jump|seat me first|priority|skip queue|cut queue
+Deep Cut,How long the queue is,Estimated waiting time|Call when table is ready,,,how long wait|waiting time|queue number|call when ready
+Deep Cut,Takoyaki,Okonomiyaki|Gyoza|Tempura|Katsu,,,takoyaki|okonomiyaki|gyoza|tempura|katsu|karaage
+Rare,Chicken wings,BBQ wings|Har cheong gai|Prawn paste chicken,,,wings|har cheong|prawn paste chicken
+Deep Cut,Oyster omelette,Orh luak|Or luak|Fried oyster,,,oyster omelette|orh luak|or luak|orh jian|fried oyster
+Deep Cut,Rojak,Rujak,,,rojak|rujak
+Deep Cut,BBQ stingray,Sambal stingray|Sambal sotong,,,stingray|sotong|squid|sambal fish
+Deep Cut,Popiah,Ngoh hiang|Lor bak,,,popiah|ngoh hiang|lor bak|five spice roll
+Deep Cut,Lor mee,Kway chap|Ban mian,,,lor mee|kway chap|ban mian|mee hoon kway|you mian
+Deep Cut,Yong tau foo,YTF,,,yong tau|ytf|stuffed tofu
+Rare,Cai png,Economy rice|Mixed rice|Nasi padang,,,cai png|cai fan|economy rice|mixed rice|nasi padang|zap fan
+Deep Cut,Murtabak,Martabak,,,murtabak|martabak
+Deep Cut,Mee rebus,Mee siam|Mee soto,,,mee rebus|mee siam|mee soto|soto ayam
+Deep Cut,Ayam penyet,Ayam goreng,,,ayam penyet|ayam goreng|penyet
+Deep Cut,Otah,Otak-otak,,,otah|otak
+Deep Cut,Duck rice,Braised duck|Char siew rice|Roast pork,,,duck|char siew rice|roast pork|sio bak|roast meat
+Deep Cut,Claypot rice,Claypot chicken,,,claypot|clay pot
+Deep Cut,Zi char dishes,Cereal prawn|Sweet and sour pork|Hotplate tofu,,,zi char|tze char|cereal prawn|sweet and sour|hotplate tofu
+Deep Cut,Fish head curry,Sup tulang|Sup kambing,,,fish head|sup tulang|sup kambing|mutton soup
+Deep Cut,Frog porridge,Turtle soup,,,frog|turtle soup
+Deep Cut,Chee cheong fun,CCF|Rice rolls,,,chee cheong|ccf|rice roll|cheong fun
+Deep Cut,You tiao,Dough fritters|Youtiao,,,you tiao|youtiao|dough fritter|you char kway
+Deep Cut,Orh nee,Yam paste,,,orh nee|yam paste|or nee
+Deep Cut,Bird's nest,Shark's fin,,,bird nest|bird's nest|shark fin|abalone
+Deep Cut,Egg tart,Portuguese egg tart,,,egg tart|portuguese tart
+Deep Cut,Cheesecake,Brownie|Lava cake|Tiramisu,,,cheesecake|brownie|lava cake|tiramisu|burnt cheese
+Deep Cut,Churros,Croffle|Crepe,,,churro|croffle|crepe
+Deep Cut,Croissant,Bagel|Pastries,,,croissant|bagel|pastry|pastries|scone|muffin
+Deep Cut,Acai bowl,Poke bowl|Grain bowl,,,acai|poke bowl|grain bowl|quinoa
+Deep Cut,Kebab,Shawarma|Burrito|Quesadilla,,,kebab|shawarma|burrito|quesadilla|doner
+Deep Cut,Hot dog,Sausage|Sausages,,,hot dog|hotdog|sausage
+Deep Cut,Carbonara,Lasagne|Risotto|Aglio olio,,,carbonara|lasagn|risotto|aglio olio|bolognese
+Deep Cut,Wagyu or caviar,Fresh oysters|Caviar|Wagyu|Foie gras,,,fresh oyster|caviar|wagyu|foie gras
+Deep Cut,Michael Jackson drink,Soya bean with grass jelly,,,michael jackson|mj drink|soya grass jelly
+Deep Cut,Yakult,Vitagen,,,yakult|vitagen|probiotic
+Deep Cut,Chocolate milk,Strawberry milk|Banana milk,,,chocolate milk|strawberry milk|banana milk|flavoured milk
+Deep Cut,Ribena,Fruit cordial,,,ribena|cordial|squash drink
+Deep Cut,A float,Coke float|Root beer float|Ice cream soda,,,coke float|root beer float|ice cream soda|float
+Deep Cut,Honey lemon,Hot lemon ginger|Honey water,,,honey lemon|honey water|lemon ginger|sore throat drink
+Deep Cut,Wintermelon tea,Longan drink|Ai yu jelly|Luo han guo,,,wintermelon|winter melon|longan|ai yu|luo han
+Deep Cut,Aloe vera drink,Lychee drink,,,aloe vera|lychee|soursop
+Deep Cut,Lassi,Mango lassi|Yoghurt drink,,,lassi|yoghurt drink
+Deep Cut,Kopi gu you,Butter coffee,,,gu you|butter coffee|salted coffee
+Deep Cut,A babyccino,Puppuccino|Milk foam for the kid,,,babyccino|puppuccino|puppacino|milk foam
+Deep Cut,Latte art,Draw something in the foam,,,latte art|draw on foam|foam design
+Deep Cut,Affogato,Irish coffee|Espresso martini,,,affogato|irish coffee|espresso martini
+Deep Cut,Singapore Sling,Margarita|Martini|Long Island,,,singapore sling|margarita|long island|mojito with rum|negroni
+Deep Cut,Shots,Jagerbomb|Flaming shot,,,shots|jagerbomb|jager|flaming
+Deep Cut,Cider,Sangria|Shandy|Highball,,,cider|sangria|shandy|highball|somersby
+Deep Cut,Hangover cure,Something to sober up,,,hangover|sober up
+Deep Cut,Ordering after last call,Last orders after closing|One more after last call,,,last order|last call|one more round|kitchen closed|one more dish|make one more dish
+Deep Cut,Opening early,Come in before opening,,,before opening|open early|early entry
+Deep Cut,Mint sauce,Mint chutney|Cranberry sauce|Apple sauce,,,mint sauce|mint chutney|cranberry|apple sauce|applesauce
+Deep Cut,Brown sauce,HP sauce|A1 sauce|Steak sauce,,,brown sauce|hp sauce|a1 sauce|steak sauce
+Deep Cut,Gochujang,Korean chilli paste|Ssamjang,,,gochujang|ssamjang|korean chilli paste
+Deep Cut,Sesame dressing,Goma dressing|Miso,,,sesame dressing|goma|miso
+Deep Cut,Shichimi togarashi,Japanese chilli powder|Furikake,,,shichimi|togarashi|furikake|nanami|japanese pepper
+Deep Cut,White pepper,White pepper for soup,,,white pepper
+Deep Cut,XO sauce,XO chilli,,,xo sauce|xo chilli|xo chili
+Deep Cut,Raita,Plain yoghurt|Yogurt,,,raita|plain yoghurt|plain yogurt|greek yoghurt
+Deep Cut,Achar,Pickled radish|Danmuji|Kimchi refill,,,achar|pickled radish|danmuji|pickled veg|pickled cucumber
+Rare,Extra pork lard,Crispy lard|Zhu you zha,,,extra lard|crispy lard|more lard|pork lard cubes|zhu you|lard
+Deep Cut,Extra fishballs,More fishcake|Extra prawns,,,extra fishball|more fishball|extra fishcake|extra prawn|more prawn|extra shrimp|more shrimp|prawn|shrimp
+Deep Cut,Extra cockles,More hum,,,extra cockle|more cockle|extra hum|add hum|more hum
+Rare,No cockles,No hum,,,no cockle|no hum|without cockle|without hum
+Deep Cut,No liver,No innards,,,no liver|no innard|without liver|no organ|no intestine
+Rare,No ginger,Pick out the ginger,,,no ginger|without ginger
+Deep Cut,No capsicum,No bell peppers,,,no capsicum|no bell pepper|without capsicum
+Deep Cut,No olives,Without olives,,,no olive|without olive
+Deep Cut,No carrots,No celery,,,no carrot|no celery|without carrot
+Deep Cut,No pickles,Hold the pickles,,,no pickle|without pickle|hold pickle
+Rare,No chives,No kuchai,,,no chive|no kuchai|without chive
+Deep Cut,No gravy,No dressing,,,no gravy|without gravy|no dressing|no curry gravy
+Rare,No seafood,No fish,,,no seafood|no fish|seafood allergy|without seafood
+Deep Cut,No chicken or mutton,No red meat,,,no chicken|no mutton|no red meat|no lamb
+Deep Cut,No alcohol in the food,No cooking wine,,,no cooking wine|no alcohol in|without wine|no mirin
+Deep Cut,Pescatarian option,Flexitarian,,,pescatarian|pescetarian
+Deep Cut,Alkaline water,Filtered water|Boiled water not tap,,,alkaline|filtered water|boiled water
+Deep Cut,A food thermometer,Check the temperature,,,thermometer|check temperature
+Deep Cut,Weighing the food,A weighing scale,,,weigh|weighing scale|grams of
+Deep Cut,Remaking a dish they changed their mind about,Change their order|Swap after it's cooked,,,change order|changed my mind|cancel order|swap after|cancel dish
+Deep Cut,Repeating the order back,Read back the order,,,repeat order|read back|what did i order
+Deep Cut,Tasting their food to check it,You try and see,,,you try|taste my food|try and see|smell this
+Rare,A replacement because of a hair,Hair in the food|Fly in the soup,,,hair in|fly in|insect in food|foreign object
+Deep Cut,A toothbrush,Toothpaste|Mouthwash,,,toothbrush|toothpaste|mouthwash|brush teeth
+Deep Cut,A condom,Condoms,Wrong kind of protection,,condom|durex
+Deep Cut,Lobster,A whole lobster|Lobster roll,,,lobster
+Rare,Peanut butter,Peanut butter toast|Skippy,,,peanut butter|skippy

@@ -1,0 +1,128 @@
+# prompt: Name a spell in Frieren
+# topic: Frieren
+# color: #28c2be
+# match: keywords
+tier,answer,also_accept,note,fun_fact,keywords
+Common,Zoltraak,Killing Magic|Hito o Korosu Mahou,Created by Qual; ep 3,,zoltraak|killing magic
+Common,Spell to make a field of flowers,Field of Flowers|Flower field spell|Flamme's flower spell|Spell to make flowers bloom|Flower magic,Flamme's spell; ep 1,,flower|bloom
+Schooler,Judradjim,Lightning storm,Frieren's lightning storm; ep 25,,judradjim|lightning spell|lightning storm
+Schooler,Vollzanbel,Wave of flame,Frieren's huge blast of flame; ep 25,,vollzanbel|flame blast|fire blast
+Common,Spell to clean clothes,Laundry spell|Spell to make clothes clean and spotless|Clothes cleaning spell|Magic of Laundry,Fern's exam reward; ep 28,,clean cloth|clean laundry|laundry|spotless|wash cloth|clothes wash|cloth clean
+Schooler,Sorganeil,Spell to restrain those in view|Binding spell,"Binding spell, needs sight of the whole target; ep 20",,sorganeil|restrain|bind
+Schooler,Reelseiden,Cleaving magic|Spell that can cut almost anything,Ubel's cutting spell; ep 20,,reelseiden|cleaving|cut anything|cutting spell|cutting magic
+Schooler,Spell to find lost accessories,Spell to find lost jewelry|Lost accessory spell,Used to find Himmel's ring; ep 14,,lost accessor|find accessor|lost jewel|lost ring|find ring|find jewel|lost item|accessor
+Common,Shaved ice spell,Spell to make shaved ice|Kakigori spell,Found in a dragon's hoard; ep 6,,shaved ice|shave ice|ice shav|snow cone
+Common,Spell to see through clothes,See-through clothes spell|Clothes see-through spell,Frieren covets it; ep 5,,see through|see thru|see clothes|x ray|undress|transparent cloth
+Schooler,Auserlese,Scales of Obedience|Spell of Obedience,Aura's soul-weighing spell; ep 9,,auserlese|obedience|scales
+Rare,Balterie,Blood magic,Lugner's blood spears; ep 8,,balterie|blood magic|blood spear|blood
+Schooler,Spell to remove tough oil stains,Oil stain spell|Grease removing spell|Spell to remove grease,Ep 17; also a mini-anime short,,oil stain|grease|greasy|stain
+Schooler,Mana suppression,Hiding mana|Mana concealment,Technique taught by Flamme; ep 10,,mana suppress|suppress mana|hide mana|hiding mana|conceal mana|mana conceal
+Common,Flight magic,Flying magic|Flight spell|Flying spell,Used by mages throughout the series; learned from demons,,flight|flying
+Rare,Spell to remove mold,Mold removing spell|Mould removing spell,Ep 17,,mold|mould|mildew
+Rare,Spell to turn red apples green,Red apple to green apple spell|Apple color spell,Ep 30,,green apple|red apple|apple
+Rare,Tongue-twister spell,Spell to say tongue twisters without stumbling|Tongue twister spell,Payment for slaying dragons; season 2,,tongue twist|twister|tongue
+Rare,Reamstroha,Water orb,Kanne's water ball; ep 21,,reamstroha|water orb|water ball|water|water magic
+Rare,Waldgose and Daosdorg,Waldgose|Daosdorg|Waldgose & Daosdorg|Firestorm,Denken's tornado turned firestorm; ep 21,,waldgose|daosdorg|firestorm
+Rare,Erfassen,Erfasen,Linie's technique-copying spell; ep 9,,erfassen|erfasen|copy technique|copy move|copy fighting|imitation
+Deep Cut,Spell that makes you say what you're thinking,Spell that makes you say your thoughts|Saying what you are thinking spell|Truth spell,Mini-anime short,,say thinking|say think|saying thinking|saying what|speak thoughts|voice thoughts|blurt|think out loud
+Deep Cut,Spell that makes you lucky,Good luck spell|Luck spell|Spell that brings good luck,Mini-anime short,,luck|fortune
+Deep Cut,Spell that removes alcohol content from alcoholic beverages,Alcohol removing spell|Spell to remove alcohol from drinks,Mini-anime short,,alcohol|sober|booze|liquor
+Rare,Ancillasiela,Guide to Paradise|Ancillasiela Guide to Paradise|Ansehelschella,Grausam's illusion spell,,ancillasiela|guide paradise|paradise|ansehelschella
+Rare,Diagoldze,Diagolze|Spell to transmute all creation into gold,Macht's gold curse; Golden Land arc,,diagoldze|diagolze|transmute|gold curse|turn gold
+Rare,Jilwer,High-speed spell,Laufen's high-speed spell; ep 20,,jilwer|high speed|fast move|speed magic
+Deep Cut,Bargland,Wall spell,Richter's wall-off spell; ep 20,,bargland
+Rare,Jubelade,Petal spell,Scharf's steel petal spell; ep 19,,jubelade|petal
+Deep Cut,Mikheit,Treasure chest analysis spell|Chest appraisal spell,Fern's chest-checking spell; ep 23,,mikheit|chest|appraisal|appraise
+Rare,Catastravia,,Denken's exploding arrows of light; ep 21,,catastravia
+Deep Cut,Spell that allows you to wake up at a specific time in the morning,Wake up spell|Wake up on time spell|Alarm spell,Mini-anime short,,wake|alarm
+Deep Cut,Spell that makes your body smell good,Good smell spell|Perfume spell|Scent spell,Mini-anime short,,smell|scent|perfume|fragrance
+Deep Cut,Spell that allows you to speak quickly and clearly,Fast talking spell|Speak fast spell,Mini-anime short,,speak quick|speak fast|speaking fast|speaking quick|talk fast|speak clearly|fast talk|fast speak|speak hesitation
+Deep Cut,Spell that detects the thoughts of fish,Fish thoughts spell|Fish feelings spell|Spell to understand a fish's feelings,Mini-anime short,,fish
+Deep Cut,Spell that makes you end your sentences oddly,Weird sentence endings spell|Odd sentence endings spell,Mini-anime short,,sentence|weird ending|odd ending
+Deep Cut,Spell to make you taller,Height spell|Spell to increase height|Spell to grow taller,Mini-anime short,,tall|height
+Deep Cut,Spell to fill your stomach,Full stomach spell|Spell to stop hunger|Spell to feel full,Mini-anime short,,stomach|hungry|hunger|belly|feel full|appetite
+Deep Cut,Spell to cool the area around your body,Cooling spell|Spell to make your surroundings cool|Spell to keep cool,Mini-anime short,,cool|cold|chill|aircon
+Deep Cut,Spell to seal special techniques,Spell that seals your special move|Special move sealing spell,Mini-anime short,,seal|special move|special technique
+Deep Cut,Spell to return to childhood,Childhood spell|Spell to turn into a child|De-aging spell,Mini-anime short,,child|younger|de age|deage|age down|become young|kid
+Deep Cut,Spell to swap your mind and body,Body swap spell|Mind swap spell|Spell that swaps hearts and bodies,Mini-anime short,,swap|switch|body swap
+Rare,Mysteilzila,Mistilziela|Mysteilziela|Mistilzila,Serie's curse-reflecting spell,,mysteilzila|mistilziela|mysteilziela|mistilzila|reflect curse
+Deep Cut,Three Spears of the Goddess,Spears of the Goddess|Three Spears of Light,Fires three spears of light,,three spears|goddess|spears of light
+Deep Cut,Awakening spell,Spell to dispel a sleeping curse|Wake from sleep curse spell,Dispels a sleeping curse for a few seconds,,awakening
+Deep Cut,Spell to make a merry dining table,Dining table spell|Spell to make the dining table happy|Merry table spell,Mini-anime short,,dining|merry table|happy table
+Deep Cut,Spell to get immersed in fantasy,Fantasy spell|Spell to indulge in your longing|Immersed in fantasy spell,Mini-anime short,,immerse|fantasy|immersed
+One in a Krillmas,Spell to turn sweet grapes sour,Sour grapes spell|Spell that makes grapes sour,Ep 4,Frieren learned a spell to turn sweet grapes sour just because her old party mate Eisen liked them that way.,sour|grape
+Common,Defensive magic,Defense magic|Defense spell,"Barrier spell used in battle, ep 3",,defense magic|defensive magic|defense spell|defensive spell|shield
+Schooler,Healing magic,Recovery magic,"Goddess's magic used by priests, ep 11",,heal|recovery magic|recovery spell
+Rare,Barrier magic,,"Flamme, Serie and others",,barrier magic|barrier spell|create barrier|make barrier
+Rare,Spell to break a barrier,Barrier breaking spell|Spell to dispel a barrier,Frieren vs Serie's barrier,,break barrier|breaking barrier|dispel barrier|destroy barrier|destroy barriers
+Rare,Dispelling magic,Dispel magic,"Cancels an opponent's spell, ep 9",,dispel magic|dispelling|cancel spell|cancel magic
+Rare,Telekinesis,Mana driven telekinesis,"Throws objects around using mana, ep 24",,telekinesis|telekinetic|move objects
+Rare,Spell to make things float,Float spell|Levitation,ep 2,,float|levitate|levitation
+Rare,Fire magic,Flame magic|Fire,"Stream of flames from a staff, ep 21",,fire magic|flame magic|flamethrower
+Rare,Spell that starts a fire,Fire starting spell,ep 4,,start fire|light fire|campfire
+Rare,Golem magic,Spell to create golems,"Creates golems, also stone puppets, ep 5",,golem|stone puppet
+Schooler,Clone magic,Cloning spell|Copy magic,"Physical copies, ep 20",,clone|cloning|duplicate
+Rare,Hypnosis magic,Hypnotism,"Mental magic used with eye contact, ep 24",,hypnosis|hypnotize|hypnotise|mind control
+Rare,Illusion magic,Phantom magic|Magic that confuses vision,Einsam phantoms and Methode's decoys,,illusion|phantom|confuse vision
+Rare,Spells to see the future,Future sight|Clairvoyance,Schlacht and the Hero of the South,,future|clairvoyance|foresight
+Rare,Teleportation magic,Teleport spell,Used by Zart,,teleport|teleportation|warp
+Rare,Spell that produces hot tea,Hot tea spell,ep 2,,tea
+Rare,Spell that removes rust from bronze statues,Rust removing spell|Statue cleaning spell,ep 2,,rust|statue|bronze
+Rare,Spell to create mana butterflies,Butterfly spell,"Fern's childhood spell, ep 2",,butterfly|butterflies
+Rare,Spell to scratch the itchy parts on your back,Back scratching spell,ep 30,,scratch|itch|itchy
+Rare,Spell that lets you flip pancakes perfectly,Pancake spell|Pancake flipping spell,"Reward from Gehen, ep 38",,pancake|flip pancake
+Rare,Spell that captures a bird,Bird catching spell,"Folk magic, ep 18",,capture bird|catch bird|catching bird|trap bird|bird catch
+Rare,Arrows of Ice,Nephtear,"Lawine's spell, ep 21",,nephtear|ice arrow|arrows ice|ice spear|ice magic
+Rare,Doragate,Spell to change rocks into bullets|Rock bullets,"Ehre's spell, ep 19",,doragate|rock bullet|stone bullet|rocks bullet
+Rare,Medrozobalt,Whirlwind attack spell,"Solide's spell, ep 36",,medrozobalt|whirlwind|rift
+Rare,Nebeladora,Fog control|Fog spell,"Hemmung's fog, ep 35",,nebeladora|fog|mist
+Rare,Digardnacht,Niello wings|Black wings spell,"Genau's wings, ep 35",,digardnacht|wings|niello
+Rare,Spell that creates a sharp wire,Wire magic|Mana wire,"Draht's spell, ep 8",,wire
+Rare,Spell to manipulate your hair,Hair magic|Spell to freely manipulate your own hair,"Sense's spell, ep 23",,hair
+Rare,Spell to create a black hole,Black hole spell,"Frieren's clone, ep 26",,black hole
+Deep Cut,Shattering spell,Shatter magic,"Frieren and clone, ep 26",,shatter|shattering
+Deep Cut,The Height of Magic,Height of Magic,"Clone's hidden spell, ep 26",,height of magic|peak of magic|highest magic
+Deep Cut,Orb attack magic,Red orbs,"Methode's exploding orbs, ep 36",,orb attack|red orbs|exploding orbs
+Deep Cut,Spell to create blades of mana,Mana blades,Solitär's spell,,blade|mana sword
+Deep Cut,Mana strike,Mana blast,Dense blast of mana,,mana blast|mana strike|dense mana
+Deep Cut,Reflection magic,Reflect spell,"Methode's counter, ep 23",,reflect magic|reflect attack|reflection
+Deep Cut,Vialathor,Spell to return|Spell to return to your own time,Goddess's magic for time travel,,vialathor|time travel|return present
+Deep Cut,Seizure of Holy Punishment,Holy Punishment,Lore's mana disabling magic,,holy punishment|seizure|disable mana|block mana
+Deep Cut,Erilfrachte,Spell to dispel fog,"Methode's spell, ep 36",,erilfrachte|dispel fog|clear fog|remove fog
+Deep Cut,Fürwehrer,Fuerwehrer|Spell to transfer a spell,Serie's grimoire making spell,,furwehrer|fuerwehrer|transfer spell
+Deep Cut,Memory transference magic,Memory transfer spell,"Mental magic, ep 38",,memory|memories
+Deep Cut,Spell to shapeshift into a human,Shapeshifting spell|Transformation magic,"Jung's spell, ep 36",,shapeshift|shapeshifting|turn into human|transformation
+Deep Cut,Shadow magic,,Falsch hides in shadows,,shadow
+Deep Cut,Cloaking magic,Cloak spell,Falsch conjures a cloak,,cloak|cape
+Deep Cut,Prophetic Dream Spell,Prophetic dreams,Serie's ancient spell,,prophetic|prophecy|dream
+Deep Cut,Spell that hinders perception,Perception blocking spell,Prevents something being noticed,,perception|invisible|invisibility
+Deep Cut,Stealth magic,Mana stealth spell,Heiter's Goddess magic hiding mana,,stealth|undetectable
+Rare,Mana detection magic,Spell to detect mages,ep 35,,detect mana|mana detection|detect mage
+Deep Cut,Spell to trace mana,Mana tracking spell,ep 37,,trace mana|tracking mana|track mana
+Deep Cut,Spell that tracks animal footprints,Footprint spell,ep 2,,footprint|animal track
+Deep Cut,Corpse detection magic,Corpse tracking spell,"Geisel's spell, ep 19",,corpse detect|dead bodies|corpse detection|find corpse
+Deep Cut,Autopsy spell,Cause of death spell,"Methode, ep 34",,autopsy|cause death
+Rare,Detoxification magic,Detox spell|Antidote magic,"Sein's Goddess magic, ep 13",,detox|antidote|cure poison|remove poison
+Deep Cut,Spell that identifies poison,Poison identifying spell,"Frieren, ep 13",,identify poison|identifying poison|poison type
+Deep Cut,Spell that detects if food is poisoned,Poisoned food spell,Sein's spell,,poisoned food|detect poisoned|food poison
+Deep Cut,Spell to identify illnesses,Diagnosis spell,"Priest magic, ep 17",,illness|diagnose|diagnosis|sickness|disease
+Deep Cut,Spell to survive without food or oxygen,Survival spell,Heiter's spell,,survive|survival|oxygen|without food
+Deep Cut,Spell to create an animal lightshow,Animal lightshow,ep 1,,lightshow|light show|animal
+Deep Cut,Spell that lets one control birds,Bird control spell,"Genau's scouting magic, ep 34",,control bird|bird control|controlling bird
+Deep Cut,Spell to unlock a window,Window unlocking spell,"Fern, ep 8",,window|unlock
+Deep Cut,Spell to pull someone out of a bottomless swamp,Swamp spell,ep 13,,swamp
+Deep Cut,Photo taking magic,Photo spell|Camera spell,ep 16,,photo|camera|picture
+Deep Cut,Spell to repair a staff,Staff repair spell,"Richter, ep 27",,repair staff|fix staff|mend staff|repair
+Deep Cut,Spell to find silver ore deposits,Silver ore spell,ep 33,,silver|ore
+Deep Cut,Spell that stops eggshells falling in,Eggshell spell,"Methode's bribe, ep 35",,eggshell|egg shell|crack egg|cracking egg
+Deep Cut,Spell that lets a paper airplane fly far,Paper airplane spell|Paper plane spell,Reward for stopping a golem,,paper airplane|paper plane
+Deep Cut,Spell to keep your body nice and warm,Warming spell,Reward from Armée,,warm|heating
+Deep Cut,Locator spell,Shortcut spell,Finds the way back to the road,,locator|shortcut|way back
+Deep Cut,Spell to map a dungeon,Dungeon map spell,"Fern, ep 23",,map dungeon|dungeon map|dungeon mapping
+Deep Cut,Spell that shuts a treasure vault door,Vault sealing spell,"Folk magic used by Frieren's clone, ep 25",,vault|shut door|seal door
+Deep Cut,Spell that produces a small electric shock,Electric shock spell,"Land, ep 20",,electric|shock|zap
+Rare,Restraint magic,Binding magic|Magical bindings,"Frieren ties up Denken and Laufen with it",,restraint|restrain magic|binding magic|tie up
+Rare,Sleeping curse,Sleep curse|Chaos Flower's curse|Sleep spell,The Chaos Flower's curse; ep 15,,sleeping curse|sleep curse|sleep spell|put sleep
+Deep Cut,Protective spell,Protection spell|Protection magic,Frieren's spell that blocks Diagoldze; ch 98,,protective|protection spell|protection magic|block diagoldze
+Deep Cut,Defensive Goddess's magic,Goddess's barrier,Heiter's wide shield,,defensive goddess|goddess barrier|goddess shield|heiter shield
+Deep Cut,Spell that binds an opponent,Heiter's binding spell,Heiter uses it on Grausam; ch 118,,bind opponent|binds opponent|heiter bind

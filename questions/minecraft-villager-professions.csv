@@ -1,0 +1,21 @@
+# prompt: Name a Minecraft villager profession
+# topic: Minecraft
+# color: #96d448
+tier,answer,also_accept,note,fun_fact
+Common,Librarian,,Lectern,
+Common,Farmer,,Composter,
+Common,Nitwit,,not a profession; can't trade or take a job,
+Schooler,Armorer,Armourer,Blast Furnace job site,
+Schooler,Butcher,,Smoker job site,
+Schooler,Cleric,Priest,Brewing Stand job site; Priest before it was renamed,
+Schooler,Shepherd,,Loom job site,
+Schooler,Fisherman,,Barrel job site,
+Rare,Toolsmith,,Smithing Table job site,
+Rare,Weaponsmith,,Grindstone job site,
+Rare,Cartographer,,Cartography Table job site,
+Rare,Fletcher,,Fletching Table job site,
+Deep Cut,Unemployed,,not a profession; villager with no job yet,
+Deep Cut,Wandering Trader,,not technically a villager profession; separate mob,
+Rare,Mason,Stone Mason,Stonecutter job site; formerly Stone Mason,
+One in a Krillmas,Leatherworker,,Cauldron job site,"A master Leatherworker sells a saddle for 6 emeralds, the only way to buy one from a villager."
+Rare,Blacksmith,Smith,Old pre 1.14 profession,

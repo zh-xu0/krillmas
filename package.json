@@ -1,0 +1,23 @@
+{
+  "name": "krillmas",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "description": "A Krillion-style Christmas trivia game where rarer answers sink deeper.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.ts",
+    "test": "node --test",
+    "typecheck": "tsc -p . && tsc -p public",
+    "aliases": "node scripts/gen-aliases.ts",
+    "gameability": "node scripts/gameability.ts",
+    "inspect": "node scripts/inspect-match.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

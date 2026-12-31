@@ -1,0 +1,9 @@
+﻿# prompt: Name a Minecraft status effect
+# topic: Minecraft
+# color: not-a-color
+tier,answer,also_accept,note
+Common,Speed,,
+Common,Instant Health,Healing,
+Rare,Luck,,Java only
+Deep Cut,Bad Luck,,Java only
+One in a Krillion,Breath of the Nautilus,,

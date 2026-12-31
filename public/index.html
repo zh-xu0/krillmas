@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A Christmas trivia game: the rarer your answer, the deeper you dive">
+  <title>Krillmas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Silkscreen-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scene" aria-hidden="true"><canvas></canvas></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <nav class="corner corner-left" aria-label="Menu">
+    <button class="ibtn" type="button" id="menu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu" title="Menu">
+      <span class="sr-only">Menu</span>
+    </button>
+    <div class="pop" id="menu" hidden>
+      <p class="pop-title">Menu</p>
+      <button class="pop-item" type="button" data-go="message">Christmas message</button>
+      <button class="pop-item" type="button" data-go="leaderboard">Leaderboard</button>
+      <button class="pop-item" type="button" data-go="title">Back to the surface</button>
+    </div>
+  </nav>
+
+  <div class="corner corner-right">
+    <button class="ibtn" type="button" id="sound-btn" aria-pressed="false" title="Sound">
+      <span class="sr-only">Sound</span>
+    </button>
+    <button class="ibtn" type="button" id="settings-btn" aria-haspopup="true" aria-expanded="false" aria-controls="settings" title="Settings">
+      <span class="sr-only">Settings</span>
+    </button>
+    <div class="pop pop-right" id="settings" hidden>
+      <p class="pop-title">Settings</p>
+      <label class="pop-check"><input type="checkbox" id="set-motion"> <span>Reduce motion</span></label>
+    </div>
+  </div>
+
+  <aside class="meter" id="meter" aria-label="Current depth">
+    <span class="meter-now" id="meter-now" aria-hidden="true">0 m</span>
+    <span class="meter-cap meter-top">0 m</span>
+    <div class="meter-track">
+      <div class="meter-fill"></div>
+      <div class="meter-marker"><span class="meter-label" id="meter-label">0 m</span></div>
+    </div>
+    <span class="meter-cap">-7,000 m</span>
+  </aside>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p class="noscript">Krillmas needs JavaScript to dive.</p></noscript>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
